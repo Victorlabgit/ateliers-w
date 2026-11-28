@@ -277,7 +277,7 @@ def newsletter_block(place):
   <div class="wrap newsletter__grille">
     <div>
       <h2 id="nl-{place}">La lettre de l'atelier</h2>
-      <p>Une fois par semaine : un conseil rénovation ou home staging, une idée déco, nos nouveaux guides. Pas de spam, désinscription en un clic.</p>
+      <p>Une fois par mois : un conseil rénovation ou home staging, une idée déco, nos nouveaux guides. Pas de spam, désinscription en un clic.</p>
     </div>
     <form class="newsletter__form" method="POST" action="{esc(NEWSLETTER_ACTION)}" data-umami-event="newsletter-submit" data-umami-event-place="{place}">
       <label for="nl-email-{place}">Votre e-mail</label>
