@@ -255,7 +255,7 @@ def head(title, description, path, jsonld=(), og_type="website", image="/img/ser
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/style.css?v={v}">{lds}{umami}
-<script defer src="/js/consent-ga.js" data-ga="G-1BV7QL477K" data-lang="fr" data-privacy="/confidentialite.html"></script>{extra}
+<script defer src="/js/consent-ga.js" data-ga="G-1BV7QL477K" data-lang="fr" data-bg="#ffffff" data-fg="#1a1a1a" data-border="#e4e1d8" data-shadow="0 8px 28px rgba(0,0,0,.08)" data-radius="0" data-font="&quot;Helvetica Neue&quot;,Helvetica,Arial,sans-serif" data-btn-radius="0" data-btn-case="uppercase" data-btn-spacing=".08em" data-btn-weight="500" data-yes-bg="#1a1a1a" data-yes-fg="#ffffff" data-no-fg="#1a1a1a" data-no-border="#1a1a1a" data-privacy="/confidentialite.html"></script>{extra}
 </head>
 """
 
