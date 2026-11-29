@@ -84,6 +84,9 @@ LINKS = {
     "Service-Public dommages-ouvrage": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2032", "aff": False},
     "INC attestation assurance": {"url": "https://www.inc-conso.fr/content/comment-dechiffrer-une-attestation-dassurance-construction", "aff": False},
     "ORIAS": {"url": "https://www.orias.fr/", "aff": False},
+    "Amazon ruban de masquage": {"amazon": "ruban de masquage peintre"},
+    "Amazon rouleau laqueur": {"amazon": "rouleau laqueur peinture boiserie"},
+    "Écologie étiquetage COV": {"url": "https://www.ecologie.gouv.fr/politiques-publiques/etiquetage-produits-construction", "aff": False},
 }
 
 TODAY = date.today().isoformat()

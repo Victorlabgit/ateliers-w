@@ -12,6 +12,90 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "finition-peinture-mate-velours-satinee-brillante",
+        "title": "Finition peinture : mate, velours, satinée ou brillante ?",
+        "h1": "Finition peinture : mate, velours, satinée ou brillante ?",
+        "description": "Mate, velours, satinée ou brillante : quelle finition de peinture choisir pièce par pièce ? Murs, plafonds, cuisine, salle de bains, boiseries : le comparatif.",
+        "date": "2026-11-29",
+        "read": 7,
+        "image": "/img/og/finition-peinture-mate-velours-satinee-brillante.jpg",
+        "intro": """<p>À teinte égale, la finition peinture change tout : la façon dont le mur renvoie la lumière, la visibilité de ses défauts et sa résistance au lavage. Une même couleur paraîtra profonde et douce en mat, plus lumineuse en satiné. Choisir la mauvaise finition, c'est s'exposer à un plafond qui révèle chaque bosse ou à un couloir impossible à nettoyer.</p>
+<p>Voici les quatre niveaux de brillance que l'on rencontre en rénovation, du plus mat au plus brillant, avec les pièces où chacun a sa place. Les fabricants les classent selon leur brillant spéculaire, mais les appellations varient d'une marque à l'autre : fiez-vous à la fiche technique du produit. Pour le sol qui ira avec, voyez notre comparatif <a href="/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html">parquet, stratifié, vinyle ou carrelage</a>.</p>""",
+        "verdict": """<ul>
+<li><strong>Plafonds, salon, chambre d'adulte :</strong> le mat, qui absorbe la lumière et discrétise les défauts.</li>
+<li><strong>Chambres (y compris d'enfant), pièces sèches à vivre :</strong> le velours, bon compromis entre rendu et entretien.</li>
+<li><strong>Cuisine, salle de bains, couloir, entrée :</strong> le satiné, qui se lessive, à condition d'avoir un mur bien lisse.</li>
+<li><strong>Portes, plinthes, menuiseries, métal :</strong> le satiné ou le brillant (laque), pour la résistance aux chocs et au nettoyage.</li>
+<li><strong>Appartement à vendre :</strong> mat ou velours clair sur les murs, satiné sur les boiseries, pour des photos sans reflets.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "mat",
+                "name": "Mat",
+                "best_for": "Plafonds, salons, chambres d'adultes, murs un peu irréguliers",
+                "watch": "Pièces de passage, cuisine, salle de bains, chambres d'enfant",
+                "body": """<p>La peinture mate absorbe la lumière au lieu de la renvoyer. C'est ce qui lui donne un rendu profond et élégant, et c'est surtout ce qui la rend précieuse dans les appartements anciens : moins tendue qu'une satinée, elle laisse moins voir les petits défauts du support. C'est la finition de référence pour les plafonds.</p>
+<p>Le revers, rappelé par les fabricants : plus une peinture est mate, plus elle est poreuse. Elle supporte au mieux un nettoyage léger, et les taches s'y incrustent. On l'évite donc dans les couloirs, la cuisine, la salle de bains et les chambres d'enfant. Certaines gammes récentes affichent un mat lessivable : vérifiez la classe de résistance au lavage sur la fiche technique.</p>""",
+                "pros": ["Rendu profond, couleurs denses", "Atténue les petits défauts du mur", "Aucun reflet gênant (idéal en photo)"],
+                "cons": ["Poreuse : retient les taches", "Lavage léger seulement", "Retouches parfois visibles"],
+            },
+            {
+                "id": "velours",
+                "name": "Velours",
+                "best_for": "Chambres, chambres d'enfant, séjours, toutes les pièces sèches",
+                "watch": "Pièces humides et murs très abîmés",
+                "body": """<p>Le velours se situe entre le mat et le satiné : un léger reflet soyeux, presque poudré. Il masque encore légèrement les défauts du support tout en étant nettement plus facile à entretenir qu'un mat ; de nombreuses gammes velours sont annoncées lessivables par leur fabricant.</p>
+<p>C'est la finition « passe-partout » des pièces sèches, souvent le meilleur choix quand on hésite pour un séjour ou une chambre. Elle convient aussi très bien à un appartement que l'on prépare pour la vente : rendu chaleureux, entretien facile pendant les visites.</p>""",
+                "pros": ["Bon compromis rendu / entretien", "Souvent lessivable", "Tolère encore de légers défauts"],
+                "cons": ["Moins couvrante visuellement qu'un mat sur un mur irrégulier", "Pas la plus adaptée aux pièces très humides"],
+            },
+            {
+                "id": "satinee",
+                "name": "Satinée",
+                "best_for": "Cuisine, salle de bains, WC, couloirs, entrée, boiseries",
+                "watch": "Support imparfait : le satin révèle chaque défaut",
+                "body": """<p>La peinture satinée renvoie une partie de la lumière. Moins poreuse que le mat, elle résiste mieux et se lessive : les taches ne s'y installent pas. C'est la finition des pièces humides et des zones de passage où l'on frotte les murs.</p>
+<p>Sa contrainte est la préparation. Plus une peinture est satinée, plus elle est tendue et plus elle souligne les bosses, les raccords d'enduit et les traces de reprise, surtout en blanc. Il faut un support très lisse (rebouchage, ponçage, sous-couche), et c'est souvent là que se joue la différence entre un résultat amateur et un résultat propre. Un {{lien:Amazon ruban de masquage|ruban de masquage de peintre}} aide à obtenir des arrêts nets autour des boiseries.</p>""",
+                "pros": ["Lessivable, résiste aux taches", "Adaptée aux pièces humides et de passage", "Éclaire légèrement la pièce"],
+                "cons": ["Révèle les défauts du mur", "Exige une préparation soignée", "Reflets sur les grandes surfaces"],
+            },
+            {
+                "id": "brillante",
+                "name": "Brillante (laque)",
+                "best_for": "Portes, plinthes, menuiseries, radiateurs, métal, meubles peints",
+                "watch": "Grandes surfaces murales et supports imparfaits",
+                "body": """<p>La finition brillante agit presque comme un miroir. Très fermée, elle est la plus résistante aux chocs et au nettoyage, d'où son usage sur les boiseries, le métal et les meubles. Elle peut aussi donner un effet laqué spectaculaire sur une porte ou un meuble ancien.</p>
+<p>Sur un mur entier, elle montre la moindre imperfection et crée des reflets marqués : elle est rarement conseillée en intérieur sur de grandes surfaces. Pour une application régulière sur les boiseries, on utilise un {{lien:Amazon rouleau laqueur|rouleau laqueur}} ou un pinceau adapté à la laque.</p>""",
+                "pros": ["La plus résistante et la plus facile à nettoyer", "Effet laqué décoratif", "Idéale pour menuiseries et métal"],
+                "cons": ["Montre tous les défauts", "Reflets très marqués sur un mur", "Application plus technique"],
+            },
+        ],
+        "how_to_choose": """<ol>
+<li><strong>Regardez l'état du mur.</strong> Mur ancien, plâtre irrégulier, reprises visibles : restez en mat ou velours, ou prévoyez un vrai travail de préparation avant un satiné.</li>
+<li><strong>Pensez à l'usage de la pièce.</strong> Humidité, éclaboussures, passages, mains d'enfants : il faut une finition lessivable (velours lessivable ou satiné).</li>
+<li><strong>Tenez compte de la lumière.</strong> Une pièce sombre gagne un peu de luminosité avec une finition légèrement satinée ; une pièce très exposée ou rasante supporte mal les reflets.</li>
+<li><strong>Jouez le contraste murs / boiseries.</strong> Murs mats ou velours et boiseries satinées : c'est la combinaison classique, durable et facile à vivre.</li>
+<li><strong>Vérifiez l'étiquette.</strong> Pour l'intérieur, l'étiquette « Émissions dans l'air intérieur » est obligatoire ; la classe A+ correspond aux plus faibles émissions ({{lien:Écologie étiquetage COV|ministère de la Transition écologique}}). Aérez largement pendant et après les travaux.</li>
+</ol>
+<p>Vous préparez une vente ? Notre page <a href="/home-staging-paris.html">home staging à Paris</a> explique comment nous rafraîchissons un appartement avant les photos et les visites. Et si les travaux touchent aux parties communes ou à l'aspect extérieur, lisez <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a></p>""",
+        "faq": [
+            ("Quelle finition de peinture pour un plafond ?",
+             "<p>Le mat, dans la grande majorité des cas. Il absorbe la lumière et n'accroche pas les reflets, ce qui évite de souligner les irrégularités, très visibles en lumière rasante sur un plafond.</p>"),
+            ("Peut-on mettre de la peinture mate dans une salle de bains ?",
+             "<p>C'est déconseillé : la peinture mate est poreuse et supporte mal les lavages répétés. Dans une salle de bains ou une cuisine, on choisit une finition satinée, idéalement un produit conçu pour les pièces humides.</p>"),
+            ("Velours ou satiné pour une chambre d'enfant ?",
+             "<p>Les deux fonctionnent. Le velours garde un rendu plus doux et tolère mieux les petits défauts ; le satiné se nettoie encore plus facilement mais demande un mur bien lisse. Dans tous les cas, vérifiez que la peinture est annoncée lessivable.</p>"),
+            ("Faut-il la même finition sur les murs et les boiseries ?",
+             "<p>Non. La pratique courante est une finition mate ou velours sur les murs et satinée (ou brillante) sur les portes, plinthes et encadrements, plus exposés aux chocs et aux mains.</p>"),
+            ("Combien coûte la peinture d'un appartement ?",
+             "<p>Cela dépend surtout de l'état des murs et du temps de préparation (rebouchage, ponçage, sous-couche), plus que de la finition elle-même. Nous préférons ne pas avancer de chiffre générique : envoyez-nous quelques photos pour un devis précis.</p>"),
+        ],
+        "sources": [
+            ("Tollens — Peinture mat ou satin : quelle finition choisir", "https://tollens.com/conseils/comprendre-la-peinture/peintures-mat-satin"),
+            ("Ministère de la Transition écologique — Étiquetage des produits de construction (émissions dans l'air intérieur)", "https://www.ecologie.gouv.fr/politiques-publiques/etiquetage-produits-construction"),
+        ],
+    },
+    {
         "slug": "revetement-de-sol-parquet-stratifie-vinyle-carrelage",
         "title": "Revêtement de sol : parquet, stratifié, vinyle, carrelage",
         "h1": "Revêtement de sol : parquet, stratifié, vinyle ou carrelage ?",
