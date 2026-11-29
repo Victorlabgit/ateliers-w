@@ -254,7 +254,8 @@ def head(title, description, path, jsonld=(), og_type="website", image="/img/ser
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v={v}">{lds}{umami}{extra}
+<link rel="stylesheet" href="/css/style.css?v={v}">{lds}{umami}
+<script defer src="/js/consent-ga.js" data-ga="G-1BV7QL477K" data-lang="fr" data-privacy="/confidentialite.html"></script>{extra}
 </head>
 """
 
@@ -332,6 +333,7 @@ def footer():
       <div class="footer-legal">
         <a href="/mentions-legales.html">Mentions légales</a>
         <a href="/confidentialite.html">Confidentialité</a>
+        <a href="#" data-cookie-settings>Cookies</a>
         <a href="/liens-affilies.html">Liens affiliés</a>
         <a href="/accessibilite.html">Accessibilité</a>
         <a href="/conditions.html">Conditions d'utilisation</a>
@@ -598,7 +600,7 @@ def build_static_pages():
 """, "Mentions légales")
 
     simple("/confidentialite.html", f"Politique de confidentialité | {BRAND}",
-           "Comment Ateliers W traite vos données : demandes de devis, newsletter, mesure d'audience sans cookie.",
+           "Comment Ateliers W traite vos données : demandes de devis, newsletter, mesure d'audience (Umami, et Google Analytics si vous l'acceptez).",
            "Politique de confidentialité", f"""
 <p>Dernière mise à jour : {fr_date(TODAY)}.</p>
 <h2>Responsable du traitement</h2>
@@ -608,7 +610,8 @@ def build_static_pages():
 <h2>Newsletter</h2>
 <p>Si vous vous inscrivez à « La lettre de l'atelier », nous conservons votre adresse e-mail pour vous envoyer la lettre (base légale : votre consentement). L'inscription se fait en double validation : vous confirmez par un lien reçu par e-mail. Chaque e-mail contient un lien de désinscription ; votre adresse est alors supprimée de la liste d'envoi. L'envoi est assuré par Brevo (Sendinblue SAS, France), dont les serveurs sont situés dans l'Union européenne.</p>
 <h2>Mesure d'audience</h2>
-<p>Nous utilisons Umami Cloud (hébergement dans l'Union européenne) pour compter les visites et les clics de façon anonyme et agrégée. Umami ne dépose aucun cookie et ne collecte aucune donnée permettant de vous identifier ; aucun bandeau de consentement n'est donc nécessaire.</p>
+<p>Nous utilisons Umami Cloud (hébergement dans l'Union européenne) pour compter les visites et les clics de façon anonyme et agrégée, sans cookie ni donnée permettant de vous identifier.</p>
+<p>Uniquement si vous l'acceptez (petite barre en bas de page), nous utilisons aussi Google Analytics 4 (Google Ireland Ltd / Google LLC) pour mieux comprendre la fréquentation du site. Google Analytics dépose des cookies (« _ga… », durée maximale 13 mois) et reçoit l'adresse de la page consultée (sans les paramètres de recherche), des informations sur votre navigateur et une localisation approximative ; Google Analytics 4 ne conserve pas votre adresse IP. Des données peuvent être transférées aux États-Unis dans le cadre du Data Privacy Framework UE–États-Unis. Si vous refusez, rien n'est chargé depuis Google. Votre choix est conservé 13 mois (accord) ou 6 mois (refus) ; vous pouvez le modifier à tout moment avec le lien « Cookies » en bas de chaque page. Voir les <a href="https://policies.google.com/privacy?hl=fr" rel="nofollow noopener" target="_blank">règles de confidentialité de Google</a>.</p>
 <h2>Liens affiliés</h2>
 <p>Lorsque vous cliquez sur un lien affilié, le site partenaire peut déposer ses propres cookies, selon sa propre politique de confidentialité.</p>
 <h2>Vos droits</h2>
