@@ -79,6 +79,11 @@ LINKS = {
     "Service-Public déclaration préalable": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17578", "aff": False},
     "Service-Public ravalement": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36779", "aff": False},
     "ADEME bruit": {"url": "https://agirpourlatransition.ademe.fr/particuliers/proteger-sante/proteger-bruit/isolation-phonique-reduire-nuisances-sonores", "aff": False},
+    "Service-Public garantie décennale": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2034", "aff": False},
+    "Service-Public garanties après réception": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2958", "aff": False},
+    "Service-Public dommages-ouvrage": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2032", "aff": False},
+    "INC attestation assurance": {"url": "https://www.inc-conso.fr/content/comment-dechiffrer-une-attestation-dassurance-construction", "aff": False},
+    "ORIAS": {"url": "https://www.orias.fr/", "aff": False},
 }
 
 TODAY = date.today().isoformat()

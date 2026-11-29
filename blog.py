@@ -14,6 +14,69 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "assurance-decennale-artisan-que-verifier",
+        "title": "Assurance décennale d'un artisan : que vérifier ?",
+        "h1": "Assurance décennale d'un artisan : que vérifier avant de signer ?",
+        "description": "Assurance décennale d'un artisan : ce qu'elle couvre, l'attestation à exiger avec le devis, les 5 points à contrôler et le rôle de la dommages-ouvrage.",
+        "date": "2026-11-29",
+        "category": "Rénovation",
+        "read": 6,
+        "guide": None,
+        "image": "/img/og/assurance-decennale-artisan-que-verifier.jpg",
+        "answer": """<p>L'<strong>assurance décennale d'un artisan</strong> couvre pendant 10 ans après la réception des travaux les dommages graves qui menacent la solidité de l'ouvrage ou le rendent impropre à son usage. Le professionnel doit vous remettre son attestation d'assurance avant l'ouverture du chantier, jointe au devis et à la facture. Vérifiez surtout le nom de l'assuré, la période de validité et les activités couvertes.</p>""",
+        "body": """<p>Avant de signer un devis de rénovation, la question de l'assurance décennale de l'artisan revient toujours, et à raison : c'est elle qui permet de faire réparer un désordre grave des années après la fin du chantier, même si l'entreprise a disparu. Encore faut-il que l'attestation corresponde vraiment à vos travaux. Voici ce qu'en disent {{lien:Service-Public garantie décennale|la fiche officielle de Service-Public}} et l'Institut national de la consommation, et comment nous le lisons au quotidien.</p>
+
+<h2>Ce que couvre la garantie décennale</h2>
+<p>La garantie décennale concerne les constructions neuves, les extensions et aussi les <strong>travaux de rénovation d'un bâtiment existant</strong>. Elle vise les dommages qui compromettent la solidité de l'ouvrage ou le rendent impropre à sa destination, y compris lorsqu'ils touchent un élément d'équipement indissociable du bâti : canalisations, planchers, plafonds, chauffage central, huisseries, installation électrique encastrée. Elle court pendant <strong>10 ans à compter de la réception des travaux</strong>, c'est-à-dire du lendemain de la signature du procès-verbal de réception.</p>
+<p>Elle ne couvre pas tout : un défaut esthétique, l'usure normale ou un manque d'entretien n'en relèvent pas. Et, point souvent ignoré, <strong>seuls les travaux déclarés dans le contrat d'assurance du constructeur sont couverts</strong>. Un plombier assuré pour la plomberie ne l'est pas forcément pour abattre une cloison ou refaire une toiture.</p>
+
+<h2>L'attestation : quand et comment l'obtenir</h2>
+<p>Tout constructeur professionnel lié à vous par un contrat (entreprise générale, artisan, auto-entrepreneur, architecte, maître d'œuvre…) doit être assuré avant le démarrage des travaux. Service-Public précise que l'attestation d'assurance de responsabilité civile décennale <strong>doit être jointe aux devis et à la facture</strong>. Si elle manque, demandez-la par écrit avant de signer : un professionnel sérieux l'envoie sans difficulté.</p>
+<p>Les sous-traitants n'ont pas de lien direct avec vous et sont exclus du champ de la garantie décennale à votre égard : c'est l'entreprise avec laquelle vous signez qui en répond. Demandez donc l'attestation de chaque entreprise avec laquelle vous contractez directement.</p>
+
+<h2>Les 5 points à contrôler sur l'attestation</h2>
+<p>L'{{lien:INC attestation assurance|Institut national de la consommation}} recommande de vérifier :</p>
+<ul>
+<li><strong>le nom de l'assuré</strong> : c'est la même société que celle qui a établi le devis et réalisera les travaux ;</li>
+<li><strong>la période de validité</strong> : l'attestation doit couvrir la date d'ouverture du chantier, pas seulement la date du devis ;</li>
+<li><strong>les activités couvertes</strong> : chaque type de travaux prévu (maçonnerie, plomberie, électricité, menuiserie…) doit y figurer ;</li>
+<li><strong>les plafonds de garantie</strong>, lorsqu'ils sont indiqués, au regard de l'ampleur du chantier ;</li>
+<li><strong>l'assureur lui-même</strong> : son immatriculation peut se vérifier sur le registre de l'{{lien:ORIAS|ORIAS}}. En cas de doute sur l'authenticité du document, l'assureur dont les coordonnées figurent sur l'attestation peut vous le confirmer.</li>
+</ul>
+<p>Conservez l'attestation avec le devis signé, le procès-verbal de réception et les factures : ce sont les pièces qu'on vous demandera en cas de sinistre, ou lors de la vente du logement.</p>
+
+<h2>Décennale, parfait achèvement, biennale : trois garanties différentes</h2>
+<p>Selon {{lien:Service-Public garanties après réception|Service-Public}}, trois garanties se succèdent après la réception :</p>
+<ul>
+<li>la <strong>garantie de parfait achèvement</strong>, 1 an : l'entreprise doit réparer les réserves notées au procès-verbal et les désordres signalés pendant la première année ;</li>
+<li>la <strong>garantie de bon fonctionnement</strong>, 2 ans minimum : elle porte sur les équipements dissociables, comme un ballon d'eau chaude ;</li>
+<li>la <strong>garantie décennale</strong>, 10 ans : les dommages graves décrits plus haut, non décelables à la réception.</li>
+</ul>
+<p>Dans tous les cas, le premier réflexe est un courrier recommandé à l'entreprise décrivant les désordres et fixant un délai de réparation. Si l'entreprise a fermé, la garantie reste mobilisable auprès de son assureur.</p>
+
+<h2>Et l'assurance dommages-ouvrage ?</h2>
+<p>La décennale est l'assurance de l'artisan. La {{lien:Service-Public dommages-ouvrage|dommages-ouvrage}} est celle du maître d'ouvrage : Service-Public indique qu'elle doit être souscrite avant l'ouverture d'un chantier de construction, d'extension ou de rénovation confié à une entreprise. Son intérêt : elle finance la réparation des dommages de nature décennale sans attendre qu'on établisse qui est responsable, puis se retourne contre les entreprises et leurs assureurs. En copropriété, c'est le syndic qui la souscrit pour les travaux votés sur les parties communes. Pour savoir si votre projet est concerné, la fiche officielle et l'{{lien:ANIL|ADIL de votre département}} sont les bons interlocuteurs.</p>
+
+<h2>Notre conseil avant de signer</h2>
+<p>Lisez l'attestation avant le prix : un devis attractif d'une entreprise mal assurée pour les travaux prévus n'est pas une économie. Listez les corps de métier de votre projet et cochez-les un à un sur l'attestation. Pensez aussi aux démarches qui se préparent en parallèle, comme l'<a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">accord de la copropriété</a> ou une <a href="/journal/declaration-prealable-de-travaux-quand-la-deposer.html">déclaration préalable en mairie</a>. Pour une <a href="/renovation-appartement-paris.html">rénovation d'appartement à Paris</a>, nous joignons nos attestations à chaque devis : décrivez-nous votre projet via une <a href="/contact.html">demande de devis</a>.</p>""",
+        "faq": [
+            ("Un artisan est-il obligé de fournir son attestation décennale ?",
+             "<p>Oui. Le professionnel doit remettre l'attestation d'assurance de responsabilité civile décennale avant l'ouverture du chantier, et elle doit être jointe aux devis et à la facture.</p>"),
+            ("La garantie décennale s'applique-t-elle à une rénovation d'appartement ?",
+             "<p>Oui, elle concerne aussi les travaux de rénovation d'un bâtiment existant, dès lors que les dommages menacent la solidité de l'ouvrage ou le rendent impropre à son usage, y compris sur des équipements indissociables comme les canalisations encastrées.</p>"),
+            ("Que faire si l'artisan a fermé son entreprise ?",
+             "<p>La garantie décennale reste mobilisable auprès de l'assureur dont les coordonnées figurent sur l'attestation. Si vous ne les avez pas, le mandataire liquidateur de la procédure peut vous indiquer l'identité de l'assureur.</p>"),
+            ("Quand commence la garantie décennale ?",
+             "<p>Le lendemain de la signature du procès-verbal de réception des travaux, pour une durée de 10 ans. D'où l'importance de faire une réception écrite en fin de chantier.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Garantie décennale des constructeurs", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2034"),
+            ("Service-Public — Garanties après la réception des travaux", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2958"),
+            ("Service-Public — Assurance dommages-ouvrage", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2032"),
+            ("INC — Comment déchiffrer une attestation d'assurance construction ?", "https://www.inc-conso.fr/content/comment-dechiffrer-une-attestation-dassurance-construction"),
+        ],
+    },
+    {
         "slug": "declaration-prealable-de-travaux-quand-la-deposer",
         "title": "Déclaration préalable de travaux : quand la déposer ?",
         "h1": "Déclaration préalable de travaux : quand est-elle obligatoire ?",
