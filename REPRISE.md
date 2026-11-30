@@ -41,14 +41,15 @@ But n° 1 : demandes de devis (/contact.html). Ensuite : inscrits à la newslett
 - Comptes rendus des tâches : dossier Google Drive « Ateliers W — journal des tâches » (1DCXJZwdQEBlPt1fH4_hEmtMzfaNEXFu-).
 
 ## Tâches programmées (nom → rôle)
-- « Ateliers W — article du blog » (8 h 26 / 11 h 26 / 14 h 26) → un article du Journal par jour, publié + indexation demandée.
-- « Ateliers W — nouveau guide (3x/semaine) » (dim/mer/ven, 16 h 34 / 19 h 34 / 21 h 34) → un guide comparatif.
-- « Ateliers W — réponses aux commentaires » (14 h 16 / 20 h 16) → réponses sur nos posts, signalements.
-- « Ateliers W — affiliations » (17 h 28 / 21 h 28) → suivi Awin 3169228 + Amazon, ajout des liens approuvés ; se désactive seule quand tout est tranché.
+Allégées le 30/11/2026 pour économiser les tokens (62 → 22 passages/semaine) : un seul créneau par jour, consigne « lire le texte des pages, capture seulement si nécessaire ».
+- « Ateliers W — article du blog » (11 h 26) → un article du Journal par jour, publié + indexation demandée.
+- « Ateliers W — nouveau guide (3x/semaine) » (dim/mer/ven, 19 h 34) → un guide comparatif.
+- « Ateliers W — réponses aux commentaires » (20 h 16) → lit d'abord les notifications et s'arrête s'il n'y a rien ; sinon réponses et signalements.
+- « Ateliers W — affiliations » (lundi et jeudi 21 h 28) → suivi Awin 3169228 + Amazon, ajout des liens approuvés ; se désactive seule quand tout est tranché.
 - « Ateliers W — newsletter « La lettre de l'atelier » » (jeudi 8 h 52, seulement le 1er jeudi du mois) → crée et programme l'envoi à 10 h (prochain : jeudi 3/12).
-- « Ateliers W — rapport du lundi » (9 h 38 / 13 h 38 / 17 h 38) → rapport hebdo dans Drive.
-- « Ateliers W — récap du soir » (22 h 12) → un message récapitulatif au propriétaire.
-- Désactivée : « Ateliers W — post du jour ».
+- « Ateliers W — rapport du lundi » (13 h 38 / 17 h 38) → rapport hebdo dans Drive.
+- Toutes ces tâches sont liées à l'ordinateur : leur modèle ne peut être changé que depuis une conversation Claude ouverte sur cet ordinateur (toutes sur Opus pour l'instant).
+- Désactivées : « Ateliers W — récap du soir » (remplacée par « Récap du soir — toutes marques », 22 h 31) et « Ateliers W — post du jour ».
 - Partagées avec les autres marques : « Réseaux sociaux — production hebdo » (dim/lun), « Réseaux sociaux — contrôle quotidien » (21 h 13), « Synchro Mon QG » (7 h 46).
 - Les tâches qui utilisent le navigateur intégré exigent que l'ordinateur soit allumé avec l'app Claude ouverte.
 
