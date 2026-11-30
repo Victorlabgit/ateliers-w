@@ -13,6 +13,7 @@ But n° 1 : demandes de devis (/contact.html). Ensuite : inscrits à la newslett
 - Fichiers : build.py (gabarit, LEGAL, LINKS, AMAZON_TAG, NEWSLETTER_ACTION, SOCIAL), content.py (GUIDES), blog.py (POSTS), services.py (4 pages services Paris), docs/js/main.js (écrit à la main), social/ (visuels).
 - Contenu : 3 guides (plan de travail, revêtement de sol, finition peinture), 4 articles du Journal, 4 pages services.
 - Search Console vérifiée, sitemap envoyé le 27/11 ; Google n'avait encore rien indexé au 27/11.
+- Bing Webmaster Tools : FAIT. ateliers-w.com importé depuis Search Console le 27/11 (constaté le 30/11), dans le compte Microsoft du propriétaire qui contient aussi les sites des autres marques (toujours vérifier le site sélectionné). Sitemap importé : 17 URL découvertes au 27/11 (le sitemap actuel en compte 21). Une entrée fautive « sitemap.xmlsitemap.xml » (erreur, 0 URL) a aussi été importée : à supprimer dans Bing (et dans Search Console si elle y figure).
 - Newsletter « La lettre de l'atelier » prête sur Brevo, 1 seul abonné (adresse de test).
 - Amazon Partenaires actif, 8 clics / 0 commande sur 30 jours (28/11).
 
@@ -52,8 +53,8 @@ But n° 1 : demandes de devis (/contact.html). Ensuite : inscrits à la newslett
 - Les tâches qui utilisent le navigateur intégré exigent que l'ordinateur soit allumé avec l'app Claude ouverte.
 
 ## Reste à faire
-1. Bing Webmaster Tools (import depuis Search Console) — prochaine action.
-2. Fiche Google Business Profile (zone desservie Paris, adresse masquée), puis avis Google d'anciens clients.
+1. Bing : supprimer l'entrée fautive « sitemap.xmlsitemap.xml » et renvoyer https://ateliers-w.com/sitemap.xml (avec accord du propriétaire).
+2. Fiche Google Business Profile — prochaine action (zone desservie Paris, adresse masquée), puis avis Google d'anciens clients.
 3. Annuaires : PagesJaunes, Houzz (même nom, site et e-mail partout).
 4. Rapatrier dans docs/img/ les photos encore hébergées chez Wix (accueil, galerie).
 5. Plus tard : Maisons du Monde, Leroy Merlin, etc. sur d'autres réseaux (Effiliation, CJ, Kwanko, Affilae).
