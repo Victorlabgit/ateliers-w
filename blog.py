@@ -14,6 +14,69 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "annonce-immobiliere-mentions-obligatoires-photos",
+        "title": "Annonce immobilière : mentions obligatoires et photos",
+        "h1": "Annonce immobilière : les mentions obligatoires et des photos qui donnent envie de visiter",
+        "description": "Annonce immobilière de vente : prix et honoraires, DPE, dépenses d'énergie, copropriété, Géorisques… les mentions obligatoires, puis comment préparer les photos.",
+        "date": "2026-11-30",
+        "category": "Home staging",
+        "read": 6,
+        "guide": "finition-peinture-mate-velours-satinee-brillante",
+        "image": "/img/og/annonce-immobiliere-mentions-obligatoires-photos.jpg",
+        "answer": """<p>Une <strong>annonce immobilière</strong> de vente doit notamment afficher le prix et les honoraires selon des règles précises, les classes énergie et climat du DPE, l'estimation des dépenses annuelles d'énergie, un renvoi vers Géorisques et, pour un appartement, les informations sur la copropriété. Les photos ne sont pas obligatoires, mais ce sont elles qui déclenchent la visite : elles doivent montrer le bien tel qu'il est, simplement sous son meilleur jour.</p>""",
+        "body": """<p>Sur les portails, une annonce immobilière se lit en quelques secondes : les photos d'abord, puis le prix, la surface et l'étiquette énergie. Avant de soigner la mise en scène, il faut donc que le texte soit complet et conforme. Voici les mentions que liste {{lien:Service-Public annonce vente|la fiche officielle de Service-Public}}, puis notre méthode pour préparer un appartement avant la séance photo.</p>
+
+<h2>Prix et honoraires : un affichage encadré</h2>
+<p>Quand le bien est vendu par un professionnel, l'annonce doit indiquer clairement qui paie les honoraires. S'ils sont <strong>à la charge de l'acheteur</strong>, elle affiche le prix honoraires inclus, le prix hors honoraires et le montant des honoraires en pourcentage. S'ils sont <strong>à la charge du vendeur</strong>, elle affiche le prix de vente honoraires inclus et le précise. L'agence doit aussi faire figurer ses références d'immatriculation (numéro SIREN notamment). L'annonce mentionne enfin la situation géographique, la superficie et la composition du logement.</p>
+
+<h2>DPE : classes énergie et climat, dépenses d'énergie</h2>
+<p>Pour un logement soumis au DPE, l'annonce affiche la <strong>classe énergie</strong> (de A à G) et la <strong>classe climat</strong> (émissions de gaz à effet de serre), de façon lisible et en couleur, comme le rappelle l'{{lien:ANIL mentions DPE annonces|ANIL}}. Elle indique aussi l'<strong>estimation du montant annuel des dépenses d'énergie</strong> pour un usage standard, telle qu'elle figure sur le DPE, avec l'année de référence des prix de l'énergie utilisés. Pour un logement classé F ou G, la mention « <strong>logement à consommation énergétique excessive</strong> » est obligatoire.</p>
+<p>Conséquence pratique : le DPE doit être réalisé <em>avant</em> la mise en ligne de l'annonce, pas au moment du compromis. Il fait partie du dossier de <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires pour vendre un appartement</a>, que vous avez intérêt à lancer dès la décision de vendre. Les règles d'affichage évoluent régulièrement : la fiche {{lien:Service-Public DPE|Service-Public sur le DPE}} fait foi.</p>
+
+<h2>Risques et copropriété : les mentions souvent oubliées</h2>
+<p>Toute annonce de vente doit indiquer que les informations sur les risques auxquels le bien est exposé sont disponibles sur le site {{lien:Géorisques}}, avec l'adresse du site. Pour un lot en copropriété, ce qui est le cas de la plupart des appartements parisiens, l'annonce précise en outre :</p>
+<ul>
+<li>que le bien est soumis au statut de la copropriété ;</li>
+<li>le nombre de lots de la copropriété ;</li>
+<li>le montant moyen annuel des charges payées par le vendeur ;</li>
+<li>le cas échéant, les procédures en cours liées aux difficultés de la copropriété (plan de sauvegarde, par exemple).</li>
+</ul>
+<p>Ces informations se trouvent dans les documents du syndic (appels de charges, procès-verbaux d'assemblée générale). Rassemblez-les tôt : ce sont aussi celles que les acheteurs demanderont en visite.</p>
+
+<h2>Annonce trompeuse : ce qu'il faut éviter</h2>
+<p>Service-Public rappelle qu'une annonce peut constituer une <strong>pratique commerciale trompeuse</strong> si elle induit en erreur sur les caractéristiques du bien, une infraction pénale prévue par le Code de la consommation. Cela vaut pour le texte comme pour les images : une photo retouchée qui efface une fissure, ajoute une vue ou agrandit artificiellement une pièce trompe l'acheteur, et la visite le révèle de toute façon. Le home staging consiste à <strong>désencombrer, réparer et mettre en valeur</strong>, jamais à maquiller. Si un rendu de projet ou un mobilier virtuel est utilisé, il doit être présenté comme tel.</p>
+
+<h2>Préparer l'appartement avant les photos</h2>
+<p>Les photos ne figurent pas parmi les mentions obligatoires, mais elles conditionnent le nombre de visites. Notre méthode, avant chaque séance :</p>
+<ul>
+<li><strong>Désencombrer</strong> : retirer objets personnels, photos de famille, accumulation sur les plans de travail et dans la salle de bains. Une pièce dégagée paraît plus grande, sans aucune retouche.</li>
+<li><strong>Réparer les petits défauts</strong> : trous de chevilles, joints noircis, ampoules grillées, poignées qui tiennent mal. Ce sont les détails qui inquiètent un acheteur.</li>
+<li><strong>Neutraliser les murs</strong> si besoin : une teinte claire et une finition mate ou velours évitent les reflets sur les photos (voir notre guide <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">mate, velours, satinée ou brillante</a>).</li>
+<li><strong>Soigner la lumière</strong> : ouvrir rideaux et volets, photographier aux heures où le logement est le mieux éclairé, allumer les lampes pour éviter les coins sombres.</li>
+<li><strong>Donner une fonction à chaque pièce</strong> : une pièce vide ou un « débarras » se lit mal en photo ; un mobilier simple aide à comprendre les volumes.</li>
+</ul>
+<p>Les photos doivent ensuite couvrir toutes les pièces principales, dans un ordre logique, et refléter fidèlement l'état du logement.</p>
+
+<h2>Comment nous pouvons vous aider</h2>
+<p>Préparer un bien pour l'annonce mêle petits travaux, mise en scène et prise de vue. C'est précisément l'objet de notre <a href="/home-staging-paris.html">home staging à Paris</a> et de nos <a href="/photos-immobilieres-paris.html">photos immobilières</a> : nos artisans font la remise en état, puis nous mettons en scène et photographions le bien. Si des travaux plus importants sont envisagés, pensez aux règles de la <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">copropriété</a>. Pour un appartement à préparer, décrivez-nous le bien via une <a href="/contact.html">demande de devis</a>.</p>""",
+        "faq": [
+            ("La classe énergie doit-elle figurer dans une annonce de vente ?",
+             "<p>Oui, pour les logements soumis au DPE : l'annonce affiche la classe énergie et la classe climat, ainsi que l'estimation des dépenses annuelles d'énergie avec l'année de référence des prix. Un logement classé F ou G doit porter la mention « logement à consommation énergétique excessive ».</p>"),
+            ("Un particulier qui vend seul doit-il respecter ces mentions ?",
+             "<p>Les obligations liées au DPE et aux risques visent les annonces de vente de logements, qu'elles soient publiées par un professionnel ou non ; les règles d'affichage des honoraires et d'immatriculation concernent les professionnels. En cas de doute sur votre situation, l'ADIL de votre département peut vous renseigner gratuitement.</p>"),
+            ("Quelles informations sur la copropriété faut-il indiquer ?",
+             "<p>Le fait que le bien est en copropriété, le nombre de lots, le montant moyen annuel des charges payées par le vendeur et, le cas échéant, les procédures en cours liées aux difficultés de la copropriété.</p>"),
+            ("Peut-on retoucher les photos d'une annonce immobilière ?",
+             "<p>Corriger l'exposition ou la balance des couleurs est courant. En revanche, une retouche qui modifie les caractéristiques du bien (masquer un défaut, ajouter une vue, agrandir une pièce) peut constituer une pratique commerciale trompeuse.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Que doit indiquer l'annonce d'une vente immobilière ?", "https://www.service-public.gouv.fr/particuliers/vosdroits/F32061"),
+            ("Service-Public — Diagnostic de performance énergétique (DPE)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F16096"),
+            ("ANIL — DPE : mentions obligatoires dans les annonces et les baux", "https://www.anil.org/aj-dpe-mentions-obligatoires-annonces-baux-immobiliers/"),
+            ("Géorisques", "https://www.georisques.gouv.fr/"),
+        ],
+    },
+    {
         "slug": "assurance-decennale-artisan-que-verifier",
         "title": "Assurance décennale d'un artisan : que vérifier ?",
         "h1": "Assurance décennale d'un artisan : que vérifier avant de signer ?",

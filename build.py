@@ -87,6 +87,9 @@ LINKS = {
     "Amazon ruban de masquage": {"amazon": "ruban de masquage peintre"},
     "Amazon rouleau laqueur": {"amazon": "rouleau laqueur peinture boiserie"},
     "Écologie étiquetage COV": {"url": "https://www.ecologie.gouv.fr/politiques-publiques/etiquetage-produits-construction", "aff": False},
+    "Service-Public annonce vente": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32061", "aff": False},
+    "ANIL mentions DPE annonces": {"url": "https://www.anil.org/aj-dpe-mentions-obligatoires-annonces-baux-immobiliers/", "aff": False},
+    "Géorisques": {"url": "https://www.georisques.gouv.fr/", "aff": False},
 }
 
 TODAY = date.today().isoformat()
