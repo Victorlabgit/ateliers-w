@@ -90,6 +90,8 @@ LINKS = {
     "Service-Public annonce vente": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32061", "aff": False},
     "ANIL mentions DPE annonces": {"url": "https://www.anil.org/aj-dpe-mentions-obligatoires-annonces-baux-immobiliers/", "aff": False},
     "Géorisques": {"url": "https://www.georisques.gouv.fr/", "aff": False},
+    "ADEME éclairage": {"url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/meubler-equiper/bien-choisir-eclairage", "aff": False},
+    "Santé.fr LED lumière bleue": {"url": "https://www.sante.fr/led-les-recommandations-de-lanses-pour-limiter-lexposition-la-lumiere-bleue", "aff": False},
 }
 
 TODAY = date.today().isoformat()

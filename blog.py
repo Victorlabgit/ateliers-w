@@ -14,6 +14,67 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "ampoule-led-comment-choisir-lumens-kelvins",
+        "title": "Ampoule LED : comment choisir lumens, kelvins et culot",
+        "h1": "Ampoule LED : comment choisir lumens, kelvins et culot, pièce par pièce",
+        "description": "Ampoule LED : comment choisir les lumens, la température de couleur en kelvins, le culot et la classe énergie, pièce par pièce, pour bien éclairer chez vous.",
+        "date": "2026-12-01",
+        "category": "Décoration",
+        "read": 6,
+        "guide": "finition-peinture-mate-velours-satinee-brillante",
+        "image": "/img/og/ampoule-led-comment-choisir-lumens-kelvins.jpg",
+        "answer": """<p>Pour choisir une <strong>ampoule LED</strong>, on ne raisonne plus en watts mais en <strong>lumens</strong> (la quantité de lumière), puis on choisit la <strong>température de couleur</strong> en kelvins : sous 3 000 K pour une lumière chaude dans le salon et les chambres, au-delà de 4 000 K pour une lumière plus froide et dynamique. Il reste à vérifier le <strong>culot</strong> du luminaire et la classe énergie, de A à G, sur l'emballage.</p>""",
+        "body": """<p>Dans un appartement parisien, souvent sur cour ou au rez-de-chaussée, l'éclairage artificiel fait autant pour l'ambiance que la peinture ou le sol. Or, depuis la fin des ampoules à incandescence et halogènes, choisir une ampoule LED demande de lire l'emballage autrement. Voici la méthode que nous appliquons sur nos chantiers, appuyée sur les {{lien:ADEME éclairage|conseils de l'ADEME pour bien choisir son éclairage}}.</p>
+
+<h2>Lumens, pas watts : la bonne unité pour choisir une ampoule LED</h2>
+<p>Les watts mesurent une consommation, pas une luminosité. Pour une LED, c'est le nombre de <strong>lumens</strong> qui compte : plus il est élevé, plus l'ampoule éclaire. L'ADEME rappelle qu'il est inutile d'équiper tout le logement avec la même luminosité :</p>
+<ul>
+<li><strong>Cuisine, bureau, plan de travail</strong> : un très bon éclairage, car on y fait des gestes de précision.</li>
+<li><strong>Plafonniers des pièces de vie</strong> : un éclairage moyen à fort.</li>
+<li><strong>Lecture ou travail</strong> : un éclairage moyen, de préférence avec une ampoule dépolie, sans regarder les LED directement.</li>
+<li><strong>Chevet, coin télévision</strong> : un appoint plus doux suffit.</li>
+<li><strong>Couloirs, escaliers</strong> : les LED éclairent tout de suite à pleine puissance, elles conviennent donc aux lieux de passage.</li>
+</ul>
+<p>Pensez aussi aux murs : un mur ou un abat-jour sombre absorbe la lumière et oblige à prendre des ampoules plus puissantes, donc plus gourmandes. Des murs clairs, avec une finition adaptée (voir notre guide <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">mate, velours, satinée ou brillante</a>), font une partie du travail.</p>
+
+<h2>Température de couleur : des kelvins pour l'ambiance</h2>
+<p>La température de couleur s'exprime en <strong>kelvins (K)</strong>. Selon l'ADEME, plus elle est basse, plus la lumière tire vers le jaune chaud et reposant (moins de 3 000 K), proche des anciennes ampoules : c'est l'idéal pour une chambre ou un salon. Plus elle est élevée, plus elle tend vers le bleu (plus de 4 000 K) et crée une ambiance dynamique, adaptée à une cuisine ou une salle de bains.</p>
+<p>Un conseil d'atelier : gardez <strong>la même température de couleur dans une même pièce</strong>. Un plafonnier froid à côté d'une lampe chaude donne un éclairage incohérent, qui fait paraître les murs de deux couleurs différentes. Testez aussi votre future teinte de peinture sous l'ampoule que vous allez réellement utiliser : un blanc cassé ne rend pas pareil sous une lumière chaude et sous une lumière froide.</p>
+
+<h2>Lumière bleue : ce que recommande l'ANSES</h2>
+<p>L'ANSES a confirmé la toxicité de la lumière bleue pour la rétine et ses effets sur le sommeil en cas d'exposition le soir. Elle précise toutefois que les éclairages domestiques à LED de type « <strong>blanc chaud</strong> » ne se distinguent pas des éclairages traditionnels et présentent un faible risque. Elle recommande de <strong>privilégier le blanc chaud (moins de 3 000 K)</strong> pour l'éclairage de la maison, et de limiter les écrans avant le coucher, surtout pour les enfants ({{lien:Santé.fr LED lumière bleue|recommandations de l'ANSES sur Santé.fr}}). En pratique : réservez les teintes froides aux pièces de travail et gardez du blanc chaud dans les chambres et le séjour.</p>
+
+<h2>Le culot : la vérification à faire avant d'acheter</h2>
+<p>Rien de plus frustrant qu'une ampoule qui ne rentre pas. Regardez la référence du culot sur l'ancienne ampoule ou sur le luminaire. Les plus courants, d'après l'ADEME :</p>
+<ul>
+<li><strong>E27</strong> : grosse vis (27 mm) ; <strong>E14</strong> : vis étroite (14 mm) ;</li>
+<li><strong>B22</strong> : baïonnette (22 mm) ;</li>
+<li><strong>GU10</strong> : broches, pour les spots en 230 V ; <strong>GU5.3</strong> : broches, pour les spots basse tension (12 V).</li>
+</ul>
+<p>En rénovation, choisir des luminaires aux culots standards facilite les remplacements.</p>
+
+<h2>Étiquette énergie et emballage : ce qu'il faut lire</h2>
+<p>Les ampoules sont classées sur l'<strong>étiquette énergie de A à G</strong>, A étant la plus efficace. L'échelle a été revue par l'Union européenne pour remplacer l'ancienne, de A+++ à D : il y a donc moins de produits en A, ce qui est normal. L'étiquette indique aussi la consommation pour 1 000 heures d'utilisation. L'emballage doit mentionner le culot, la classe énergétique, les lumens, la durée de vie et la puissance en watts.</p>
+<p>Deux nuances utiles. La <strong>durée de vie</strong> affichée est une moyenne dans des conditions données, pas une garantie : une ampoule peut durer moins. Et si votre luminaire est équipé d'un variateur, vérifiez que l'ampoule est indiquée comme <strong>variable</strong> (dimmable) sur l'emballage. L'ADEME rappelle aussi que les LED chauffent peu mais doivent pouvoir refroidir : un luminaire trop fermé les use plus vite. En fin de vie, une LED se rapporte en magasin ou en déchèterie pour être recyclée.</p>
+
+<h2>Comment nous pouvons vous aider</h2>
+<p>Un éclairage réussi se pense dès les plans : emplacement des points lumineux, spots, appliques, interrupteurs et variateurs, en lien avec les couleurs et les matériaux. C'est ce que nous faisons dans nos projets de <a href="/design-interieur-paris.html">design intérieur</a> et de <a href="/renovation-appartement-paris.html">rénovation d'appartement à Paris</a>. Et si vous préparez une vente, la lumière compte aussi pour les <a href="/journal/annonce-immobiliere-mentions-obligatoires-photos.html">photos de l'annonce</a>. Pour un projet, décrivez-nous votre logement via une <a href="/contact.html">demande de devis</a>.</p>""",
+        "faq": [
+            ("Combien de lumens faut-il pour une pièce ?",
+             "<p>Cela dépend de l'usage : il faut un éclairage fort là où l'on fait des gestes précis (cuisine, bureau), moyen à fort pour le plafonnier d'une pièce de vie, plus doux pour un chevet. La couleur des murs compte aussi : des murs sombres demandent plus de lumens. Le nombre de lumens est indiqué sur l'emballage.</p>"),
+            ("Quelle température de couleur choisir pour une chambre ?",
+             "<p>Un blanc chaud, sous 3 000 K. L'ADEME le conseille pour les chambres et le salon, et l'ANSES recommande de privilégier ce type d'éclairage à la maison pour limiter l'exposition à la lumière riche en bleu.</p>"),
+            ("Quelle est la différence entre un culot E27 et E14 ?",
+             "<p>Ce sont deux culots à vis : E27 correspond à une grosse vis de 27 mm de diamètre, E14 à une vis étroite de 14 mm. Le B22 est un culot à baïonnette, et GU10 ou GU5.3 sont des culots à broches pour spots.</p>"),
+            ("Pourquoi trouve-t-on peu d'ampoules classées A ?",
+             "<p>Parce que l'étiquette énergie a été refondue avec une échelle de A à G plus exigeante, qui remplace l'ancienne échelle A+++ à D. Elle laisse de la marge pour les progrès techniques à venir.</p>"),
+        ],
+        "sources": [
+            ("ADEME — 10 conseils pour bien choisir son éclairage", "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/meubler-equiper/bien-choisir-eclairage"),
+            ("Santé.fr (ANSES) — LED : les recommandations pour limiter l'exposition à la lumière bleue", "https://www.sante.fr/led-les-recommandations-de-lanses-pour-limiter-lexposition-la-lumiere-bleue"),
+        ],
+    },
+    {
         "slug": "annonce-immobiliere-mentions-obligatoires-photos",
         "title": "Annonce immobilière : mentions obligatoires et photos",
         "h1": "Annonce immobilière : les mentions obligatoires et des photos qui donnent envie de visiter",
