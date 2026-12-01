@@ -55,7 +55,8 @@ Allégées le 30/11/2026 pour économiser les tokens (62 → 22 passages/semaine
 
 ## Reste à faire
 1. Bing : supprimer l'entrée fautive « sitemap.xmlsitemap.xml » et renvoyer https://ateliers-w.com/sitemap.xml (avec accord du propriétaire).
-2. Fiche Google Business Profile — prochaine action (zone desservie Paris, adresse masquée), puis avis Google d'anciens clients.
+2. Prospection des pros (agences, marchands de biens, promoteurs) — EN COURS (01/12) : modèles et règles dans PROSPECTION.md (racine), tableau Drive « Ateliers W — prospection » (5 agences vérifiées), mention RGPD ajoutée sur /confidentialite.html. Envoi depuis contactateliersw@gmail.com (« Envoyer en tant que » contact@ateliers-w.com non configuré : il faudrait une boîte d'envoi IONOS). Tâche programmée pas encore créée : le mode d'envoi (brouillons à valider ou envoi automatique) attend la décision du propriétaire.
+3. Fiche Google Business Profile (zone desservie Paris, adresse masquée), puis avis Google d'anciens clients.
 3. Annuaires : PagesJaunes, Houzz (même nom, site et e-mail partout).
 4. Rapatrier dans docs/img/ les photos encore hébergées chez Wix (accueil, galerie).
 5. Plus tard : Maisons du Monde, Leroy Merlin, etc. sur d'autres réseaux (Effiliation, CJ, Kwanko, Affilae).
