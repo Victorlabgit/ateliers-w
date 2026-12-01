@@ -6,12 +6,14 @@ Lu par la tâche programmée « Ateliers W — prospection ». Dépôt PUBLIC : 
 - Cibles : agences immobilières, marchands de biens, promoteurs (réhabilitation, petits programmes) à Paris et petite couronne.
 - E-mail : uniquement l'adresse professionnelle générique publiée par l'entreprise elle-même (site, mentions légales, fiche réseau FNAIM/Orpi/Foncia…). Jamais une adresse devinée, reconstruite ou nominative trouvée ailleurs. Noter la page source dans le tableau.
 - Pas d'adresse d'un particulier, pas de mandataire indépendant (adresse personnelle).
-- Envoi depuis le Gmail de la marque (contactateliersw@gmail.com, slot vérifié par le titre de l'onglet), nom « Ateliers W ». Jamais depuis l'adresse personnelle du propriétaire ni le Gmail d'une autre marque.
+- Envoi depuis le Gmail de la marque (compte contactateliersw@gmail.com, slot vérifié par le titre de l'onglet) avec l'expéditeur « Ateliers W <contact@ateliers-w.com> » (configuré le 01/12/2026 : « Envoyer en tant que » via smtp.gmail.com:587, adresse par défaut ; SPF du domaine = forwardemail + _spf.google.com). Jamais depuis l'adresse personnelle du propriétaire ni le Gmail d'une autre marque.
+- Des e-mails de prospection ont déjà été envoyés à la main depuis ce Gmail avant le 01/12 : toujours vérifier « in:sent to:<adresse> » ET le nom de la structure avant d'écrire.
+- Mode actuel : BROUILLONS uniquement. L'agent prépare, le propriétaire relit et clique sur Envoyer.
 - Aucun nom de personne, aucun prix, délai chiffré, référence client ou réalisation inventée. Offre réelle : visite puis devis détaillé poste par poste (ne pas écrire « gratuit »).
 - Une entreprise = un premier e-mail + 2 relances maximum (J+5 ouvrés, J+12 ouvrés). Arrêt immédiat après une réponse, un « STOP », un refus ou un rebond.
 - Réseaux (Orpi, Foncia, Laforêt…) : au plus 2 agences du même réseau par semaine.
 - Montée progressive (domaine neuf) : 10 envois/jour max la 1re semaine, puis +10 par semaine. Arrêt immédiat au moindre avertissement Gmail ou si les rebonds se multiplient.
-- Avant CHAQUE envoi : lire le champ « De » et vérifier « Ateliers W <contact@ateliers-w.com> » (ou, tant que l'envoi en tant que contact@ n'est pas configuré, « Ateliers W <contactateliersw@gmail.com> »). Jamais l'adresse personnelle du propriétaire.
+- Avant CHAQUE envoi : lire le champ « De » et vérifier « Ateliers W <contact@ateliers-w.com> » . Jamais l'adresse personnelle du propriétaire.
 - Anti-doublon : avant chaque e-mail, rechercher « in:sent to:<adresse> » dans le Gmail de la marque ; s'il existe déjà, ne pas renvoyer.
 - Mettre le tableau de suivi à jour juste après chaque envoi, pas en fin de salve.
 - Réponses : rechercher « to:contact@ateliers-w.com » (et les réponses au Gmail de la marque) ; ranger les fils sous le libellé « Prospection ». Un « STOP » est respecté pour toujours.
