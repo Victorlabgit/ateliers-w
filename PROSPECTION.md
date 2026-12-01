@@ -10,7 +10,12 @@ Lu par la tâche programmée « Ateliers W — prospection ». Dépôt PUBLIC : 
 - Aucun nom de personne, aucun prix, délai chiffré, référence client ou réalisation inventée. Offre réelle : visite puis devis détaillé poste par poste (ne pas écrire « gratuit »).
 - Une entreprise = un premier e-mail + 2 relances maximum (J+5 ouvrés, J+12 ouvrés). Arrêt immédiat après une réponse, un « STOP », un refus ou un rebond.
 - Réseaux (Orpi, Foncia, Laforêt…) : au plus 2 agences du même réseau par semaine.
-- Montée progressive : semaine 1 = 5 envois/jour max, semaine 2 = 10, ensuite 15 max.
+- Montée progressive (domaine neuf) : 10 envois/jour max la 1re semaine, puis +10 par semaine. Arrêt immédiat au moindre avertissement Gmail ou si les rebonds se multiplient.
+- Avant CHAQUE envoi : lire le champ « De » et vérifier « Ateliers W <contact@ateliers-w.com> » (ou, tant que l'envoi en tant que contact@ n'est pas configuré, « Ateliers W <contactateliersw@gmail.com> »). Jamais l'adresse personnelle du propriétaire.
+- Anti-doublon : avant chaque e-mail, rechercher « in:sent to:<adresse> » dans le Gmail de la marque ; s'il existe déjà, ne pas renvoyer.
+- Mettre le tableau de suivi à jour juste après chaque envoi, pas en fin de salve.
+- Réponses : rechercher « to:contact@ateliers-w.com » (et les réponses au Gmail de la marque) ; ranger les fils sous le libellé « Prospection ». Un « STOP » est respecté pour toujours.
+- L'agent ne tape jamais de mot de passe ni de code et ne se connecte/déconnecte d'aucun compte : le propriétaire s'en charge.
 - Informations RGPD : page /confidentialite.html, section « Prospection auprès des professionnels ».
 
 ## Objets
