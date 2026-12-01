@@ -60,9 +60,9 @@ Allégées le 30/11/2026 pour économiser les tokens (62 → 22 passages/semaine
 3. Houzz (profil GRATUIT, ne pas payer Houzz Pro) : profil https://www.houzz.fr/pro/ateliers-w/ateliersw (compte contactateliersw@gmail.com). Corrigé le 01/12 : nom « Ateliers W », site https://ateliers-w.com (était ateliersw.com sans tiret), Instagram/Facebook/LinkedIn, description (rénovation, home staging, design, photos). Adresse masquée. Reste à faire par le propriétaire : photos du diaporama (0/6, l'ajout de fichiers ne marche pas dans le navigateur intégré : depuis l'appli Houzz ou un navigateur normal) et avis de vrais anciens clients (« Collectez des avis », au moins 3).
 4. Fiche Google Business Profile (zone desservie Paris, adresse masquée), puis avis Google d'anciens clients.
 5. Annuaires : PagesJaunes (même nom, site et e-mail partout).
-4. Rapatrier dans docs/img/ les photos encore hébergées chez Wix (accueil, galerie).
-5. Plus tard : Maisons du Monde, Leroy Merlin, etc. sur d'autres réseaux (Effiliation, CJ, Kwanko, Affilae).
-6. Un jour : double authentification Awin ; photo et description détaillée du profil Awin.
+6. Rapatrier dans docs/img/ les photos encore hébergées chez Wix (accueil, galerie).
+7. Plus tard : Maisons du Monde, Leroy Merlin, etc. sur d'autres réseaux (Effiliation, CJ, Kwanko, Affilae).
+8. Un jour : double authentification Awin ; photo et description détaillée du profil Awin.
 
 ## Problèmes connus
 - Awin n'est pas connecté dans le navigateur intégré : le suivi ne lit que les e-mails. Le propriétaire doit s'y connecter (compte 3169228).
