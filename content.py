@@ -12,6 +12,103 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "douche-italienne-ou-receveur-extra-plat",
+        "title": "Douche à l'italienne ou receveur extra-plat ?",
+        "h1": "Douche à l'italienne ou receveur extra-plat : que choisir ?",
+        "description": "Douche à l'italienne carrelée, receveur à carreler ou receveur extra-plat : que choisir pour une salle de bains à Paris ? Hauteur, évacuation, étanchéité.",
+        "date": "2026-12-02",
+        "read": 8,
+        "image": "/img/og/douche-italienne-ou-receveur-extra-plat.jpg",
+        "intro": """<p>Remplacer une baignoire par une douche de plain-pied est l'un des travaux les plus demandés dans les salles de bains parisiennes. Mais « douche à l'italienne » recouvre plusieurs techniques très différentes : un sol carrelé façonné en pente sur place, un receveur à carreler préfabriqué, ou un receveur extra-plat posé ou encastré. Elles n'exigent ni la même hauteur sous le sol, ni le même niveau d'exigence sur l'étanchéité.</p>
+<p>En appartement, tout se joue sur une question : peut-on loger l'évacuation et sa pente sous le sol, sans toucher à la dalle de l'immeuble ? Voici les cinq solutions que nous comparons avant chaque chantier de salle de bains, de la plus intégrée à la plus simple. Nous ne donnons pas de prix : ils dépendent surtout de l'existant (plancher, évacuations, murs). Pour le revêtement du reste de la pièce, voyez aussi notre comparatif <a href="/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html">parquet, stratifié, vinyle ou carrelage</a>.</p>""",
+        "verdict": """<ul>
+<li><strong>Vraie douche de plain-pied, sur mesure, sol continu :</strong> la douche à l'italienne carrelée sur chape, si la hauteur sous le sol le permet.</li>
+<li><strong>Peu de hauteur disponible mais envie d'un sol continu :</strong> l'évacuation murale ou le receveur à carreler à pente intégrée.</li>
+<li><strong>Plain-pied avec une pose plus sûre et plus rapide :</strong> le receveur extra-plat encastré à fleur du sol.</li>
+<li><strong>Petit budget, location, vente prochaine, plancher intouchable :</strong> le receveur extra-plat posé sur le sol, avec un ressaut de quelques centimètres.</li>
+<li><strong>Accessibilité (âge, mobilité réduite) :</strong> une solution sans ressaut, avec un sol antidérapant ; des aides comme MaPrimeAdapt' peuvent la financer sous conditions.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "italienne-carrelee",
+                "name": "Douche à l'italienne carrelée sur chape",
+                "best_for": "Grandes douches sur mesure, sol continu de la pièce à la douche, rénovation lourde",
+                "watch": "Hauteur sous le sol, pentes, étanchéité : aucun défaut n'est toléré",
+                "body": """<p>C'est la douche à l'italienne « traditionnelle » : le sol est façonné sur place avec une pente vers un siphon de sol ou un caniveau, puis recouvert d'un système d'étanchéité (natte ou enduit) et de carrelage. Elle s'adapte à toutes les formes et à tous les formats de carreaux, et le même carrelage peut couvrir toute la salle de bains.</p>
+<p>C'est aussi la solution la plus exigeante. Le guide de {{lien:Saint-Gobain douche italienne|La Maison Saint-Gobain}} le résume : l'étanchéité d'une douche à l'italienne « ne supporte aucun défaut ». Il faut traiter le sol, les murs et surtout les jonctions, et loger le siphon et la pente d'évacuation sous le sol. En appartement, on ne peut pas toujours décaisser : il faut alors surélever le sol, ce qui recrée une marche, ou reprendre les canalisations jusqu'à la colonne. Le carrelage doit être adapté aux pieds nus mouillés (antidérapant).</p>""",
+                "pros": ["Totalement sur mesure (forme, format, carrelage)", "Sol continu, rendu le plus haut de gamme", "Aucun bac visible"],
+                "cons": ["Demande de la hauteur sous le sol pour l'évacuation", "Étanchéité très exigeante, à confier à un professionnel assuré", "Chantier le plus long et le plus lourd"],
+            },
+            {
+                "id": "evacuation-murale",
+                "name": "Plain-pied avec évacuation murale",
+                "best_for": "Rénovation en appartement quand on ne peut pas percer ou creuser le sol",
+                "watch": "Il faut une cloison ou un doublage technique derrière la douche",
+                "body": """<p>Variante de la douche carrelée : au lieu d'un siphon dans le sol, l'eau est récupérée en pied de mur et l'évacuation passe dans une cloison technique (bâti-support en applique). Le fabricant {{lien:Geberit plain-pied|Geberit}} présente cette solution comme adaptée aux rénovations et aux espaces réduits, avec un carrelage de sol sans interruption.</p>
+<p>Elle supprime la grille au sol et une partie des contraintes de hauteur, mais demande de créer un doublage derrière la douche, ce qui prend quelques centimètres de profondeur sur la pièce. La pente du sol vers le mur et l'étanchéité restent à réaliser avec le même soin qu'une douche à l'italienne classique.</p>""",
+                "pros": ["Pas de siphon dans le sol", "Sol carrelé continu, très épuré", "Souvent la clé d'un plain-pied en étage"],
+                "cons": ["Nécessite une cloison ou un doublage technique", "Mêmes exigences d'étanchéité que la version carrelée", "Moins courant : poseur habitué indispensable"],
+            },
+            {
+                "id": "receveur-a-carreler",
+                "name": "Receveur à carreler (pente intégrée)",
+                "best_for": "Rendu d'une douche carrelée avec une base préfabriquée plus fiable",
+                "watch": "Formats et position de la bonde imposés par le fabricant",
+                "body": """<p>C'est un panneau préfabriqué, léger, qui intègre déjà les pentes jusqu'à la bonde et que l'on recouvre de carrelage. Les fabricants de ces systèmes (par exemple le receveur Fundo de wedi présenté par {{lien:Saint-Gobain receveur à carreler|La Maison Saint-Gobain}}) le décrivent comme étanche et découpable, pour une pose de plain-pied, sur réhausse ou en angle.</p>
+<p>Il évite de façonner la pente à la main, qui est l'étape la plus délicate d'une douche à l'italienne, tout en gardant un carrelage continu. Il faut en revanche choisir parmi les formats et les positions d'évacuation proposés, et respecter strictement le système d'étanchéité du fabricant aux raccords avec les murs et le sol.</p>""",
+                "pros": ["Pentes faites en usine, régulières", "Faible épaisseur, adapté à la rénovation", "Carrelage continu comme une douche maçonnée"],
+                "cons": ["Formats et emplacements de bonde imposés", "Jonctions à traiter avec le système du fabricant", "Reste un chantier de carreleur"],
+            },
+            {
+                "id": "receveur-encastre",
+                "name": "Receveur extra-plat encastré",
+                "best_for": "Plain-pied simple et fiable, salles de bains familiales",
+                "watch": "Il faut encastrer le receveur et son siphon dans le sol",
+                "body": """<p>Un receveur extra-plat (résine, céramique, acier émaillé ou matériau minéral selon les gammes) est posé de façon que sa surface arrive au niveau du sol fini. Visuellement, on obtient une douche de plain-pied ; techniquement, la pente et l'étanchéité de la zone de douche sont assurées par le receveur lui-même.</p>
+<p>C'est souvent le meilleur compromis en rénovation : moins de risques qu'une douche entièrement carrelée, un entretien simple, de nombreux formats et coloris. La condition reste la même : il faut pouvoir loger le receveur, ses pieds et sa bonde dans l'épaisseur du sol, d'où l'importance de faire vérifier le plancher et le trajet des évacuations avant de choisir.</p>""",
+                "pros": ["Plain-pied avec une étanchéité plus simple", "Surface d'un seul tenant, facile à nettoyer", "Pose plus rapide qu'une douche carrelée"],
+                "cons": ["Encastrement à prévoir dans le sol", "Formats standards (découpe possible selon les matériaux)", "Joint périphérique à surveiller et refaire"],
+            },
+            {
+                "id": "receveur-pose",
+                "name": "Receveur extra-plat posé sur le sol",
+                "best_for": "Petits budgets, location, préparation d'une vente, plancher qu'on ne peut pas toucher",
+                "watch": "Il reste une petite marche : ce n'est pas une douche de plain-pied",
+                "body": """<p>Le receveur extra-plat est simplement posé sur le sol existant (sur pieds réglables ou sur un lit de pose), avec sa bonde au-dessus du plancher. La {{lien:Saint-Gobain douche italienne|Maison Saint-Gobain}} rappelle que les bondes et receveurs extra-plats limitent le décrochement à quelques centimètres, là où une douche carrelée surélevée imposerait une vraie marche.</p>
+<p>C'est la solution la plus rapide et la moins invasive pour remplacer une baignoire, et elle suffit largement pour moderniser une salle de bains avant de vendre ou de louer. Elle laisse toutefois un petit ressaut, moins adapté à une personne à mobilité réduite, et la pente d'évacuation sous le receveur doit rester suffisante.</p>""",
+                "pros": ["Aucune intervention lourde sur le sol", "Chantier le plus court", "Facile à remplacer plus tard"],
+                "cons": ["Petit ressaut à l'entrée de la douche", "Rendu moins intégré", "Moins adapté à la perte d'autonomie"],
+            },
+        ],
+        "how_to_choose": """<ol>
+<li><strong>Faites mesurer la hauteur disponible.</strong> Tout dépend de l'épaisseur du sol et du trajet vers la descente d'eaux usées : c'est ce relevé, pas le catalogue, qui dit si un vrai plain-pied est possible.</li>
+<li><strong>Vérifiez les règles de la copropriété.</strong> Les travaux restent privatifs, mais toucher aux canalisations communes ou percer la dalle demande en général l'accord de l'assemblée générale ({{lien:Service-Public copropriété|service-public.fr}}). Lisez aussi <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a></li>
+<li><strong>Exigez une étanchéité sous carrelage</strong> dans toute la zone de douche (et pas seulement un joint), surtout au-dessus d'un voisin. Un dégât des eaux par infiltration coûte bien plus cher que l'étanchéité.</li>
+<li><strong>Pensez à l'accessibilité.</strong> Remplacer une baignoire par une douche fait partie des travaux finançables par {{lien:Service-Public MaPrimeAdapt|MaPrimeAdapt'}}, sous conditions d'âge ou de handicap et de ressources, et à condition d'attendre l'accord de l'Anah avant de commencer.</li>
+<li><strong>Vérifiez l'assurance de l'artisan.</strong> Une douche à l'italienne mal faite se révèle souvent après plusieurs mois : demandez l'attestation décennale (voir <a href="/journal/assurance-decennale-artisan-que-verifier.html">assurance décennale : que vérifier ?</a>).</li>
+</ol>
+<p>Côté entretien, quelle que soit la solution, une {{lien:Amazon raclette douche|raclette de douche}} après usage limite le calcaire sur la paroi et les joints.</p>""",
+        "faq": [
+            ("Peut-on faire une douche à l'italienne dans un appartement ?",
+             "<p>Oui, dans la plupart des cas, mais pas toujours avec un sol parfaitement de plain-pied. Si l'on ne peut pas décaisser le sol, on passe par une évacuation murale, un receveur à carreler de faible épaisseur ou un léger rehaussement. Un relevé sur place permet de trancher.</p>"),
+            ("Quelle différence entre douche à l'italienne et receveur extra-plat ?",
+             "<p>Dans une douche à l'italienne, c'est le sol carrelé lui-même qui forme la pente et doit être rendu étanche. Avec un receveur extra-plat, la pente et l'étanchéité de la zone de douche sont assurées par un bac préfabriqué, posé sur le sol ou encastré à fleur.</p>"),
+            ("Une douche à l'italienne fuit-elle plus souvent ?",
+             "<p>Le risque vient de la mise en œuvre : pentes mal réglées, jonctions murs / sol mal traitées, étanchéité incomplète. Bien faite par un professionnel assuré, avec un système d'étanchéité complet, elle est fiable. Un receveur réduit le nombre de points critiques.</p>"),
+            ("Faut-il une autorisation pour remplacer une baignoire par une douche ?",
+             "<p>Pas d'autorisation d'urbanisme pour des travaux intérieurs. En copropriété, l'accord de l'assemblée générale est nécessaire si les travaux touchent aux parties communes (dalle, colonne d'évacuation). Un locataire doit obtenir l'accord de son bailleur.</p>"),
+            ("Combien coûte une douche à l'italienne ?",
+             "<p>Cela dépend avant tout de l'existant : dépose de la baignoire, état du plancher, trajet des évacuations, surface à carreler. Nous ne donnons pas de fourchette générique : envoyez-nous des photos et les dimensions de votre salle de bains pour un devis précis.</p>"),
+        ],
+        "sources": [
+            ("La Maison Saint-Gobain — Installer une douche à l'italienne", "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/equipement-de-la-salle-de-bain/installer-une-douche-l-italienne"),
+            ("La Maison Saint-Gobain — Receveur de douche à carreler Fundo Primo", "https://www.lamaisonsaintgobain.fr/innovation-produit/receveur-de-douche-carreler-fundo-primo"),
+            ("Geberit — Solutions pour douches à zéro ressaut (brochure)", "https://geberit.fr/_assets/local-media/catalogues/fichiers-pdf/brochure-zero-ressaut-bd.pdf"),
+            ("Service-Public.fr — MaPrimeAdapt' : travaux d'adaptation du logement à la perte d'autonomie", "https://www.service-public.gouv.fr/particuliers/vosdroits/F37501"),
+        ],
+        "cta": "Vous voulez remplacer votre baignoire par une douche dans un appartement à Paris ? Nous venons relever la hauteur disponible et les évacuations, puis vous proposons la solution adaptée.",
+    },
+    {
         "slug": "finition-peinture-mate-velours-satinee-brillante",
         "title": "Finition peinture : mate, velours, satinée ou brillante ?",
         "h1": "Finition peinture : mate, velours, satinée ou brillante ?",

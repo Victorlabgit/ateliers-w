@@ -95,6 +95,11 @@ LINKS = {
     "Service-Public plan pluriannuel": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36760", "aff": False},
     "Légifrance L721-2": {"url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043977384", "aff": False},
     "Santé.fr LED lumière bleue": {"url": "https://www.sante.fr/led-les-recommandations-de-lanses-pour-limiter-lexposition-la-lumiere-bleue", "aff": False},
+    "Saint-Gobain douche italienne": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/equipement-de-la-salle-de-bain/installer-une-douche-l-italienne", "aff": False},
+    "Saint-Gobain receveur à carreler": {"url": "https://www.lamaisonsaintgobain.fr/innovation-produit/receveur-de-douche-carreler-fundo-primo", "aff": False},
+    "Geberit plain-pied": {"url": "https://geberit.fr/_assets/local-media/catalogues/fichiers-pdf/brochure-zero-ressaut-bd.pdf", "aff": False},
+    "Service-Public MaPrimeAdapt": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F37501", "aff": False},
+    "Amazon raclette douche": {"amazon": "raclette douche paroi vitrée"},
 }
 
 TODAY = date.today().isoformat()
