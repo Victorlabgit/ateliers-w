@@ -31,13 +31,13 @@ SITE = "https://ateliers-w.com"
 BRAND = "Ateliers W"
 EMAIL = "contact@ateliers-w.com"  # redirigée vers la boîte Gmail de la marque (Forward Email, DNS IONOS)
 
-# Mentions légales : rempli dès que les informations sont fournies (aucun nom de personne).
+# Mentions légales : identité légale de l'éditeur (décision de Victor du 02/12/2026 : nom affiché seulement sur cette page).
 LEGAL = {
-    "forme": "Entreprise individuelle, nom commercial « W. »",
-    "siret": "832 267 801 00013",
-    "rcs": "Inscrite au RCS et au RNE sous le SIREN 832 267 801",
-    "siege": "14 route de Cercy-la-Tour, 58300 Saint-Hilaire-Fontaine",
-    "tva": "FR38832267801",
+    "forme": "Victor Wagner EI, nom commercial « W. », micro-entrepreneur",
+    "siret": "832 267 801 00013 (SIREN 832 267 801)",
+    "rcs": "Registre national des entreprises (RNE)",
+    "siege": "14 route de Cercy-la-Tour, 58300 Saint-Hilaire-Fontaine, France",
+    "tva": "TVA non applicable, article 293 B du Code général des impôts",
 }
 
 # Mesure d'audience Umami Cloud (EU). Vide = pas de script.
@@ -596,16 +596,16 @@ def build_static_pages():
 
     lg = LEGAL
     ident = "".join(f"<li>{lab} : {esc(v)}</li>" for lab, v in [
-        ("Forme juridique", lg["forme"]), ("SIRET", lg["siret"]), ("Immatriculation", lg["rcs"]),
-        ("Siège social", lg["siege"]), ("TVA intracommunautaire", lg["tva"])] if v)
+        ("Éditeur", lg["forme"]), ("SIRET", lg["siret"]), ("Immatriculation", lg["rcs"]),
+        ("Adresse", lg["siege"]), ("TVA", lg["tva"])] if v)
     simple("/mentions-legales.html", f"Mentions légales | {BRAND}", "Mentions légales du site ateliers-w.com.",
            "Mentions légales", f"""
 <h2>Éditeur du site</h2>
 <ul>
-  <li>{BRAND}, entreprise de rénovation, home staging, design d'intérieur et communication immobilière.</li>
   {ident}
+  <li>Site : {BRAND}, conseil en décoration, home staging, design d'intérieur et guides pratiques.</li>
   <li>Contact : <a href="mailto:{EMAIL}">{EMAIL}</a></li>
-  <li>Directeur de la publication : le représentant légal de {BRAND}.</li>
+  <li>Directeur de la publication : Victor Wagner</li>
 </ul>
 <h2>Hébergement</h2>
 <p>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis — <a href="https://github.com" rel="noopener">github.com</a>.</p>
