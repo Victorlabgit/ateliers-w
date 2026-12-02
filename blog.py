@@ -14,6 +14,70 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "fonds-de-travaux-copropriete-comment-ca-marche",
+        "title": "Fonds de travaux en copropriété : comment ça marche ?",
+        "h1": "Fonds de travaux en copropriété : comment ça marche, et que devient-il à la vente ?",
+        "description": "Fonds de travaux en copropriété : qui est concerné, cotisation minimale, usage, lien avec le plan pluriannuel et ce qu'il devient quand vous vendez votre lot.",
+        "date": "2026-12-02",
+        "category": "Copropriété",
+        "read": 6,
+        "guide": None,
+        "image": "/img/og/fonds-de-travaux-copropriete-comment-ca-marche.jpg",
+        "answer": """<p>Le <strong>fonds de travaux en copropriété</strong> est une épargne obligatoire du syndicat des copropriétaires, alimentée chaque année par une cotisation d'au moins 5 % du budget prévisionnel (et au moins 2,5 % du montant des travaux du plan pluriannuel lorsqu'un plan a été adopté). Il sert à financer les gros travaux, pas l'entretien courant. Quand vous vendez, les sommes versées restent à la copropriété, sauf accord avec l'acheteur prévu dans l'acte.</p>""",
+        "body": """<p>Dans un immeuble parisien, ravalement, toiture, colonnes d'eau ou isolation finissent toujours par arriver à l'ordre du jour. Le fonds de travaux en copropriété a été créé pour que ces dépenses ne tombent pas d'un coup. Voici comment il fonctionne, d'après les fiches {{lien:Service-Public fonds de travaux|Service-Public}} vérifiées en 2026, et ce qu'il change concrètement pour un copropriétaire qui rénove, achète ou vend.</p>
+
+<h2>Quelles copropriétés doivent avoir un fonds de travaux ?</h2>
+<p>Toutes les copropriétés d'immeubles à destination totale ou partielle d'habitation sont concernées, quel que soit leur nombre de lots. L'obligation s'est étendue par étapes : depuis 2023 pour les plus de 200 lots, depuis 2024 pour celles de 51 à 200 lots, et depuis le 1<sup>er</sup> janvier 2025 pour celles jusqu'à 50 lots.</p>
+<p>Seule exception de principe : un immeuble neuf. Le fonds doit être constitué à l'issue d'une période de dix ans à compter de la réception des travaux de construction.</p>
+<p>La création du fonds n'a pas à être votée, puisqu'elle est imposée par la loi. L'assemblée générale vote en revanche, une fois, l'ouverture d'un compte bancaire séparé au nom du syndicat, puis, chaque année, le montant de la cotisation.</p>
+
+<h2>Combien faut-il cotiser ?</h2>
+<p>La loi fixe un plancher, calculé sur des montants propres à chaque immeuble :</p>
+<ul>
+<li><strong>sans plan pluriannuel de travaux adopté</strong> : au moins 5 % du budget prévisionnel de la copropriété ;</li>
+<li><strong>avec un plan adopté</strong> : au moins 2,5 % du montant des travaux prévus au plan, et au moins 5 % du budget prévisionnel.</li>
+</ul>
+<p>L'assemblée générale peut voter davantage, à la majorité absolue (article 25 de la loi de 1965) ; si la résolution recueille au moins un tiers des voix sans être adoptée, un second vote immédiat à la majorité simple est possible. Elle peut aussi suspendre les cotisations quand le fonds dépasse le montant du budget prévisionnel, ou dépasse de 50 % le montant des travaux prévus au plan.</p>
+<p>Chaque copropriétaire paie selon sa quote-part de charges communes, qu'il habite l'immeuble ou le loue. Votre part réelle dépend donc du budget de votre immeuble et de vos tantièmes : c'est le syndic qui peut vous la donner, appel de fonds à l'appui.</p>
+
+<h2>À quoi sert l'argent, et à quoi il ne sert pas</h2>
+<p>Le fonds finance les dépenses qui sortent du budget courant :</p>
+<ul>
+<li>les travaux imposés par la réglementation ou votés en assemblée générale ;</li>
+<li>l'élaboration du plan pluriannuel de travaux et, le cas échéant, du diagnostic technique global ;</li>
+<li>les travaux prévus au plan adopté ;</li>
+<li>les travaux urgents décidés par le syndic pour la sauvegarde de l'immeuble, et les travaux de sauvegarde, de santé, de sécurité ou d'économies d'énergie non prévus au plan.</li>
+</ul>
+<p>Il ne paie pas l'entretien courant (ménage des parties communes, petites réparations, contrats d'entretien), qui relève du budget prévisionnel. L'argent est placé sur un compte rémunéré au nom du syndicat, et les intérêts lui restent acquis.</p>
+
+<h2>Le lien avec le plan pluriannuel de travaux</h2>
+<p>Depuis le 1<sup>er</sup> janvier 2025, les copropriétés d'habitation de plus de quinze ans doivent en principe faire établir un projet de {{lien:Service-Public plan pluriannuel|plan pluriannuel de travaux}} par un professionnel qualifié : liste des travaux nécessaires sur dix ans, estimation de la performance énergétique visée, coût sommaire, hiérarchie et échéancier. Une dispense est possible si un diagnostic technique global ne fait apparaître aucun besoin de travaux sur dix ans.</p>
+<p>Une fois adopté par l'assemblée générale, ce plan devient la feuille de route de l'immeuble, et le fonds de travaux sa caisse. Chaque chantier du plan reste ensuite soumis à un vote sur sa réalisation et son financement. Pour un copropriétaire, c'est un document précieux : il dit quels travaux communs sont prévus, et quand.</p>
+
+<h2>Que devient le fonds quand vous vendez votre lot ?</h2>
+<p>Les cotisations versées sont attachées au lot et appartiennent définitivement au syndicat. Le vendeur ne peut donc pas les récupérer auprès de la copropriété. Vendeur et acheteur peuvent toutefois convenir, dans l'acte de vente, que l'acheteur rembourse au vendeur la part non encore utilisée ; cette somme s'ajoute alors au prix.</p>
+<p>Côté acheteur, la loi impose de lui transmettre dès la promesse de vente, selon l'{{lien:Légifrance L721-2|article L721-2 du code de la construction et de l'habitation}}, le montant de la part du fonds rattachée au lot, la dernière cotisation versée par le vendeur, ainsi que le plan pluriannuel adopté ou, à défaut, son projet. Ces documents s'ajoutent aux <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires pour vendre un appartement</a>. Un fonds bien alimenté et un plan clair rassurent ; un ravalement imminent sans réserve suffisante mérite d'être anticipé dans la négociation.</p>
+
+<h2>Ce que cela change pour vos propres travaux</h2>
+<p>Le fonds de travaux concerne les parties communes. Vos travaux privatifs (cuisine, salle de bains, sols, peinture) restent à votre charge et, pour la plupart, sans vote de l'assemblée générale ; les règles sont détaillées dans notre article sur les <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété et l'autorisation de l'AG</a>.</p>
+<p>Notre conseil : avant de lancer une <a href="/renovation-appartement-paris.html">rénovation d'appartement</a>, lisez le plan pluriannuel de votre immeuble. Si le remplacement des colonnes ou des fenêtres communes est prévu dans deux ans, mieux vaut caler votre salle de bains ou vos menuiseries sur ce calendrier que de refaire deux fois. Nous pouvons vous aider à organiser votre chantier autour de ces échéances : décrivez votre projet dans une <a href="/contact.html">demande de devis</a>. Pour une question juridique sur votre copropriété, l'{{lien:ANIL|ADIL de votre département}} renseigne gratuitement.</p>""",
+        "faq": [
+            ("Le fonds de travaux est-il obligatoire dans une petite copropriété ?",
+             "<p>Oui. Depuis le 1<sup>er</sup> janvier 2025, l'obligation s'applique aux copropriétés à destination totale ou partielle d'habitation quel que soit leur nombre de lots, une fois passés dix ans après la réception de l'immeuble.</p>"),
+            ("Peut-on récupérer sa part du fonds de travaux en vendant ?",
+             "<p>Pas auprès de la copropriété : les sommes restent au syndicat. Vendeur et acheteur peuvent en revanche prévoir dans l'acte que l'acheteur rembourse la part non utilisée, en plus du prix.</p>"),
+            ("Le fonds de travaux peut-il payer l'entretien courant ?",
+             "<p>Non. L'entretien courant est financé par le budget prévisionnel. Le fonds est réservé aux travaux hors budget : travaux votés ou imposés, plan pluriannuel, travaux urgents de sauvegarde.</p>"),
+            ("Que se passe-t-il si la copropriété ne cotise pas assez ?",
+             "<p>La loi ne prévoit pas de sanction directe. Un copropriétaire peut contester la décision devant le tribunal judiciaire, ou demander au syndic d'inscrire la question à l'ordre du jour ; un avocat est alors recommandé.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Fonds de travaux mis en place dans les copropriétés", "https://www.service-public.gouv.fr/particuliers/vosdroits/F34026"),
+            ("Service-Public — Plan pluriannuel de travaux (PPT) dans les copropriétés", "https://www.service-public.gouv.fr/particuliers/vosdroits/F36760"),
+            ("Légifrance — Article L721-2 du code de la construction et de l'habitation", "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043977384"),
+        ],
+    },
+    {
         "slug": "ampoule-led-comment-choisir-lumens-kelvins",
         "title": "Ampoule LED : comment choisir lumens, kelvins et culot",
         "h1": "Ampoule LED : comment choisir lumens, kelvins et culot, pièce par pièce",

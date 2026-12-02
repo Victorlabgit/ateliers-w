@@ -91,6 +91,9 @@ LINKS = {
     "ANIL mentions DPE annonces": {"url": "https://www.anil.org/aj-dpe-mentions-obligatoires-annonces-baux-immobiliers/", "aff": False},
     "Géorisques": {"url": "https://www.georisques.gouv.fr/", "aff": False},
     "ADEME éclairage": {"url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/meubler-equiper/bien-choisir-eclairage", "aff": False},
+    "Service-Public fonds de travaux": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34026", "aff": False},
+    "Service-Public plan pluriannuel": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36760", "aff": False},
+    "Légifrance L721-2": {"url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043977384", "aff": False},
     "Santé.fr LED lumière bleue": {"url": "https://www.sante.fr/led-les-recommandations-de-lanses-pour-limiter-lexposition-la-lumiere-bleue", "aff": False},
 }
 
