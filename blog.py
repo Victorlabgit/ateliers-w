@@ -14,6 +14,79 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "travaux-logement-loue-droits-bailleur",
+        "title": "Travaux dans un logement loué : droits du bailleur",
+        "h1": "Travaux dans un logement loué : ce que le bailleur peut faire, et comment s'y prendre",
+        "description": "Travaux dans un logement loué : lesquels le bailleur peut imposer, comment prévenir le locataire, jours interdits, baisse de loyer et bon moment pour rénover.",
+        "date": "2026-12-03",
+        "category": "Vendre / louer",
+        "read": 6,
+        "guide": "revetement-de-sol-parquet-stratifie-vinyle-carrelage",
+        "image": "/img/og/travaux-logement-loue-droits-bailleur.jpg",
+        "answer": """<p>Le bailleur peut réaliser des <strong>travaux dans un logement loué</strong> : entretien, mise aux normes de décence, amélioration ou rénovation énergétique, et le locataire doit lui laisser l'accès. Il doit d'abord lui remettre une notification écrite (nature et modalités des travaux), ne pas intervenir les samedis, dimanches et jours fériés sans son accord exprès, et baisser le loyer si les travaux durent plus de 21 jours.</p>""",
+        "body": """<p>Une fenêtre qui ferme mal, une salle de bains à reprendre, une isolation à faire avant que le DPE ne bloque la relocation : à Paris et en Île-de-France, beaucoup de propriétaires se demandent s'ils peuvent lancer des <strong>travaux dans un logement loué</strong> sans attendre le départ du locataire. La réponse est oui, à condition de respecter la loi du 6 juillet 1989 et quelques règles de forme. Voici l'essentiel, d'après la fiche {{lien:Service-Public travaux bailleur|Service-Public sur les travaux à la charge du propriétaire}} et l'{{lien:Légifrance loi 1989 article 7|article 7 de la loi de 1989}}, vérifiés en décembre 2026.</p>
+
+<h2>Quels travaux le bailleur peut-il faire pendant le bail ?</h2>
+<p>Le locataire doit permettre l'accès au logement pour la préparation et l'exécution de plusieurs catégories de travaux :</p>
+<ul>
+<li><strong>l'entretien normal et le maintien en état</strong> du logement (un volet défectueux, une installation vétuste) ;</li>
+<li><strong>les travaux de décence</strong>, nécessaires pour que le logement respecte les critères du logement décent ;</li>
+<li><strong>l'amélioration</strong> des parties communes ou des parties privatives de l'immeuble ;</li>
+<li><strong>l'amélioration de la performance énergétique</strong>, par exemple l'isolation ou le remplacement de fenêtres.</li>
+</ul>
+<p>À l'inverse, les réparations locatives (menu entretien courant) restent à la charge du locataire, et le bailleur ne paie pas les dégâts causés par la faute de celui-ci. Les réparations dues à la vétusté ou à la force majeure restent, elles, à la charge du propriétaire.</p>
+
+<h2>Comment prévenir le locataire ?</h2>
+<p>Avant le début du chantier, le bailleur remet au locataire une <strong>notification de travaux</strong>, en main propre ou par lettre recommandée avec accusé de réception. Elle précise :</p>
+<ul>
+<li>la nature des travaux : amélioration recherchée, caractère urgent, gain de performance énergétique visé ;</li>
+<li>les modalités : date de début, durée prévue, besoin d'accès au logement.</li>
+</ul>
+<p>Dans la pratique, une notification claire évite la plupart des litiges. Joindre le devis ou un planning de l'entreprise, indiquer les pièces concernées et prévoir comment le locataire pourra continuer à cuisiner ou se laver aide à faire accepter le chantier.</p>
+
+<h2>Jours interdits, baisse de loyer et travaux abusifs</h2>
+<p>La loi pose trois garde-fous en faveur de l'occupant :</p>
+<ul>
+<li><strong>Pas de travaux les samedis, dimanches et jours fériés</strong> sans l'accord exprès du locataire.</li>
+<li><strong>Une baisse de loyer</strong> proportionnelle à la durée des travaux lorsqu'ils durent plus de 21 jours.</li>
+<li><strong>Un recours contre les abus</strong> : si les travaux sont abusifs ou vexatoires, ne correspondent pas à la notification ou rendent le logement impossible ou dangereux à utiliser, le locataire peut demander au juge des contentieux de la protection de les interrompre ou de les interdire. Des dommages et intérêts pour trouble de jouissance sont possibles, et le bail peut être résilié si des réparations urgentes rendent le logement inhabitable.</li>
+</ul>
+<p>Pour un bailleur, ces règles plaident pour un chantier bien préparé : matériaux commandés à l'avance, corps de métier enchaînés sans temps mort, durée annoncée réaliste.</p>
+
+<h2>Pendant le bail ou entre deux locataires ?</h2>
+<p>Une petite intervention (remplacement d'un équipement, reprise d'une fenêtre) se fait sans difficulté en site occupé. Pour une rénovation plus lourde, cuisine, salle de bains, sols ou isolation par l'intérieur, la période entre deux locations reste en général la plus simple : logement vide, pas de notification ni de baisse de loyer, et un chantier qui avance plus vite.</p>
+<p>C'est aussi le bon moment pour repenser les finitions qui s'usent le plus vite en location : un sol résistant (voir le <a href="/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html">comparatif parquet, stratifié, vinyle et carrelage</a>) et une peinture lessivable dans les pièces de passage. Si le logement est en copropriété et que les travaux touchent aux parties communes ou à l'aspect extérieur (fenêtres, façade), pensez à l'autorisation de l'assemblée générale, détaillée dans l'article sur les <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété</a>.</p>
+
+<h2>Et si c'est le locataire qui réclame des travaux ?</h2>
+<p>Quand un locataire signale un problème qui relève du propriétaire, il doit continuer à payer son loyer. Il avertit d'abord le bailleur, puis le met en demeure par lettre recommandée. Faute de réponse dans les deux mois, il peut saisir la commission départementale de conciliation ou un conciliateur de justice, puis le juge, qui peut obliger le propriétaire à faire les travaux ou autoriser le locataire à les faire et à se faire rembourser.</p>
+<p>Le bail peut aussi contenir une <strong>clause travaux</strong> lorsque le logement n'est pas en bon état d'usage à l'entrée : le locataire réalise certains travaux aux frais du propriétaire, déduits du loyer. La clause précise la nature des travaux, les modalités de déduction, sa durée et le dédommagement en cas de départ anticipé ; elle ne peut pas porter sur les travaux de décence.</p>
+
+<h2>Préparer un chantier en site occupé</h2>
+<p>Quelques réflexes facilitent les choses pour tout le monde :</p>
+<ul>
+<li>vérifier l'<a href="/journal/assurance-decennale-artisan-que-verifier.html">assurance décennale de l'entreprise</a> avant de signer le devis ;</li>
+<li>faire chiffrer les travaux par lots, pour pouvoir étaler les interventions si le locataire reste en place ;</li>
+<li>pour des travaux énergétiques, faire refaire le DPE ensuite, puisque l'étiquette conditionne la possibilité de relouer (voir la {{lien:Service-Public DPE|fiche DPE de Service-Public}}) ;</li>
+<li>en cas de doute sur un point juridique (hausse de loyer après travaux, zone tendue, litige), interroger l'{{lien:ANIL|ADIL de votre département}}, qui renseigne gratuitement.</li>
+</ul>
+<p>Vous préparez la rénovation d'un appartement loué, ou d'un logement qui se libère bientôt à Paris ? Décrivez le logement, la date de départ ou les contraintes d'occupation dans une <a href="/contact.html">demande de devis</a> : le chantier pourra être organisé lot par lot ou entre deux locations, avec un planning détaillé à remettre au locataire. Voir aussi la page <a href="/renovation-appartement-paris.html">rénovation d'appartement à Paris</a>.</p>""",
+        "faq": [
+            ("Le locataire peut-il refuser l'accès pour des travaux ?",
+             "<p>Non, s'il s'agit de travaux d'entretien, de décence, d'amélioration ou de performance énergétique notifiés au préalable : la loi l'oblige à permettre l'accès, hors samedis, dimanches et jours fériés sauf accord exprès. Il peut en revanche saisir le juge si les travaux sont abusifs, vexatoires ou non conformes à la notification.</p>"),
+            ("À partir de quand le loyer doit-il baisser pendant des travaux ?",
+             "<p>Lorsque les travaux durent plus de 21 jours, le loyer est réduit en proportion de leur durée. En cas de désaccord sur le montant, la commission départementale de conciliation ou un conciliateur de justice peuvent être saisis.</p>"),
+            ("Quelle forme doit prendre la notification de travaux ?",
+             "<p>Un écrit remis en main propre ou envoyé par lettre recommandée avec accusé de réception, avant le début des travaux, qui indique leur nature et leurs modalités : date de début, durée, besoin d'accès au logement.</p>"),
+            ("Le bailleur peut-il augmenter le loyer après des travaux ?",
+             "<p>Seulement dans les cas prévus par la loi (clause du bail, renouvellement), et les règles sont plus strictes dans les zones tendues comme Paris et une grande partie de l'Île-de-France. Avant toute hausse, renseignez-vous auprès de l'ADIL de votre département.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Bail d'habitation : travaux à la charge du propriétaire (bailleur)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F31299"),
+            ("Légifrance — Article 7 de la loi n° 89-462 du 6 juillet 1989", "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051748585"),
+            ("Service-Public — Diagnostic de performance énergétique (DPE)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F16096"),
+        ],
+    },
+    {
         "slug": "fonds-de-travaux-copropriete-comment-ca-marche",
         "title": "Fonds de travaux en copropriété : comment ça marche ?",
         "h1": "Fonds de travaux en copropriété : comment ça marche, et que devient-il à la vente ?",
