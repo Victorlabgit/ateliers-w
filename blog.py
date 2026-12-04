@@ -14,6 +14,77 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "devis-travaux-que-verifier-avant-de-signer",
+        "title": "Devis de travaux : que vérifier avant de signer ?",
+        "h1": "Devis de travaux : les points à vérifier avant de signer",
+        "description": "Devis de travaux : mentions obligatoires, assurance de l'artisan, acompte ou arrhes, rétractation. Les points à vérifier avant de signer, d'après Service-Public.",
+        "date": "2026-12-04",
+        "category": "Rénovation",
+        "read": 6,
+        "guide": None,
+        "image": "/img/og/devis-travaux-que-verifier-avant-de-signer.jpg",
+        "answer": """<p>Avant de signer un <strong>devis de travaux</strong>, vérifiez qu'il contient les mentions obligatoires (entreprise, lieu du chantier, détail des prestations avec quantités et prix unitaires, taux horaire, montants HT et TTC, durée de validité), l'assurance professionnelle de l'artisan et la gestion des déchets. Regardez aussi si la somme demandée à la signature est un acompte ou des arrhes, et si vous bénéficiez d'un délai de rétractation.</p>""",
+        "body": """<p>Le <strong>devis de travaux</strong> est le document qui fixe ce que l'entreprise va faire, avec quels matériaux et pour quel prix. Une fois signé par les deux parties, il devient un contrat. C'est donc avant la signature qu'il faut le relire ligne à ligne, et comparer les propositions sur des bases identiques. Voici les points à contrôler, d'après la fiche {{lien:Service-Public devis travaux|Service-Public sur le devis avant des travaux}} (vérifiée en octobre 2026) et celle sur les {{lien:Service-Public devis obligatoire|activités soumises à devis obligatoire}}.</p>
+
+<h2>Le devis est-il obligatoire ?</h2>
+<p>Pour les prestations de dépannage, de réparation et d'entretien dans le bâtiment (maçonnerie, plomberie, électricité, plâtrerie, peinture, isolation, menuiserie, couverture, serrurerie…), le professionnel doit remettre un devis avant d'intervenir, y compris pour le remplacement ou l'ajout de pièces liées à ces prestations. Le devis est en général gratuit ; il peut être payant lorsqu'il demande un déplacement ou une étude particulière, et l'entreprise doit alors l'annoncer avant de l'établir.</p>
+<p>Pour une rénovation plus importante, demander un devis détaillé reste la règle de bon sens : c'est la seule base solide pour comparer plusieurs entreprises et, plus tard, pour vérifier que ce qui a été livré correspond à ce qui était prévu.</p>
+
+<h2>Les mentions obligatoires à contrôler</h2>
+<p>Un devis complet indique notamment :</p>
+<ul>
+<li>la date de rédaction, le nom et l'adresse de l'entreprise, votre nom et le lieu d'exécution des travaux ;</li>
+<li>la nature exacte des travaux ;</li>
+<li>le décompte détaillé de chaque prestation et de chaque produit : dénomination, prix unitaire, unité (heure, mètre carré, mètre linéaire) et quantité prévue ;</li>
+<li>le taux horaire de main-d'œuvre et les modalités de décompte du temps ;</li>
+<li>les frais de déplacement, s'il y en a ;</li>
+<li>les montants hors taxes et toutes taxes comprises, avec le taux de TVA appliqué ;</li>
+<li>la durée de validité de l'offre ;</li>
+<li>le caractère gratuit ou payant du devis ;</li>
+<li>si le chantier produit des déchets, la façon dont ils seront enlevés et traités, et le coût de cette gestion.</li>
+</ul>
+<p>Un poste global du type « rénovation salle de bains » sans quantités ni références ne permet ni de comparer, ni de contester. Demandez le détail : surfaces, marques ou gammes des matériaux, nombre de points électriques, préparation des supports.</p>
+
+<h2>L'assurance de l'artisan doit apparaître</h2>
+<p>Les artisans soumis à une assurance professionnelle obligatoire, comme l'assurance décennale dans le bâtiment, doivent l'indiquer sur leurs devis et factures, avec les coordonnées de l'assureur et la couverture géographique du contrat ({{lien:Entreprendre documents commerciaux EI|fiche Entreprendre Service-Public}}). Vérifiez que l'activité assurée correspond bien aux travaux prévus : une entreprise assurée en peinture ne l'est pas forcément pour de l'étanchéité ou de la maçonnerie. Nous détaillons ce contrôle dans l'article <a href="/journal/assurance-decennale-artisan-que-verifier.html">assurance décennale d'un artisan : que vérifier ?</a></p>
+
+<h2>Signer : acompte, arrhes et rétractation</h2>
+<p>Vous acceptez le devis en ajoutant la mention « bon pour travaux » ou « bon pour accord » au-dessus de votre signature, et chaque partie conserve un original daté et signé. Deux points méritent attention :</p>
+<ul>
+<li><strong>Acompte ou arrhes.</strong> Un acompte marque un engagement ferme : si vous renoncez, vous le perdez et l'entreprise peut demander des dommages et intérêts. Des arrhes permettent à chacun de se dédire : vous les perdez si vous annulez, l'entreprise doit vous rembourser le double si elle se retire. Le document doit préciser de quoi il s'agit ; à défaut, la somme est considérée comme des arrhes.</li>
+<li><strong>Rétractation.</strong> Un devis signé dans les locaux de l'entreprise ne peut pas être rétracté. S'il est signé à distance ou après un démarchage à domicile, vous disposez de 14 jours calendaires pour revenir dessus par lettre recommandée, sans justification, sauf pour des travaux d'urgence comme une fuite d'eau.</li>
+</ul>
+
+<h2>Au-delà des mentions : ce qui fait un bon devis</h2>
+<p>Un devis conforme n'est pas forcément un devis clair. Quelques vérifications complémentaires évitent la plupart des mauvaises surprises :</p>
+<ul>
+<li><strong>Le périmètre</strong> : qui protège les parties communes, qui évacue les gravats, qui fait le nettoyage de fin de chantier ?</li>
+<li><strong>Les autorisations</strong> : en copropriété, certains travaux demandent l'accord de l'assemblée générale (voir <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a>), et une modification de l'aspect extérieur peut exiger une <a href="/journal/declaration-prealable-de-travaux-quand-la-deposer.html">déclaration préalable</a>.</li>
+<li><strong>Le calendrier et l'échéancier</strong> : dates de début et de fin, paiements liés à l'avancement plutôt qu'à des dates fixes. Service-Public recommande aussi de prévoir une retenue de garantie de 5 % pour les réserves constatées à la réception.</li>
+<li><strong>Les aides</strong> : si vous comptez sur une aide à la rénovation énergétique, vérifiez ses conditions sur France Rénov' avant de signer, car certaines exigent un dossier déposé avant le début des travaux et un professionnel RGE.</li>
+</ul>
+<p>En cas de litige malgré tout, la démarche commence par une lettre recommandée, puis un médiateur de la consommation ou un conciliateur de justice, avant le tribunal.</p>
+
+<h2>Comparer plusieurs devis sans se tromper</h2>
+<p>Pour comparer, ramenez chaque proposition aux mêmes quantités et aux mêmes niveaux de finition. Un écart important s'explique souvent par un poste oublié (préparation des murs, ragréage, évacuation des déchets) ou par une gamme de matériaux différente, plus que par la marge de l'entreprise. Posez la question par écrit et faites compléter le devis plutôt que de deviner.</p>
+<p>Vous préparez un chantier à Paris ou en Île-de-France ? Envoyez-nous vos plans, quelques photos et la liste de ce que vous souhaitez via la <a href="/contact.html">demande de devis</a> : nous vous répondons avec un devis détaillé, poste par poste. Pour les finitions, nos comparatifs comme <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">mate, velours, satinée ou brillante</a> aident à préciser votre demande.</p>""",
+        "faq": [
+            ("Un artisan peut-il faire payer un devis ?",
+             "<p>Oui. Le devis est en général gratuit, mais il peut être payant s'il nécessite un déplacement ou une étude particulière. L'entreprise doit vous prévenir de son caractère payant avant de l'établir, et le devis doit l'indiquer.</p>"),
+            ("Un devis signé engage-t-il définitivement ?",
+             "<p>Un devis signé par les deux parties vaut contrat. Vous pouvez toutefois vous rétracter sous 14 jours s'il a été signé à distance ou après un démarchage à domicile (hors travaux d'urgence). Si vous avez versé des arrhes, vous pouvez renoncer en les perdant ; un acompte, lui, engage fermement.</p>"),
+            ("Que faire si le devis ne mentionne pas l'assurance décennale ?",
+             "<p>Demandez à l'entreprise de compléter le devis avec son assurance professionnelle, les coordonnées de l'assureur et la couverture géographique, et réclamez l'attestation d'assurance en cours de validité avant de signer.</p>"),
+            ("Faut-il plusieurs devis pour des travaux ?",
+             "<p>Ce n'est pas obligatoire pour un particulier, mais c'est conseillé pour un chantier important. Comparez des devis établis sur le même descriptif, avec les mêmes quantités et les mêmes niveaux de finition.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Doit-on signer un devis ou un contrat avant de faire réaliser des travaux dans son logement ?", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2533"),
+            ("Service-Public — Devis obligatoire : activités concernées", "https://www.service-public.gouv.fr/particuliers/vosdroits/F31144"),
+            ("Entreprendre.Service-Public — Documents commerciaux d'une entreprise individuelle", "https://entreprendre.service-public.gouv.fr/vosdroits/F37370"),
+        ],
+    },
+    {
         "slug": "travaux-logement-loue-droits-bailleur",
         "title": "Travaux dans un logement loué : droits du bailleur",
         "h1": "Travaux dans un logement loué : ce que le bailleur peut faire, et comment s'y prendre",

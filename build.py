@@ -102,6 +102,9 @@ LINKS = {
     "Amazon raclette douche": {"amazon": "raclette douche paroi vitrée"},
     "Service-Public travaux bailleur": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31299", "aff": False},
     "Légifrance loi 1989 article 7": {"url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051748585", "aff": False},
+    "Service-Public devis travaux": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2533", "aff": False},
+    "Service-Public devis obligatoire": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31144", "aff": False},
+    "Entreprendre documents commerciaux EI": {"url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37370", "aff": False},
 }
 
 TODAY = date.today().isoformat()
