@@ -105,6 +105,11 @@ LINKS = {
     "Service-Public devis travaux": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2533", "aff": False},
     "Service-Public devis obligatoire": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31144", "aff": False},
     "Entreprendre documents commerciaux EI": {"url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37370", "aff": False},
+    "Saint-Gobain matériau fenêtre": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/tout-savoir-sur-les-menuiseries-exterieures/quel-materiau-choisir-pour-ma-fenetre", "aff": False},
+    "France Rénov' menuiseries appartement": {"url": "https://france-renov.gouv.fr/renovation/isolation/menuiseries-exterieures-appartement", "aff": False},
+    "Service-Public fenêtres urbanisme": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36762", "aff": False},
+    "ADEME isoler sa maison": {"url": "https://www.ecologie.gouv.fr/sites/default/files/documents/guide-pratique-isoler-sa-maison.pdf", "aff": False},
+    "Amazon hygromètre": {"amazon": "hygromètre thermomètre intérieur"},
 }
 
 TODAY = date.today().isoformat()

@@ -12,6 +12,102 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "fenetres-pvc-bois-aluminium-ou-mixte",
+        "title": "Fenêtres PVC, bois, alu ou mixte : que choisir ?",
+        "h1": "Fenêtres PVC, bois, aluminium ou mixte : que choisir pour un appartement à Paris ?",
+        "description": "Fenêtres PVC, bois, aluminium ou mixte bois-alu : isolation, entretien, finesse, règles de copropriété et d'urbanisme. Comparatif pour un appartement à Paris.",
+        "date": "2026-12-04",
+        "read": 8,
+        "image": "/img/og/fenetres-pvc-bois-aluminium-ou-mixte.jpg",
+        "intro": """<p>Changer ses fenêtres améliore le confort d'hiver comme d'été, réduit les courants d'air et, sur une rue passante, le bruit. France Rénov' rappelle toutefois que la chaleur s'échappe surtout par les murs et la toiture : en appartement, les fenêtres sont un chantier utile, rarement le seul. Avant de choisir le matériau, il faut aussi savoir ce que la copropriété et les règles d'urbanisme autorisent sur la façade.</p>
+<p>Voici les cinq solutions que nous comparons pour un appartement parisien : les quatre matériaux de menuiserie courants (PVC, bois, aluminium, mixte bois-alu) et l'option qui consiste à garder la fenêtre d'origine et à la doubler. Nous ne donnons pas de prix : ils dépendent des dimensions, du nombre de fenêtres, de la pose et de l'accès au chantier. Pour la performance, ce n'est pas seulement le matériau qui compte : le vitrage et la qualité de pose pèsent autant, comme le souligne le guide de l'ADEME.</p>""",
+        "verdict": """<ul>
+<li><strong>Meilleur rapport isolation / budget, sans entretien :</strong> le PVC, si la copropriété et le secteur l'autorisent.</li>
+<li><strong>Immeuble ancien, façade ou secteur protégés, rendu d'origine :</strong> le bois, souvent le seul accepté sur les façades anciennes.</li>
+<li><strong>Grandes baies, profilés fins, maximum de lumière :</strong> l'aluminium à rupture de pont thermique.</li>
+<li><strong>Le haut de gamme durable (bois à l'intérieur, alu à l'extérieur) :</strong> le mixte bois-alu, pour qui accepte un budget nettement plus élevé.</li>
+<li><strong>Façade intouchable ou fenêtres anciennes à conserver :</strong> la double fenêtre intérieure.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "pvc",
+                "name": "Fenêtres en PVC",
+                "best_for": "Bon niveau d'isolation pour un budget maîtrisé, sans entretien",
+                "watch": "Parfois refusé par la copropriété ou en secteur protégé ; profilés plus épais",
+                "body": """<p>Le PVC est le matériau le plus répandu en rénovation. Le guide de {{lien:Saint-Gobain matériau fenêtre|La Maison Saint-Gobain}} lui reconnaît une très bonne isolation thermique et acoustique, une bonne résistance aux chocs, l'absence de rouille et d'entretien, et le budget le plus bas des matériaux comparés.</p>
+<p>Ses limites sont surtout esthétiques et réglementaires : des profilés plus épais que l'aluminium (donc un peu moins de vitrage), un choix de teintes plus restreint, un usage déconseillé pour les très grandes baies, et des mairies ou des copropriétés qui l'interdisent en rénovation. Sur un immeuble haussmannien, vérifiez ce point avant tout.</p>""",
+                "pros": ["Très bonne isolation thermique et phonique", "Aucun entretien", "Le budget le plus accessible"],
+                "cons": ["Profilés plus épais, moins de clair de vitrage", "Teintes et aspect plus limités", "Pas toujours autorisé sur les façades anciennes"],
+            },
+            {
+                "id": "bois",
+                "name": "Fenêtres en bois",
+                "best_for": "Immeubles anciens, façades protégées, rendu chaleureux",
+                "watch": "Entretien régulier de la finition extérieure",
+                "body": """<p>Le bois isole très bien, se façonne à la demande (petits bois, moulures, cintres) et se peint ou se lasure dans toutes les teintes. C'est souvent le seul matériau autorisé en site classé, et le plus proche des menuiseries d'origine des immeubles anciens parisiens. Les essences dures sont naturellement résistantes ; les essences courantes sont traitées contre l'eau, la pourriture et les insectes.</p>
+<p>La contrepartie est l'entretien : Saint-Gobain indique une lasure à refaire environ tous les deux ans et une peinture environ tous les dix ans, selon l'exposition. Sur une façade exposée aux intempéries, c'est un point à intégrer dès le départ, d'autant que l'entretien extérieur se fait parfois depuis la rue ou une nacelle.</p>""",
+                "pros": ["Excellente isolation", "Sur mesure et fidèle aux façades anciennes", "Matériau renouvelable"],
+                "cons": ["Entretien régulier de la finition", "Budget supérieur au PVC", "Grandes baies plus coûteuses"],
+            },
+            {
+                "id": "aluminium",
+                "name": "Fenêtres en aluminium (à rupture de pont thermique)",
+                "best_for": "Grandes baies, verrières, intérieurs contemporains, maximum de lumière",
+                "watch": "Isolation phonique moindre sans profilés renforcés ; budget élevé",
+                "body": """<p>L'aluminium est rigide, ne rouille pas et ne demande pas d'entretien. Ses montants très fins laissent passer davantage de lumière, un vrai atout dans un appartement sombre ou sur cour, et le laquage permet presque toutes les couleurs, y compris une teinte différente à l'intérieur et à l'extérieur. Pour isoler correctement, il doit être à <strong>rupture de pont thermique</strong> (une barrière isolante sépare les faces intérieure et extérieure du profilé).</p>
+<p>Saint-Gobain signale une isolation phonique plus faible sans châssis renforcé, un budget élevé et une fabrication de la matière brute très consommatrice d'énergie. Sur une rue bruyante, demandez les performances acoustiques de l'ensemble (profilé et vitrage).</p>""",
+                "pros": ["Profilés très fins, plus de lumière", "Aucun entretien, couleurs au choix", "Adapté aux grandes dimensions"],
+                "cons": ["Exige une rupture de pont thermique", "Acoustique à vérifier", "Budget élevé, matière énergivore à produire"],
+            },
+            {
+                "id": "mixte",
+                "name": "Fenêtres mixtes bois-aluminium",
+                "best_for": "Rénovation haut de gamme, chaleur du bois à l'intérieur sans entretien dehors",
+                "watch": "Le matériau le plus cher, et moins de fabricants",
+                "body": """<p>La menuiserie mixte associe un cadre en bois côté intérieur et un capotage en aluminium côté extérieur. On garde l'aspect et l'isolation du bois dans la pièce, et la résistance aux intempéries de l'aluminium sur la façade. Saint-Gobain la classe parmi les meilleures en isolation thermique et acoustique, durable et adaptée aux grandes dimensions.</p>
+<p>Son principal frein est le budget, nettement supérieur aux autres matériaux, et une offre moins répandue en France. Elle reste aussi soumise aux règles de façade : l'aluminium extérieur n'est pas forcément accepté là où seul le bois l'est.</p>""",
+                "pros": ["Bois à l'intérieur, alu à l'extérieur", "Isolation parmi les meilleures", "Peu d'entretien extérieur"],
+                "cons": ["Le budget le plus élevé", "Offre plus restreinte", "Aspect extérieur à faire valider"],
+            },
+            {
+                "id": "double-fenetre",
+                "name": "Conserver la fenêtre d'origine et la doubler",
+                "best_for": "Façade protégée, fenêtres anciennes de qualité, bruit de rue",
+                "watch": "Prend de la place dans l'embrasure et demande une ventilation soignée",
+                "body": """<p>Quand la façade ne peut pas être modifiée ou que les fenêtres d'origine méritent d'être gardées, {{lien:France Rénov' menuiseries appartement|France Rénov'}} cite la double fenêtre, posée côté intérieur ou extérieur. Il faut prévoir un écart suffisant entre les deux châssis et des entrées d'air pour limiter la condensation.</p>
+<p>Cette solution préserve l'aspect de l'immeuble et améliore souvent nettement le confort acoustique, au prix d'un peu de profondeur dans l'embrasure et de deux fenêtres à ouvrir. C'est une piste à étudier avant de renoncer à une rénovation dans un immeuble où le remplacement serait refusé.</p>""",
+                "pros": ["Façade inchangée", "Gain acoustique et thermique", "Pas de dépose des fenêtres anciennes"],
+                "cons": ["Deux châssis à ouvrir et entretenir", "Empiète sur l'embrasure", "Condensation si la ventilation est négligée"],
+            },
+        ],
+        "how_to_choose": """<ol>
+<li><strong>Commencez par les règles de la façade.</strong> Changer des fenêtres en modifiant l'aspect extérieur (matériau, couleur, découpage) demande une déclaration préalable en mairie et, en copropriété, l'accord de l'assemblée générale ({{lien:Service-Public fenêtres urbanisme|fiche Service-Public}}). Le règlement de copropriété ou le PLU peuvent imposer un matériau ou une teinte. Voir aussi <a href="/journal/declaration-prealable-de-travaux-quand-la-deposer.html">déclaration préalable : quand la déposer ?</a> et <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété</a>.</li>
+<li><strong>Choisissez le type de pose.</strong> Le guide de l'ADEME ({{lien:ADEME isoler sa maison|« Isoler sa maison »}}) privilégie la dépose totale (dormant compris), plus performante et sans perte de lumière, mais qui demande des reprises de maçonnerie. La pose sur l'ancien dormant est plus rapide, au prix d'un peu de surface vitrée et de ponts thermiques.</li>
+<li><strong>Comparez les performances, pas seulement le matériau.</strong> Le coefficient Uw (plus il est bas, plus la fenêtre isole) et le facteur solaire Sw (plus il est élevé, plus la fenêtre laisse entrer la chaleur du soleil) figurent sur les fiches techniques. Le double vitrage à isolation renforcée est aujourd'hui le standard.</li>
+<li><strong>Pensez ventilation.</strong> Des fenêtres plus étanches réduisent le renouvellement d'air : faites vérifier la ventilation et prévoir des entrées d'air si nécessaire. Un {{lien:Amazon hygromètre|hygromètre}} aide à surveiller l'humidité intérieure les premières semaines.</li>
+<li><strong>Vérifiez l'artisan et les aides.</strong> Les aides à la rénovation énergétique évoluent souvent et exigent en général un professionnel RGE et un dossier déposé avant les travaux : contrôlez les conditions sur France Rénov' avant de signer, puis relisez le devis (voir <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">devis de travaux : que vérifier ?</a>).</li>
+</ol>""",
+        "faq": [
+            ("Quel matériau de fenêtre isole le mieux ?",
+             "<p>PVC, bois et mixte bois-alu isolent très bien ; l'aluminium doit être à rupture de pont thermique pour rivaliser. Le vitrage et la qualité de pose comptent autant que le matériau : comparez le coefficient Uw indiqué sur les fiches techniques.</p>"),
+            ("Faut-il une autorisation pour changer ses fenêtres à Paris ?",
+             "<p>Une déclaration préalable est nécessaire si les travaux modifient l'aspect extérieur du bâtiment. En copropriété, toucher à l'aspect de la façade suppose aussi l'accord de l'assemblée générale, et un locataire doit obtenir l'accord écrit du bailleur.</p>"),
+            ("Le PVC est-il interdit dans les immeubles anciens ?",
+             "<p>Pas partout, mais certaines mairies, certains secteurs protégés et de nombreux règlements de copropriété l'excluent ou imposent un aspect précis. Consultez le règlement de copropriété, le syndic et les règles d'urbanisme avant de commander.</p>"),
+            ("Pose en rénovation ou dépose totale ?",
+             "<p>La dépose totale, qui remplace aussi le dormant, est la plus performante et conserve la surface vitrée. La pose sur l'ancien dormant est plus rapide et moins salissante, mais réduit un peu la lumière et ne supprime pas tous les ponts thermiques.</p>"),
+            ("Combien coûte le remplacement d'une fenêtre ?",
+             "<p>Tout dépend des dimensions, du matériau, du vitrage, du type de pose et de l'accès (étage, cour, rue). Nous ne donnons pas de fourchette générique : envoyez-nous le nombre de fenêtres, leurs dimensions approximatives et quelques photos pour un devis.</p>"),
+        ],
+        "sources": [
+            ("France Rénov' — Isoler les menuiseries extérieures en appartement", "https://france-renov.gouv.fr/renovation/isolation/menuiseries-exterieures-appartement"),
+            ("ADEME — Guide pratique « Isoler sa maison »", "https://www.ecologie.gouv.fr/sites/default/files/documents/guide-pratique-isoler-sa-maison.pdf"),
+            ("Service-Public — Règles d'urbanisme pour changer une fenêtre, un volet ou une porte", "https://www.service-public.gouv.fr/particuliers/vosdroits/F36762"),
+            ("La Maison Saint-Gobain — Quel matériau choisir pour ma fenêtre ?", "https://www.lamaisonsaintgobain.fr/guides-travaux/tout-savoir-sur-les-menuiseries-exterieures/quel-materiau-choisir-pour-ma-fenetre"),
+        ],
+        "cta": "Vous voulez changer ou doubler les fenêtres d'un appartement à Paris ? Nous vérifions avec vous les règles de la copropriété et de la façade, puis vous proposons la solution adaptée.",
+    },
+    {
         "slug": "douche-italienne-ou-receveur-extra-plat",
         "title": "Douche à l'italienne ou receveur extra-plat ?",
         "h1": "Douche à l'italienne ou receveur extra-plat : que choisir ?",
