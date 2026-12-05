@@ -14,6 +14,84 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "eco-ptz-conditions-travaux-finances",
+        "title": "Éco-PTZ : conditions et travaux financés",
+        "h1": "Éco-PTZ : conditions, travaux financés et démarches pour en profiter",
+        "description": "Éco-PTZ : qui peut l'obtenir, quels travaux énergétiques il finance, plafonds, durée, entreprise RGE et démarches, d'après Service-Public et l'ANIL.",
+        "date": "2026-12-05",
+        "category": "Aides & règles",
+        "read": 6,
+        "guide": "fenetres-pvc-bois-aluminium-ou-mixte",
+        "image": "/img/og/eco-ptz-conditions-travaux-finances.jpg",
+        "answer": """<p>L'<strong>éco-PTZ</strong> (éco-prêt à taux zéro) est un prêt sans intérêts, accordé sans condition de ressources aux propriétaires, occupants ou bailleurs, d'une résidence principale achevée depuis plus de deux ans. Il finance des travaux de rénovation énergétique (isolation, fenêtres, chauffage, ventilation, rénovation globale) réalisés par une entreprise RGE, dans la limite de plafonds fixés par lot de travaux, et se cumule avec MaPrimeRénov'.</p>""",
+        "body": """<p>Isoler un plancher, remplacer des fenêtres en simple vitrage, changer un mode de chauffage : à Paris et en Île-de-France, beaucoup de propriétaires cherchent comment financer ces travaux sans alourdir le coût d'un crédit. L'<strong>éco-PTZ</strong> répond à cette question : c'est un prêt dont l'État prend en charge les intérêts. Voici ses conditions, d'après la {{lien:Service-Public éco-PTZ|fiche Service-Public sur l'éco-prêt à taux zéro}} (vérifiée le 1<sup>er</sup> septembre 2026) et l'{{lien:ANIL éco-PTZ|analyse juridique de l'ANIL}} (à jour au 2 septembre 2026).</p>
+
+<h2>Qui peut demander un éco-PTZ ?</h2>
+<p>Le prêt s'adresse aux propriétaires, qu'ils occupent le logement ou qu'ils le louent. Trois conditions principales :</p>
+<ul>
+<li>le logement est une <strong>résidence principale</strong> (s'il est mis en location après les travaux, la location doit commencer dans les 6 mois suivant leur fin) ;</li>
+<li>il est <strong>achevé depuis plus de deux ans</strong> à la date de début des travaux ;</li>
+<li>il n'y a <strong>aucune condition de ressources</strong> : la banque vérifie seulement votre capacité de remboursement, comme pour tout crédit.</li>
+</ul>
+<p>Certaines sociétés civiles non soumises à l'impôt sur les sociétés peuvent aussi en bénéficier, sous conditions détaillées par l'ANIL. Une résidence secondaire, en revanche, n'y ouvre pas droit.</p>
+
+<h2>Quels travaux sont financés ?</h2>
+<p>En métropole, l'éco-PTZ finance des travaux qui améliorent la performance énergétique du logement :</p>
+<ul>
+<li>l'isolation de la toiture, des murs donnant sur l'extérieur, des planchers bas ;</li>
+<li>le remplacement des fenêtres et portes donnant sur l'extérieur ;</li>
+<li>l'installation ou le remplacement d'un chauffage, d'une ventilation ou d'une production d'eau chaude performants, ou utilisant une énergie renouvelable ;</li>
+<li>une <strong>rénovation globale</strong>, qui doit respecter les critères de MaPrimeRénov' rénovation d'ampleur et s'appuyer sur un audit énergétique montrant un gain d'au moins deux classes au DPE ;</li>
+<li>la réhabilitation d'un assainissement non collectif.</li>
+</ul>
+<p>Une rénovation de confort, comme une nouvelle cuisine ou une salle de bains, n'entre pas dans cette liste. Service-Public rappelle qu'il vaut mieux commencer par l'isolation et la ventilation avant de changer le chauffage.</p>
+
+<h2>Plafonds et durée de remboursement</h2>
+<p>Le montant maximal dépend de l'ampleur du projet, selon les barèmes officiels :</p>
+<ul>
+<li>7 000 € pour une seule action sur les parois vitrées ;</li>
+<li>15 000 € pour une autre action seule, 25 000 € pour deux, 30 000 € pour trois ou plus ;</li>
+<li>50 000 € pour une rénovation globale, et 10 000 € pour l'assainissement.</li>
+</ul>
+<p>Le remboursement s'étale sur 15 ans au plus, et jusqu'à 20 ans pour une rénovation globale ou un éco-PTZ couplé à MaPrimeRénov'. Le prêt n'est jamais un droit automatique : la banque décide en fonction de votre endettement. Un <strong>éco-PTZ complémentaire</strong> peut être demandé dans les cinq ans suivant le premier, jusqu'au 31 décembre 2027, pour financer d'autres travaux éligibles.</p>
+
+<h2>L'entreprise doit être RGE</h2>
+<p>Pour la rénovation ponctuelle comme pour la rénovation globale, les travaux doivent être réalisés par une entreprise <strong>RGE</strong> (reconnue garante de l'environnement), titulaire de la qualification qui correspond exactement aux travaux : une qualification pour l'isolation ne couvre pas une pompe à chaleur. Vérifiez-la dans l'{{lien:France Rénov' annuaire RGE|annuaire officiel des professionnels RGE}} avant de signer, et contrôlez aussi l'<a href="/journal/assurance-decennale-artisan-que-verifier.html">assurance décennale de l'entreprise</a>.</p>
+<p>Le devis joue un rôle central : il est joint au dossier de prêt, et le devis comme les factures doivent détailler les caractéristiques techniques des matériaux (résistance thermique d'un isolant, performance d'une fenêtre). Nos conseils pour <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">vérifier un devis de travaux</a> s'appliquent pleinement.</p>
+
+<h2>Les démarches, étape par étape</h2>
+<ol>
+<li><strong>Définir les travaux</strong> avec l'entreprise RGE et obtenir un devis détaillé.</li>
+<li><strong>Remplir les formulaires</strong> « emprunteur » et « entreprise », le second étant complété par le professionnel.</li>
+<li><strong>Déposer le dossier</strong> auprès d'une banque qui a signé une convention avec l'État (la liste est publiée par la SGFGAS), avec le descriptif, les devis et les justificatifs demandés.</li>
+<li><strong>Réaliser les travaux dans les trois ans</strong> suivant l'offre de prêt ; une prolongation n'est possible que pour des motifs précis (force majeure, maladie ou accident, contentieux, catastrophe), à demander au plus tard trois mois avant l'échéance.</li>
+<li><strong>Transmettre les factures</strong> détaillées qui prouvent la réalisation des travaux.</li>
+</ol>
+<p>Si vous demandez aussi MaPrimeRénov', l'éco-PTZ peut financer le reste à charge avec une procédure simplifiée : la décision d'octroi de l'aide suffit à la banque. En cas de doute sur votre situation, le service public France Rénov' renseigne gratuitement.</p>
+
+<h2>En copropriété : l'éco-PTZ collectif</h2>
+<p>Pour des travaux sur les parties communes, comme l'isolation d'une toiture ou d'une façade, le syndicat des copropriétaires peut souscrire un {{lien:Service-Public éco-PTZ copropriété|éco-PTZ Copropriétés}} par l'intermédiaire du syndic, après un vote à la majorité absolue en assemblée générale. Seuls les copropriétaires dont le lot est une résidence principale y participent, chacun remboursant sa quote-part. Un copropriétaire peut aussi demander un éco-PTZ individuel pour financer sa part. Le <a href="/journal/fonds-de-travaux-copropriete-comment-ca-marche.html">fonds de travaux de la copropriété</a> peut compléter le financement.</p>
+<p>Vous envisagez de remplacer vos fenêtres ou d'isoler votre appartement à Paris ou en Île-de-France ? Notre <a href="/guides/fenetres-pvc-bois-aluminium-ou-mixte.html">comparatif des fenêtres PVC, bois, alu ou mixte</a> aide à préparer le projet, et vous pouvez nous décrire vos travaux via la <a href="/contact.html">demande de devis</a> : nous vous répondons avec un devis détaillé poste par poste, à vérifier avec votre banque pour le dossier d'éco-PTZ.</p>""",
+        "faq": [
+            ("L'éco-PTZ est-il soumis à des conditions de ressources ?",
+             "<p>Non. Il est accordé sans condition de ressources, mais la banque reste libre de l'accorder ou non selon votre endettement et votre capacité de remboursement.</p>"),
+            ("Peut-on obtenir un éco-PTZ pour un logement mis en location ?",
+             "<p>Oui, un propriétaire bailleur peut en bénéficier si le logement est la résidence principale du locataire. S'il est loué après les travaux, la location doit commencer dans les 6 mois suivant leur fin.</p>"),
+            ("Peut-on cumuler l'éco-PTZ et MaPrimeRénov' ?",
+             "<p>Oui. L'éco-PTZ peut financer le reste à charge des travaux aidés par MaPrimeRénov', avec un dossier simplifié. Il se cumule aussi avec les aides des collectivités, les certificats d'économies d'énergie et le PTZ pour l'achat d'un logement.</p>"),
+            ("Combien de temps a-t-on pour faire les travaux ?",
+             "<p>Les travaux doivent être réalisés dans les trois ans suivant l'offre de prêt, et les factures transmises dans ce même délai. Une prolongation n'est possible que pour des motifs prévus par la réglementation.</p>"),
+            ("Faut-il obligatoirement passer par une entreprise RGE ?",
+             "<p>Oui pour les travaux de rénovation énergétique, ponctuels ou globaux. Seule la réhabilitation d'un assainissement non collectif peut être confiée à une entreprise non RGE.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Éco-prêt à taux zéro (éco-PTZ)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F19905"),
+            ("ANIL — Éco-prêt à taux zéro (analyse juridique n° 2024-13)", "https://www.anil.org/aj-eco-pret-a-taux-zero/"),
+            ("Service-Public — Éco-prêt à taux zéro pour les copropriétés", "https://www.service-public.gouv.fr/particuliers/vosdroits/F38064"),
+            ("France Rénov' — Annuaire des professionnels RGE", "https://france-renov.gouv.fr/annuaire-rge"),
+        ],
+    },
+    {
         "slug": "devis-travaux-que-verifier-avant-de-signer",
         "title": "Devis de travaux : que vérifier avant de signer ?",
         "h1": "Devis de travaux : les points à vérifier avant de signer",

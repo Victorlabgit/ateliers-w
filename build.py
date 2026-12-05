@@ -110,6 +110,10 @@ LINKS = {
     "Service-Public fenêtres urbanisme": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36762", "aff": False},
     "ADEME isoler sa maison": {"url": "https://www.ecologie.gouv.fr/sites/default/files/documents/guide-pratique-isoler-sa-maison.pdf", "aff": False},
     "Amazon hygromètre": {"amazon": "hygromètre thermomètre intérieur"},
+    "Service-Public éco-PTZ": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19905", "aff": False},
+    "ANIL éco-PTZ": {"url": "https://www.anil.org/aj-eco-pret-a-taux-zero/", "aff": False},
+    "Service-Public éco-PTZ copropriété": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F38064", "aff": False},
+    "France Rénov' annuaire RGE": {"url": "https://france-renov.gouv.fr/annuaire-rge", "aff": False},
 }
 
 TODAY = date.today().isoformat()
