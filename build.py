@@ -116,6 +116,10 @@ LINKS = {
     "France Rénov' annuaire RGE": {"url": "https://france-renov.gouv.fr/annuaire-rge", "aff": False},
     "Légifrance vices cachés": {"url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006165624", "aff": False},
     "Notaires de Paris vices cachés": {"url": "https://paris.notaires.fr/fr/actualites/vente-immobiliere-le-vendeur-est-il-garant-des-vices-caches", "aff": False},
+    "Saint-Gobain crédence": {"url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/decorer-sa-cuisine/comment-choisir-la-credence-de-sa-cuisine", "aff": False},
+    "Cosentino crédences": {"url": "https://www.cosentino.com/fr-fr/cuisine/credences/", "aff": False},
+    "Cosentino Dekton": {"url": "https://www.cosentino.com/fr-fr/dekton/", "aff": False},
+    "Amazon rénovateur de joints": {"amazon": "stylo rénovateur joints carrelage"},
 }
 
 TODAY = date.today().isoformat()

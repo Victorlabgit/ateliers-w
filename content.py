@@ -12,6 +12,101 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "credence-cuisine-carrelage-verre-inox-ou-stratifie",
+        "title": "Crédence de cuisine : carrelage, verre, inox ou stratifié ?",
+        "h1": "Crédence de cuisine : carrelage, verre, inox, stratifié ou pierre, que choisir ?",
+        "description": "Crédence de cuisine en carrelage, verre, inox, stratifié ou même matériau que le plan de travail : chaleur, joints, entretien et pose. Notre comparatif honnête.",
+        "date": "2026-12-06",
+        "read": 7,
+        "image": "/img/og/credence-cuisine-carrelage-verre-inox-ou-stratifie.jpg",
+        "intro": """<p>La crédence protège le mur entre le plan de travail et les meubles hauts : projections de graisse, éclaboussures, chaleur de la plaque. Dans une petite cuisine parisienne, souvent ouverte sur le séjour, elle compte aussi beaucoup dans l'aspect de la pièce. Elle peut couvrir toute la longueur du plan de travail ou seulement la zone derrière la plaque de cuisson (le fond de hotte).</p>
+<p>Voici les cinq familles que nous comparons le plus souvent en rénovation, d'après le {{lien:Saint-Gobain crédence|guide de La Maison Saint-Gobain}} et les documents des fabricants. Nous ne donnons pas de prix : ils varient selon la surface, le format, les découpes (prises, hotte, fenêtre) et l'état du mur. Le plus fiable reste un devis sur relevé.</p>""",
+        "verdict": """<ul>
+<li><strong>Le choix polyvalent, à l'aise derrière la plaque :</strong> le carrelage, de préférence en grand format pour limiter les joints.</li>
+<li><strong>Une cuisine lumineuse et facile à nettoyer :</strong> le verre, en le tenant à distance des feux.</li>
+<li><strong>Un fond de hotte robuste, style atelier ou contemporain :</strong> l'inox.</li>
+<li><strong>Un rafraîchissement rapide, loin des sources de chaleur :</strong> le stratifié.</li>
+<li><strong>Une ligne continue avec le plan de travail :</strong> le même matériau minéral (quartz ou céramique ultracompacte) en grandes plaques.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "carrelage",
+                "name": "Carrelage (faïence, grès cérame, zellige)",
+                "best_for": "Le meilleur compromis, y compris derrière la plaque de cuisson",
+                "watch": "Les joints s'encrassent : choisir de grands formats ou des joints adaptés",
+                "body": """<p>Le carrelage est le grand classique de la crédence. La Maison Saint-Gobain le décrit comme robuste, résistant à l'humidité, à la chaleur et aux taches, et facile à nettoyer à l'éponge. Le choix est immense : faïence, grès cérame, carreaux de ciment, imitations pierre, marbre, bois ou béton. C'est aussi le matériau le plus indiqué pour le fond de hotte.</p>
+<p>Son point faible, ce sont les joints, qui retiennent la graisse et se ternissent. Saint-Gobain conseille de privilégier les grands formats pour en limiter le nombre ; avec des petits carreaux ou du zellige, comptez un entretien régulier des joints (un {{lien:Amazon rénovateur de joints|stylo rénovateur de joints}} aide à les raviver). La pose demande un mur plan et un savoir-faire réel pour les découpes autour des prises.</p>""",
+                "pros": ["Résiste à la chaleur, à l'eau et aux taches", "Choix de styles très large", "Adapté au fond de hotte"],
+                "cons": ["Joints à entretenir", "Pose plus longue, mur à préparer", "Petits formats plus salissants"],
+            },
+            {
+                "id": "verre",
+                "name": "Verre (trempé, laqué, miroir)",
+                "best_for": "Cuisines sombres ou étroites, surface lisse sans joints",
+                "watch": "Craint la chaleur : à tenir à distance des plaques",
+                "body": """<p>Le verre, souvent trempé et laqué au dos dans la couleur choisie, donne une surface lisse, sans joints, qui renvoie la lumière : un vrai atout dans une cuisine sur cour ou en second jour. Saint-Gobain le présente comme non poreux, hygiénique et rapide à entretenir, avec une bonne résistance aux chocs pour le verre trempé, et une grande variété d'effets (brillant, mat, miroir, dépoli).</p>
+<p>Sa limite est la chaleur : le même guide recommande de le placer à au moins 10 cm des plaques de cuisson. Les panneaux sont fabriqués sur mesure, découpes comprises : les prises et la hotte doivent être définies avant la commande, et un panneau cassé se remplace en entier.</p>""",
+                "pros": ["Aucun joint, nettoyage très simple", "Renvoie la lumière", "Toutes les couleurs"],
+                "cons": ["Sensible à la chaleur près des feux", "Fabrication sur mesure, découpes à anticiper", "Traces de doigts visibles sur les teintes foncées"],
+            },
+            {
+                "id": "inox",
+                "name": "Inox",
+                "best_for": "Fond de hotte, cuisine contemporaine ou style atelier",
+                "watch": "Se raye et marque les traces ; rendu « cuisine professionnelle »",
+                "body": """<p>L'inox est le matériau des cuisines professionnelles. Saint-Gobain souligne une surface lisse et hygiénique, la résistance aux chocs et aux écarts de température, l'absence de rouille et un bon rapport qualité-prix ; il s'entretient à l'eau savonneuse ou au vinaigre blanc dilué. C'est une solution très pratique en fond de hotte, juste derrière les feux.</p>
+<p>À l'usage, l'inox brossé marque les traces de doigts et les rayures fines, et son aspect technique ne convient pas à tous les intérieurs. Dans un appartement ancien, nous le réservons souvent au seul fond de hotte, associé à une peinture lessivable ou à un autre matériau sur le reste du mur.</p>""",
+                "pros": ["Supporte la chaleur et les chocs", "Hygiénique, entretien simple", "Pose rapide en panneau"],
+                "cons": ["Rayures et traces visibles", "Style marqué", "Moins chaleureux sur de grandes surfaces"],
+            },
+            {
+                "id": "stratifie",
+                "name": "Stratifié",
+                "best_for": "Petit budget, rafraîchissement rapide, cuisine avant location ou vente",
+                "watch": "Mal à l'aise derrière les plaques de cuisson",
+                "body": """<p>Le panneau stratifié imite fidèlement le bois, la pierre ou le béton, est étanche et facile à entretenir, selon Saint-Gobain. Il se pose vite, souvent assorti au plan de travail stratifié, ce qui en fait une bonne option pour rafraîchir une cuisine avant une mise en location ou une vente, sans gros travaux.</p>
+<p>Le même guide prévient que sa durabilité est mise à rude épreuve derrière les plaques de cuisson : on le réserve aux zones éloignées de la chaleur, et l'on traite le fond de hotte avec un autre matériau (inox, carrelage). Les chants et les jonctions doivent être bien protégés de l'eau près de l'évier.</p>""",
+                "pros": ["Budget le plus accessible", "Pose rapide, peu de poussière", "Nombreux décors imitation"],
+                "cons": ["Supporte mal la chaleur directe", "Jonctions sensibles à l'eau", "Rendu moins haut de gamme"],
+            },
+            {
+                "id": "mineral",
+                "name": "Même matériau que le plan de travail (quartz, céramique ultracompacte)",
+                "best_for": "Cuisine haut de gamme, effet monolithique, très peu de joints",
+                "watch": "Budget élevé ; plaques lourdes et grandes à manutentionner",
+                "body": """<p>Prolonger le plan de travail sur le mur crée une surface continue, avec peu de joints. {{lien:Cosentino crédences|Cosentino}} met en avant cette continuité pour ses plaques de quartz Silestone, disponibles en très grands formats. Pour sa céramique ultracompacte {{lien:Cosentino Dekton|Dekton}}, le fabricant revendique un classement au feu A1 (incombustible), une très faible porosité, une bonne résistance aux rayures et aux UV, et propose des plaques fines destinées aux murs.</p>
+<p>C'est la solution la plus élégante, mais aussi l'une des plus coûteuses, avec des plaques lourdes qui demandent une prise de mesures précise et une manutention soignée dans les escaliers parisiens. Les granits et les surfaces composites (Corian, résines), que Saint-Gobain classe aussi dans le haut de gamme, relèvent de la même logique. Pour comparer ces matériaux côté plan de travail, voyez notre <a href="/guides/plan-de-travail-cuisine-quel-materiau-choisir.html">guide du plan de travail</a>.</p>""",
+                "pros": ["Continuité visuelle avec le plan de travail", "Très peu de joints", "Céramique ultracompacte à l'aise près des feux (selon le fabricant)"],
+                "cons": ["Budget élevé", "Plaques lourdes, accès à vérifier", "Découpes à prévoir en atelier"],
+            },
+        ],
+        "how_to_choose": """<ol>
+<li><strong>Commencez par la plaque de cuisson.</strong> Derrière les feux, privilégiez un matériau qui supporte la chaleur (carrelage, inox, céramique). Le verre doit rester à au moins 10 cm des plaques, et le stratifié loin de la chaleur directe.</li>
+<li><strong>Décidez de la surface.</strong> Toute la longueur du plan de travail, ou seulement un fond de hotte complété par une peinture lessivable : c'est souvent là que se joue le budget.</li>
+<li><strong>Pensez entretien.</strong> Moins il y a de joints, plus le nettoyage est rapide : grands carreaux, verre, plaques minérales. Évitez les pierres de parement et briques en relief, qui retiennent la graisse, et le bois, que Saint-Gobain déconseille en crédence.</li>
+<li><strong>Anticipez les découpes.</strong> Prises, interrupteurs, hotte, fenêtre : pour le verre et les plaques minérales, tout doit être fixé avant la commande. Profitez-en pour prévoir un <a href="/journal/ampoule-led-comment-choisir-lumens-kelvins.html">éclairage LED sous les meubles hauts</a>.</li>
+<li><strong>Vérifiez le mur.</strong> Un support plan et sain conditionne la pose. Dans l'ancien, un mur à reprendre fait partie du chantier : faites-le apparaître dans le <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">devis</a>.</li>
+</ol>""",
+        "faq": [
+            ("Quelle crédence résiste le mieux à la chaleur ?",
+             "<p>Le carrelage et l'inox sont les plus indiqués derrière une plaque de cuisson, de même que la céramique ultracompacte selon son fabricant. Le verre doit être placé à au moins 10 cm des plaques et le stratifié loin de la chaleur directe.</p>"),
+            ("Peut-on poser une crédence sur un ancien carrelage ?",
+             "<p>Souvent, oui, pour un panneau de verre, d'inox ou de stratifié collé, si l'ancien carrelage est plan et bien adhérent. Un nouveau carrelage sur l'ancien demande un primaire adapté et réduit la profondeur au niveau des prises. Nous le vérifions lors du relevé.</p>"),
+            ("Quelle hauteur doit faire une crédence ?",
+             "<p>Elle couvre généralement l'espace entre le plan de travail et les meubles hauts, et toute la hauteur jusqu'à la hotte en fond de hotte. La hauteur exacte dépend de vos meubles : elle se fixe sur plan.</p>"),
+            ("Quelle crédence pour une petite cuisine sombre ?",
+             "<p>Une surface claire et lisse renvoie la lumière : verre laqué clair, grands carreaux brillants ou plaque minérale claire. Combinez-la avec un bon éclairage sous les meubles hauts.</p>"),
+            ("Combien coûte une crédence posée ?",
+             "<p>Cela dépend du matériau, de la surface, du format, des découpes et de l'état du mur. Nous ne donnons pas de fourchette générique : envoyez-nous les dimensions et quelques photos de la cuisine pour un devis.</p>"),
+        ],
+        "sources": [
+            ("La Maison Saint-Gobain — Crédence de cuisine : comment la choisir ?", "https://www.lamaisonsaintgobain.fr/cuisines/conseils/decorer-sa-cuisine/comment-choisir-la-credence-de-sa-cuisine"),
+            ("Cosentino — Murs et plans de travail dans le même matériau", "https://www.cosentino.com/fr-fr/cuisine/credences/"),
+            ("Cosentino — Qu'est-ce que Dekton ?", "https://www.cosentino.com/fr-fr/dekton/"),
+        ],
+        "cta": "Vous rénovez la cuisine d'un appartement à Paris ? Nous relevons le mur, vous aidons à choisir la crédence adaptée à votre plaque et à votre budget, puis la posons avec le plan de travail.",
+    },
+    {
         "slug": "fenetres-pvc-bois-aluminium-ou-mixte",
         "title": "Fenêtres PVC, bois, alu ou mixte : que choisir ?",
         "h1": "Fenêtres PVC, bois, aluminium ou mixte : que choisir pour un appartement à Paris ?",
