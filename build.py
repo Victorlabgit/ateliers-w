@@ -114,6 +114,8 @@ LINKS = {
     "ANIL éco-PTZ": {"url": "https://www.anil.org/aj-eco-pret-a-taux-zero/", "aff": False},
     "Service-Public éco-PTZ copropriété": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F38064", "aff": False},
     "France Rénov' annuaire RGE": {"url": "https://france-renov.gouv.fr/annuaire-rge", "aff": False},
+    "Légifrance vices cachés": {"url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006165624", "aff": False},
+    "Notaires de Paris vices cachés": {"url": "https://paris.notaires.fr/fr/actualites/vente-immobiliere-le-vendeur-est-il-garant-des-vices-caches", "aff": False},
 }
 
 TODAY = date.today().isoformat()

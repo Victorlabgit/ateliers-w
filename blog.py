@@ -14,6 +14,75 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "home-staging-vices-caches-que-peut-on-rafraichir",
+        "title": "Home staging et vices cachés : que peut-on rafraîchir ?",
+        "h1": "Home staging et vices cachés : ce que l'on peut rafraîchir avant de vendre",
+        "description": "Home staging et vices cachés : ce que dit le Code civil, ce que l'on peut repeindre ou réparer avant de vendre et pourquoi ne jamais masquer un défaut connu.",
+        "date": "2026-12-06",
+        "category": "Home staging",
+        "read": 6,
+        "guide": "finition-peinture-mate-velours-satinee-brillante",
+        "image": "/img/og/home-staging-vices-caches-que-peut-on-rafraichir.jpg",
+        "answer": """<p>Le home staging est permis : désencombrer, repeindre, changer des luminaires ou réparer avant de vendre ne pose aucun problème. Le risque naît quand un coup de peinture ou un meuble sert à <strong>cacher un défaut que le vendeur connaît</strong> (humidité, fissure, infiltration) : le vendeur reste alors tenu de la garantie des vices cachés, même si l'acte contient une clause qui l'en exonère. La règle simple : réparer vraiment, ou informer l'acheteur par écrit.</p>""",
+        "body": """<p>Avant de mettre un appartement en vente à Paris ou en Île-de-France, beaucoup de propriétaires veulent le rafraîchir pour les photos et les visites. Une question revient souvent : jusqu'où aller sans risquer un recours pour <strong>vices cachés</strong> après la vente ? Voici ce que prévoit le {{lien:Légifrance vices cachés|Code civil (articles 1641 à 1649)}} et ce qu'en retient la {{lien:Notaires de Paris vices cachés|Chambre des notaires de Paris}}, appliqué à la préparation d'un bien.</p>
+
+<h2>Qu'est-ce qu'un vice caché, juridiquement ?</h2>
+<p>L'article 1641 du Code civil oblige le vendeur à garantir les défauts cachés qui rendent le bien impropre à l'usage auquel on le destine, ou qui diminuent tellement cet usage que l'acheteur ne l'aurait pas acheté, ou l'aurait payé moins cher, s'il les avait connus. Les notaires de Paris résument trois conditions : le défaut est <strong>caché</strong>, il est <strong>antérieur à la vente</strong> et il rend le bien <strong>impropre à sa destination</strong>.</p>
+<p>À l'inverse, l'article 1642 précise que le vendeur ne répond pas des <strong>vices apparents</strong>, ceux dont l'acheteur a pu se convaincre lui-même. C'est tout l'enjeu du home staging : un défaut visible lors des visites n'est pas caché, mais un défaut rendu invisible par des travaux de façade peut le devenir.</p>
+
+<h2>La clause « en l'état » protège-t-elle le vendeur ?</h2>
+<p>Selon l'article 1643, le vendeur est tenu des vices cachés même s'il ne les connaissait pas, sauf si l'acte stipule qu'il ne doit aucune garantie. Les notaires indiquent que, dans les ventes entre particuliers, cette clause d'exclusion est d'usage courant. Mais elle a des limites :</p>
+<ul>
+<li>elle ne joue pas si l'acheteur prouve que le vendeur <strong>connaissait le vice</strong> : un vendeur de mauvaise foi ne peut pas s'en prévaloir ;</li>
+<li>elle a été écartée, d'après la Chambre des notaires de Paris, dans une affaire où le vendeur avait <strong>lui-même réalisé les travaux</strong> à l'origine des désordres (Cass. 3<sup>e</sup> civ., 5 juin 2025, n° 23-14.619) : il ne pouvait pas les ignorer ;</li>
+<li>elle ne s'applique pas au vendeur <strong>professionnel de l'immobilier ou de la construction</strong> face à un acheteur non professionnel, présumé connaître les défauts.</li>
+</ul>
+<p>Autrement dit, la clause protège le vendeur de bonne foi contre ce qu'il ignorait. Elle ne couvre pas un défaut qu'il a vu et choisi de dissimuler.</p>
+
+<h2>Ce que l'on peut faire sans risque</h2>
+<p>Le home staging consiste à mettre en valeur un bien sain. Sont sans difficulté tout ce qui relève de la présentation et de l'entretien normal :</p>
+<ul>
+<li>désencombrer, dépersonnaliser, réorganiser le mobilier pour montrer les volumes ;</li>
+<li>repeindre des murs en bon état, dans des teintes neutres et une <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">finition adaptée à chaque pièce</a> ;</li>
+<li>remplacer des luminaires, des poignées, des joints de silicone usés, une prise abîmée ;</li>
+<li>réparer réellement un défaut connu, en traitant sa cause, et en gardant les factures.</li>
+</ul>
+<p>Ces interventions améliorent les photos et les visites sans rien retirer à l'information de l'acheteur. Elles se combinent avec une <a href="/journal/annonce-immobiliere-mentions-obligatoires-photos.html">annonce et des photos conformes aux règles</a>.</p>
+
+<h2>Ce qu'il ne faut pas faire</h2>
+<p>Le danger, c'est le maquillage d'un problème connu sans le résoudre ni le signaler. Quelques exemples typiques en appartement ancien : repeindre une tache d'humidité sans avoir trouvé l'origine de l'infiltration, reboucher une fissure qui continue d'évoluer, poser un meuble ou un tapis pour masquer un sol abîmé par un dégât des eaux, ou coller un revêtement sur un mur qui moisit. Si le défaut réapparaît après la vente et que l'acheteur prouve que vous le connaissiez, la clause d'exclusion ne vous protégera pas.</p>
+<p>Le Code civil prévoit alors que l'acheteur peut choisir de rendre le bien et se faire restituer le prix, ou de le garder et obtenir une réduction du prix (article 1644). Si le vendeur connaissait le vice, il doit en plus des dommages et intérêts (article 1645). L'action doit être engagée dans les <strong>deux ans à compter de la découverte</strong> du vice (article 1648).</p>
+
+<h2>Réparer ou informer : la bonne méthode</h2>
+<ol>
+<li><strong>Faire l'inventaire honnête</strong> des défauts connus : traces d'humidité, fissures, sinistres passés, travaux déjà réalisés.</li>
+<li><strong>Réparer la cause</strong> quand c'est possible, en confiant les travaux à une entreprise assurée (voir <a href="/journal/assurance-decennale-artisan-que-verifier.html">ce qu'il faut vérifier sur l'assurance décennale</a>) et en conservant devis, factures et attestations.</li>
+<li><strong>Sinon, informer par écrit</strong> : signalez le défaut à l'acheteur et au notaire pour qu'il figure dans l'avant-contrat et l'acte. Un défaut porté à la connaissance de l'acheteur n'est plus caché.</li>
+<li><strong>Joindre les diagnostics</strong> : le dossier de <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires pour vendre</a> complète cette information.</li>
+<li><strong>Seulement ensuite, mettre en scène</strong> : rangement, peinture, lumière, photos.</li>
+</ol>
+<p>En cas de doute sur une situation précise, votre notaire est le bon interlocuteur avant la signature.</p>
+
+<h2>Préparer la vente avec un artisan</h2>
+<p>C'est l'intérêt de confier la préparation à une même équipe : nous commençons par un état des lieux, réparons ce qui doit l'être, puis assurons le <a href="/home-staging-paris.html">home staging à Paris</a> et les photos. Vous gardez une trace écrite de chaque intervention pour le notaire. Pour un appartement à vendre à Paris ou en Île-de-France, décrivez-nous le bien via la <a href="/contact.html">demande de devis</a> : nous vous répondons avec un devis détaillé, poste par poste.</p>""",
+        "faq": [
+            ("Repeindre avant de vendre, est-ce cacher un vice ?",
+             "<p>Non, pas en soi. Repeindre un mur sain est de l'entretien normal. Le problème naît si la peinture sert à masquer un défaut connu, comme une infiltration non réparée, sans en informer l'acheteur.</p>"),
+            ("La clause d'exclusion de garantie des vices cachés est-elle valable ?",
+             "<p>Oui entre particuliers, et elle est courante dans les actes. Elle ne protège pas un vendeur qui connaissait le vice, ni, selon les notaires, un vendeur professionnel de l'immobilier ou de la construction face à un acheteur particulier.</p>"),
+            ("Combien de temps l'acheteur a-t-il pour agir ?",
+             "<p>Selon l'article 1648 du Code civil, l'action doit être intentée dans un délai de deux ans à compter de la découverte du vice.</p>"),
+            ("Que risque le vendeur en cas de vice caché ?",
+             "<p>L'acheteur peut rendre le bien et récupérer le prix, ou le garder et obtenir une réduction du prix. Si le vendeur connaissait le vice, il doit en plus des dommages et intérêts.</p>"),
+            ("Comment se protéger quand on a fait des travaux soi-même ?",
+             "<p>En étant transparent : signalez les travaux réalisés et les désordres éventuels au notaire et à l'acheteur, par écrit. La clause d'exclusion a été écartée pour un vendeur ayant lui-même réalisé les travaux à l'origine des désordres.</p>"),
+        ],
+        "sources": [
+            ("Légifrance — Code civil, garantie des défauts de la chose vendue (articles 1641 à 1649)", "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006165624"),
+            ("Chambre des notaires de Paris — Vente immobilière : le vendeur est-il garant des vices cachés ?", "https://paris.notaires.fr/fr/actualites/vente-immobiliere-le-vendeur-est-il-garant-des-vices-caches"),
+        ],
+    },
+    {
         "slug": "eco-ptz-conditions-travaux-finances",
         "title": "Éco-PTZ : conditions et travaux financés",
         "h1": "Éco-PTZ : conditions, travaux financés et démarches pour en profiter",
