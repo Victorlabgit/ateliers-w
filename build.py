@@ -120,6 +120,8 @@ LINKS = {
     "Cosentino crédences": {"url": "https://www.cosentino.com/fr-fr/cuisine/credences/", "aff": False},
     "Cosentino Dekton": {"url": "https://www.cosentino.com/fr-fr/dekton/", "aff": False},
     "Amazon rénovateur de joints": {"amazon": "stylo rénovateur joints carrelage"},
+    "ADEME fausses bonnes idées air": {"url": "https://agirpourlatransition.ademe.fr/particuliers/maison/menage/maison-saine-ecologique-10-fausses-bonnes-idees", "aff": False},
+    "Santé.fr plantes air intérieur": {"url": "https://www.sante.fr/les-plantes-ameliorent-elles-la-qualite-de-lair-interieur", "aff": False},
 }
 
 TODAY = date.today().isoformat()

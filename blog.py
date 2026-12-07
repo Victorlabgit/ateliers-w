@@ -14,6 +14,66 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "plantes-depolluantes-purifient-elles-vraiment-l-air",
+        "title": "Plantes dépolluantes : purifient-elles vraiment l'air ?",
+        "h1": "Plantes dépolluantes : purifient-elles vraiment l'air de votre intérieur ?",
+        "description": "Plantes dépolluantes : ce qu'en disent l'ADEME et Santé.fr, pourquoi elles n'assainissent pas l'air d'un logement et comment décorer sans polluer l'intérieur.",
+        "date": "2026-12-07",
+        "category": "Décoration",
+        "read": 5,
+        "guide": "finition-peinture-mate-velours-satinee-brillante",
+        "image": "/img/og/plantes-depolluantes-purifient-elles-vraiment-l-air.jpg",
+        "answer": """<p>Non : les <strong>plantes dépolluantes</strong> n'assainissent pas l'air d'un logement de façon mesurable. Selon l'ADEME, leur efficacité n'a pas pu être démontrée pour l'air intérieur et, avec un nombre de plantes réaliste dans une pièce, l'épuration est quasi nulle. Les plantes restent un bel élément de décoration ; pour un air sain, ce qui compte est d'aérer chaque jour et de limiter les sources de pollution.</p>""",
+        "body": """<p>Ficus, pothos, sansevieria : les <strong>plantes dépolluantes</strong> sont souvent présentées comme un moyen simple d'assainir un appartement, surtout après des travaux ou l'achat de meubles neufs. À Paris, où beaucoup de logements sont petits et sur cour, l'idée séduit. Que disent les sources officielles ? Nous avons repris les {{lien:ADEME fausses bonnes idées air|idées reçues sur la maison saine relevées par l'ADEME}} (page publiée le 6 août 2020) et la {{lien:Santé.fr plantes air intérieur|fiche de Santé.fr sur les plantes et la qualité de l'air}} (publiée le 24 juillet 2025).</p>
+
+<h2>D'où vient l'idée des plantes dépolluantes ?</h2>
+<p>Santé.fr l'explique : en laboratoire, les plantes sont capables de capter certains polluants par leurs feuilles et par leurs racines, puis de les dégrader. Ces résultats ont été obtenus <strong>en situation expérimentale</strong>, dans des enceintes fermées et contrôlées. Ils ont nourri l'image de la « plante qui purifie l'air », reprise ensuite par le commerce.</p>
+<p>Le problème, c'est le passage du laboratoire au logement réel : une pièce habitée est bien plus grande qu'une enceinte d'essai, l'air s'y renouvelle, et les sources de pollution (chauffage, cuisson, produits ménagers, meubles) émettent en continu.</p>
+
+<h2>Ce que disent l'ADEME et Santé.fr</h2>
+<p>L'ADEME classe « des plantes dépolluent l'air des logements » parmi les fausses bonnes idées. Elle écrit que l'efficacité des plantes dépolluantes n'a pas pu être démontrée concernant la qualité de l'air intérieur et que, <strong>avec un nombre de plantes réaliste dans une pièce, l'épuration de l'air est quasi nulle</strong>.</p>
+<p>Santé.fr rapporte une étude menée en conditions réelles, avec des sources de pollution courantes (chauffage d'appoint, encens, parquet en pin), sur des polluants comme le monoxyde de carbone, le benzène et le formaldéhyde. Conclusion : les plantes n'y montrent pas de capacité dépolluante, le renouvellement de l'air a bien plus d'effet sur les concentrations, et <strong>l'aération et la ventilation restent plus efficaces</strong> que l'épuration par les plantes.</p>
+
+<h2>Bien choisir et placer ses plantes d'intérieur</h2>
+<p>Les plantes gardent toute leur place dans la décoration : elles adoucissent une pièce, habillent un rebord de fenêtre ou un coin vide. Quelques précautions, d'après les deux sources :</p>
+<ul>
+<li><strong>Allergies</strong> : certaines plantes peuvent provoquer des allergies ou des irritations cutanées ; Santé.fr conseille de choisir des espèces non allergisantes et rappelle que certaines plantes sont toxiques, un point à vérifier avec des enfants ou des animaux.</li>
+<li><strong>Chambre</strong> : l'ADEME précise qu'une plante verte dans une chambre ne gêne pas la respiration ; Santé.fr recommande toutefois d'éviter d'y en mettre et d'en limiter le nombre, surtout pour les personnes sensibles.</li>
+<li><strong>Arrosage</strong> : arroser modérément, car une terre détrempée favorise les moisissures.</li>
+<li><strong>Entretien</strong> : dépoussiérer les feuilles et éviter les produits chimiques de traitement.</li>
+</ul>
+
+<h2>Les vrais leviers pour un air intérieur plus sain</h2>
+<p>Pour l'ADEME, la priorité reste la <strong>prévention et la limitation des sources de pollution</strong>. Concrètement :</p>
+<ul>
+<li><strong>Aérer tous les jours, même en hiver</strong> : l'ADEME conseille d'aérer 5 à 10 minutes par jour pour évacuer l'humidité en excès ; Santé.fr recommande d'aérer deux fois par jour au moins 10 minutes, et aussi pendant le ménage, la cuisine et le bricolage.</li>
+<li><strong>Se méfier des parfums d'intérieur</strong> : l'ADEME rappelle que brûler des bougies et de l'encens émet des polluants comme le benzène ou le formaldéhyde, et qu'un logement propre n'a pas d'odeur. Un parfum qui persiste signale des composés organiques volatils (COV) dans l'air.</li>
+<li><strong>Ne pas compter sur les peintures « dépolluantes »</strong> : pour la photocatalyse, l'ADEME note que les conditions optimales de performance sont rarement réunies dans un logement.</li>
+</ul>
+
+<h2>Décorer et rénover sans polluer l'intérieur</h2>
+<p>C'est souvent au moment des travaux de décoration que la qualité de l'air se joue. Depuis le 1<sup>er</sup> septembre 2013, les produits de construction et de décoration à usage intérieur (revêtements de sol, cloisons, isolants, peintures, vernis, colles) portent une {{lien:Écologie étiquetage COV|étiquette d'émissions de polluants}}, de A+ (très faibles émissions) à C (fortes émissions), selon le ministère de la Transition écologique. Privilégier la classe A+ est le réflexe le plus utile.</p>
+<p>Sur nos chantiers, nous choisissons les peintures et colles en fonction de cette étiquette, puis nous ventilons largement la pièce pendant et après les travaux. Notre guide sur les <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">finitions de peinture, de la mate à la brillante</a>, et notre article sur le <a href="/journal/ampoule-led-comment-choisir-lumens-kelvins.html">choix des ampoules LED</a> complètent ces conseils pour une décoration réussie.</p>
+<p>Vous préparez un rafraîchissement ou un projet de <a href="/design-interieur-paris.html">design d'intérieur à Paris</a> ? Décrivez-nous votre logement via la <a href="/contact.html">demande de devis</a> : nous vous proposons des matériaux adaptés et un devis détaillé, poste par poste.</p>""",
+        "faq": [
+            ("Les plantes dépolluantes sont-elles efficaces ?",
+             "<p>Pas dans un logement réel. L'ADEME indique que leur efficacité n'a pas pu être démontrée pour l'air intérieur et qu'avec un nombre réaliste de plantes, l'épuration est quasi nulle.</p>"),
+            ("Peut-on mettre des plantes dans une chambre ?",
+             "<p>Selon l'ADEME, une plante verte dans une chambre ne gêne pas la respiration. Santé.fr conseille toutefois d'éviter d'en placer dans la chambre et d'en limiter le nombre, notamment en cas d'allergie.</p>"),
+            ("Combien de temps faut-il aérer son logement ?",
+             "<p>L'ADEME recommande d'aérer 5 à 10 minutes par jour, même en hiver. Santé.fr conseille d'aérer deux fois par jour au moins 10 minutes, et aussi pendant le ménage, la cuisine et le bricolage.</p>"),
+            ("Bougies et encens assainissent-ils l'air ?",
+             "<p>Non. L'ADEME rappelle que leur combustion émet des polluants, dont le benzène et le formaldéhyde.</p>"),
+            ("Comment choisir une peinture qui pollue peu ?",
+             "<p>Regardez l'étiquette d'émissions obligatoire sur les produits de décoration à usage intérieur : la classe A+ correspond aux très faibles émissions de polluants volatils.</p>"),
+        ],
+        "sources": [
+            ("ADEME — Maison saine et écologique : 10 fausses bonnes idées (publié le 6 août 2020)", "https://agirpourlatransition.ademe.fr/particuliers/maison/menage/maison-saine-ecologique-10-fausses-bonnes-idees"),
+            ("Santé.fr — Les plantes améliorent-elles la qualité de l'air intérieur ? (publié le 24 juillet 2025)", "https://www.sante.fr/les-plantes-ameliorent-elles-la-qualite-de-lair-interieur"),
+            ("Ministère de la Transition écologique — Étiquetage des produits de construction (mis à jour le 28 septembre 2020)", "https://www.ecologie.gouv.fr/politiques-publiques/etiquetage-produits-construction"),
+        ],
+    },
+    {
         "slug": "home-staging-vices-caches-que-peut-on-rafraichir",
         "title": "Home staging et vices cachés : que peut-on rafraîchir ?",
         "h1": "Home staging et vices cachés : ce que l'on peut rafraîchir avant de vendre",
