@@ -122,6 +122,8 @@ LINKS = {
     "Amazon rénovateur de joints": {"amazon": "stylo rénovateur joints carrelage"},
     "ADEME fausses bonnes idées air": {"url": "https://agirpourlatransition.ademe.fr/particuliers/maison/menage/maison-saine-ecologique-10-fausses-bonnes-idees", "aff": False},
     "Santé.fr plantes air intérieur": {"url": "https://www.sante.fr/les-plantes-ameliorent-elles-la-qualite-de-lair-interieur", "aff": False},
+    "Service-Public assurance dégâts des eaux": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1352", "aff": False},
+    "Service-Public assurance copropriété": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2027", "aff": False},
 }
 
 TODAY = date.today().isoformat()

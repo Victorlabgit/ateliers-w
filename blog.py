@@ -14,6 +14,79 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "degat-des-eaux-copropriete-qui-paie",
+        "title": "Dégât des eaux en copropriété : qui paie quoi ?",
+        "h1": "Dégât des eaux en copropriété : qui paie la recherche de fuite et les réparations ?",
+        "description": "Dégât des eaux en copropriété : qui déclare le sinistre, quel assureur gère le dossier avec la convention IRSI, qui paie la recherche de fuite et les travaux.",
+        "date": "2026-12-08",
+        "category": "Copropriété",
+        "read": 5,
+        "guide": "douche-italienne-ou-receveur-extra-plat",
+        "image": "/img/og/degat-des-eaux-copropriete-qui-paie.jpg",
+        "answer": """<p>Lors d'un <strong>dégât des eaux en copropriété</strong>, tout dépend de l'origine de la fuite : si elle vient d'une partie commune (colonne d'eau collective), le syndic déclare le sinistre à l'assureur de l'immeuble ; si elle vient d'un logement (robinet, joint de douche), c'est l'occupant ou le copropriétaire concerné qui déclare à son propre assureur. Pour les sinistres les plus courants, la convention entre assureurs dite IRSI désigne un seul assureur gestionnaire, qui organise la recherche de fuite et l'indemnisation.</p>""",
+        "body": """<p>Une tache au plafond, un parquet qui gonfle, de l'eau qui coule chez le voisin du dessous : le <strong>dégât des eaux en copropriété</strong> est l'un des sinistres les plus fréquents dans les immeubles parisiens, où les canalisations anciennes traversent souvent plusieurs appartements. La question qui suit est toujours la même : qui paie ? Nous avons repris les deux fiches de Service-public consacrées à l'{{lien:Service-Public assurance dégâts des eaux|assurance dégâts des eaux}} (vérifiée le 25 juillet 2025) et à l'{{lien:Service-Public assurance copropriété|assurance des parties communes et privatives}} (vérifiée le 22 juillet 2025).</p>
+
+<h2>Les premiers gestes, avant toute question d'assurance</h2>
+<p>Service-public recommande d'abord de limiter les dégâts :</p>
+<ul>
+<li><strong>Trouver l'origine</strong> (votre logement ou l'extérieur), fermer le robinet de l'appareil ou couper le compteur d'eau, et couper l'électricité si nécessaire.</li>
+<li><strong>Prévenir le voisin</strong> si la fuite vient de chez lui, pour qu'il coupe son arrivée d'eau.</li>
+<li><strong>Faire réparer la fuite tout de suite</strong> : c'est une mesure d'urgence, qui n'empêche pas l'indemnisation.</li>
+<li><strong>Ne pas lancer la remise en état</strong> (peinture, sol, plâtre) sans l'accord de l'assureur, et conserver toutes les factures.</li>
+</ul>
+
+<h2>Partie commune ou partie privative : qui déclare ?</h2>
+<p>La fiche sur l'assurance en copropriété fait la distinction selon l'origine du sinistre :</p>
+<ul>
+<li><strong>Origine dans les parties communes</strong> (par exemple une fuite sur une canalisation collective) : le syndic déclare le sinistre à l'assureur de l'immeuble.</li>
+<li><strong>Origine dans une partie privative</strong> (par exemple un robinet qui fuit dans un appartement) : le copropriétaire concerné déclare le sinistre à son propre assureur.</li>
+</ul>
+<p>Point important : le contrat collectif de l'immeuble ne couvre pas un sinistre né dans un lot privatif, même s'il abîme les parties communes ou d'autres logements. D'où l'obligation pour chaque copropriétaire, occupant ou non, d'assurer son lot au minimum pour les dommages qu'il peut causer aux autres. Le locataire, lui, doit avoir une assurance habitation, qui inclut la garantie dégâts des eaux.</p>
+<p>Côté calendrier, l'assureur doit être prévenu dès que vous avez connaissance du sinistre et au plus tard dans le délai prévu par le contrat, qui ne peut pas être inférieur à 5 jours ouvrés.</p>
+
+<h2>Le constat amiable dégât des eaux</h2>
+<p>Il n'est pas obligatoire, mais il accélère le traitement du dossier. Toutes les personnes concernées le remplissent et le signent : lieu, circonstances, cause, nature des dommages, coordonnées de chacun et de son assureur. Il est ensuite envoyé rapidement à l'assureur, avec une copie au syndic en copropriété (et au propriétaire si vous êtes locataire). Il n'existe pas de modèle officiel : chaque assureur fournit le sien.</p>
+
+<h2>La convention IRSI : un seul assureur pour gérer le dossier</h2>
+<p>Pour éviter que chaque assureur se renvoie le dossier, les assureurs ont signé la convention IRSI (indemnisation et recours des sinistres immeuble). Selon Service-public, elle s'applique aux dégâts des eaux et aux incendies dans les immeubles d'habitation, que l'origine soit privative ou commune, lorsque le montant des dommages matériels ne dépasse pas 5 000 € HT. Elle désigne un <strong>assureur gestionnaire</strong> qui gère le dossier, organise la recherche de fuite et indemnise.</p>
+<ul>
+<li>Jusqu'à 1 600 € HT de dommages, l'assureur gestionnaire indemnise sans recours contre les autres assureurs.</li>
+<li>Entre 1 600 et 5 000 € HT, il mène l'expertise pour le compte des autres et indemnise, puis exerce un recours contre eux.</li>
+<li>Au-delà de 5 000 € HT, ou si la cause est extérieure (intempéries, inondation, catastrophe naturelle), la convention ne s'applique pas.</li>
+</ul>
+<p>Ces seuils concernent la gestion entre assureurs : votre indemnisation dépend toujours de votre contrat (garanties, franchise). Pour le détail, reportez-vous aux deux fiches officielles citées plus haut.</p>
+
+<h2>Qui paie la recherche de fuite ?</h2>
+<p>C'est souvent le point de friction, surtout quand la fuite est encastrée dans un mur ou sous un carrelage. Service-public répartit ainsi la prise en charge :</p>
+<ul>
+<li><strong>Fuite dans les parties communes</strong> : l'assureur de l'immeuble.</li>
+<li><strong>Fuite dans un logement occupé</strong> : l'assureur de l'occupant organise la recherche ; dans certains cas (occupant non assuré, risque de destruction du local, préavis du locataire expirant le jour du sinistre), c'est l'assureur du propriétaire qui la prend en charge.</li>
+<li><strong>Fuite dans un logement vide</strong> : l'assureur du propriétaire, ou à défaut celui de l'immeuble.</li>
+<li><strong>Fuite partie d'un lot privatif et touchant les parties communes</strong> : l'assureur du propriétaire de ce lot paie la recherche.</li>
+</ul>
+
+<h2>Après l'expertise : remettre le logement en état</h2>
+<p>L'expertise n'est pas systématique : l'assureur décide, en général lorsque le dommage dépasse 1 600 €. Avant le passage de l'expert, vous pouvez faire établir des devis de remise en état, sans commencer les travaux. Un devis détaillé, poste par poste, facilite la discussion : notre article sur les <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">points à vérifier sur un devis de travaux</a> vous aidera à le lire. Si les dégâts touchent aussi les parties communes, les travaux suivent les règles de l'immeuble : voyez notre article <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a></p>
+<p>Une fois la cause réparée, c'est aussi le moment de traiter la source : un joint de douche ou une étanchéité de salle de bains vieillissants sont des causes fréquentes de fuite vers l'étage du dessous. Notre guide <a href="/guides/douche-italienne-ou-receveur-extra-plat.html">douche à l'italienne ou receveur extra-plat</a> explique les points d'étanchéité à surveiller.</p>
+<p>Vous devez remettre en état un plafond, un sol ou une salle de bains après un dégât des eaux ? Décrivez-nous la situation via la <a href="/contact.html">demande de devis</a> : nous établissons un devis détaillé que vous pourrez transmettre à votre assureur, et nous intervenons pour la <a href="/renovation-appartement-paris.html">rénovation de votre appartement à Paris</a>.</p>""",
+        "faq": [
+            ("Qui déclare un dégât des eaux en copropriété ?",
+             "<p>Si la fuite vient d'une partie commune, le syndic déclare le sinistre à l'assureur de l'immeuble. Si elle vient d'un logement, le copropriétaire (ou le locataire) concerné déclare à son propre assureur.</p>"),
+            ("Quel est le délai pour déclarer un dégât des eaux ?",
+             "<p>Il faut prévenir l'assureur dès que vous avez connaissance du sinistre, et au plus tard dans le délai fixé par le contrat, qui est d'au moins 5 jours ouvrés selon Service-public.</p>"),
+            ("Qu'est-ce que la convention IRSI ?",
+             "<p>C'est une convention entre assureurs qui s'applique aux dégâts des eaux et incendies en immeuble d'habitation lorsque les dommages matériels ne dépassent pas 5 000 € HT. Elle désigne un assureur gestionnaire unique, qui organise la recherche de fuite et l'indemnisation.</p>"),
+            ("Le constat amiable dégât des eaux est-il obligatoire ?",
+             "<p>Non, mais il accélère le traitement. Toutes les personnes concernées le remplissent et le signent, puis l'envoient à leur assureur, avec une copie au syndic en copropriété.</p>"),
+            ("Peut-on commencer les travaux de réparation tout de suite ?",
+             "<p>Seule la réparation de la fuite elle-même peut être faite immédiatement, comme mesure d'urgence. Pour la remise en état (peinture, sol, plâtre), attendez l'accord de l'assureur ; vous pouvez en revanche faire établir des devis.</p>"),
+        ],
+        "sources": [
+            ("Service-public — Assurance dégâts des eaux (vérifié le 25 juillet 2025)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F1352"),
+            ("Service-public — Copropriété : quelle assurance pour les parties communes ou privatives ? (vérifié le 22 juillet 2025)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2027"),
+        ],
+    },
+    {
         "slug": "plantes-depolluantes-purifient-elles-vraiment-l-air",
         "title": "Plantes dépolluantes : purifient-elles vraiment l'air ?",
         "h1": "Plantes dépolluantes : purifient-elles vraiment l'air de votre intérieur ?",
