@@ -14,6 +14,74 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "plus-value-immobiliere-travaux-deductibles",
+        "title": "Plus-value immobilière : quels travaux déduire ?",
+        "h1": "Plus-value immobilière : quels travaux peut-on ajouter au prix d'achat ?",
+        "description": "Plus-value immobilière : quels travaux majorent le prix d'achat, forfait de 15 % ou factures réelles, travaux exclus et justificatifs à garder avant de vendre.",
+        "date": "2026-12-09",
+        "category": "Vendre / louer",
+        "read": 5,
+        "guide": None,
+        "image": "/img/og/plus-value-immobiliere-travaux-deductibles.jpg",
+        "answer": """<p>Pour calculer une <strong>plus-value immobilière</strong>, certains travaux viennent majorer le prix d'achat, ce qui réduit la plus-value taxable : construction, reconstruction, agrandissement et amélioration, réalisés par une entreprise et non déjà déduits de vos revenus. Vous retenez soit leur montant réel sur factures, soit un forfait de 15 % du prix d'achat si vous détenez le bien depuis plus de 5 ans. L'entretien et les réparations, même importants, ne comptent pas, et la résidence principale est de toute façon exonérée.</p>""",
+        "body": """<p>Vous vendez un appartement locatif ou une résidence secondaire à Paris, et vous y avez fait des travaux ? Avant de signer chez le notaire, il est utile de savoir lesquels comptent dans le calcul de la <strong>plus-value immobilière</strong>. Nous avons repris la fiche Service-public sur le {{lien:Service-Public plus-value immobilière|calcul de la plus-value immobilière}} (vérifiée le 15 avril 2026) et la doctrine fiscale du {{lien:BOFiP plus-value travaux|BOFiP sur la majoration du prix d'acquisition}} (version en vigueur publiée le 20 décembre 2013). Cet article explique le principe : pour votre cas, le notaire qui établit la déclaration reste votre interlocuteur.</p>
+
+<h2>Qui est concerné ?</h2>
+<p>La plus-value, c'est en simplifiant la différence entre le prix de vente et le prix d'achat. Service-public rappelle que la vente de votre <strong>résidence principale</strong> est exonérée, dépendances comprises (cave, garage, place de stationnement), à condition qu'il s'agisse de votre habitation habituelle et effective au moment de la vente. La question des travaux se pose donc surtout pour un logement loué, une résidence secondaire ou un bien hérité.</p>
+
+<h2>Le principe : les travaux augmentent le prix d'achat</h2>
+<p>Le prix d'acquisition retenu n'est pas seulement le prix inscrit dans l'acte. Il peut être majoré des frais d'acquisition (frais de notaire, droits d'enregistrement : au réel ou forfaitairement à 7,5 % du prix d'achat) et des dépenses de travaux. Plus le prix d'acquisition retenu est élevé, plus la plus-value taxable est faible. Pour un bien reçu par donation ou succession, le point de départ est la valeur retenue pour les droits de donation ou de succession.</p>
+
+<h2>Quels travaux comptent, lesquels sont exclus ?</h2>
+<p>Le BOFiP retient quatre catégories :</p>
+<ul>
+<li><strong>Construction et reconstruction</strong> : travaux qui modifient fortement le gros œuvre, au point d'équivaloir à une reconstruction.</li>
+<li><strong>Agrandissement</strong> : travaux qui augmentent le volume ou la surface habitable.</li>
+<li><strong>Amélioration</strong> : un équipement ou un confort nouveau ou mieux adapté, sans toucher à la structure. Le BOFiP cite l'installation d'un ascenseur, du chauffage central, d'une climatisation ou des travaux d'isolation.</li>
+</ul>
+<p>Sont en revanche exclus :</p>
+<ul>
+<li>les dépenses d'<strong>entretien et de réparation</strong>, y compris les grosses réparations ;</li>
+<li>les réparations locatives (peinture, papiers peints, moquettes, menues réparations), sauf si elles découlent de travaux de construction ou d'amélioration ;</li>
+<li>les dépenses déjà déduites de vos revenus, par exemple au titre des revenus fonciers d'un bien loué (sauf exceptions prévues par le BOFiP) ;</li>
+<li>les intérêts d'emprunt contractés pour financer les travaux.</li>
+</ul>
+<p>Concrètement, refaire à l'identique les peintures d'un appartement avant de le vendre relève de l'entretien. Créer une salle d'eau qui n'existait pas, installer un chauffage là où il n'y en avait pas ou isoler les murs relève plutôt de l'amélioration. La frontière se juge au cas par cas.</p>
+
+<h2>Factures réelles ou forfait de 15 % ?</h2>
+<p>Deux options, au choix :</p>
+<ul>
+<li><strong>Le montant réel</strong> : les travaux doivent avoir été réalisés par une entreprise, après l'achat, et payés par vous. Les factures doivent porter les mentions obligatoires. Les travaux faits soi-même sont exclus, de même que les matériaux que vous avez achetés directement ; la pose facturée par une entreprise est en revanche retenue. Les dépenses ne peuvent pas être évaluées « à dire d'expert ».</li>
+<li><strong>Le forfait de 15 % du prix d'achat</strong> : il est possible si vous détenez le bien bâti depuis plus de 5 ans. Vous n'avez alors à prouver ni la réalité ni le montant des travaux.</li>
+</ul>
+<p>Le bon choix dépend donc du montant réellement facturé par rapport à ce forfait. Le notaire fait la comparaison au moment de la vente.</p>
+
+<h2>Et la durée de détention ?</h2>
+<p>Indépendamment des travaux, la plus-value bénéficie d'abattements pour durée de détention. Selon Service-public, ils commencent à partir de la 6<sup>e</sup> année ; le bien est exonéré d'impôt sur le revenu au-delà de 22 ans de détention et de prélèvements sociaux au-delà de 30 ans. Le détail des taux figure sur la fiche officielle citée plus haut.</p>
+
+<h2>Préparer la vente : nos conseils</h2>
+<ul>
+<li><strong>Gardez toutes les factures</strong> de travaux depuis l'achat, avec le devis signé. Elles ne sont demandées que sur requête de l'administration, mais encore faut-il pouvoir les produire.</li>
+<li><strong>Exigez un devis et une facture détaillés</strong>, poste par poste : ils permettent de distinguer ce qui relève de l'amélioration et de l'entretien. Notre article sur les <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">points à vérifier sur un devis de travaux</a> détaille les mentions utiles.</li>
+<li><strong>Ne confondez pas avant-vente et home staging</strong> : un rafraîchissement (peinture, désencombrement) aide à vendre mais ne majore pas le prix d'achat. Voyez aussi notre article <a href="/journal/home-staging-vices-caches-que-peut-on-rafraichir.html">home staging et vices cachés</a>, et la liste des <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires pour vendre</a>.</li>
+</ul>
+<p>Vous préparez la vente d'un appartement à Paris et hésitez entre quelques travaux d'amélioration et une simple remise en valeur ? Décrivez-nous le bien via la <a href="/contact.html">demande de devis</a> : nous vous remettons un devis détaillé, poste par poste, pour la <a href="/renovation-appartement-paris.html">rénovation</a> comme pour le <a href="/home-staging-paris.html">home staging</a>.</p>""",
+        "faq": [
+            ("Les travaux de rénovation réduisent-ils la plus-value immobilière ?",
+             "<p>Oui, s'il s'agit de travaux de construction, reconstruction, agrandissement ou amélioration réalisés par une entreprise, payés par vous et non déjà déduits de vos revenus. Ils majorent le prix d'achat retenu, au réel ou forfaitairement à 15 % après 5 ans de détention.</p>"),
+            ("Peut-on cumuler le forfait de 15 % et les factures réelles ?",
+             "<p>Non : il faut choisir l'un ou l'autre. Le forfait n'exige aucun justificatif mais suppose une détention de plus de 5 ans ; les factures réelles peuvent être plus avantageuses si les travaux ont été importants.</p>"),
+            ("Les travaux faits soi-même sont-ils pris en compte ?",
+             "<p>Non. Selon le BOFiP, seuls les travaux réalisés par une entreprise sont retenus ; les matériaux achetés par le propriétaire sont exclus, mais la pose facturée par une entreprise est prise en compte.</p>"),
+            ("La peinture avant la vente compte-t-elle comme travaux ?",
+             "<p>En général non : la peinture et les papiers peints sont des réparations locatives ou de l'entretien, exclus du calcul, sauf s'ils font partie de travaux d'amélioration ou d'agrandissement plus larges.</p>"),
+        ],
+        "sources": [
+            ("Service-public — Plus-value immobilière : calcul (vérifié le 15 avril 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864"),
+            ("BOFiP — Plus-values immobilières : majoration du prix d'acquisition (BOI-RFPI-PVI-20-10-20-20, publié le 20 décembre 2013)", "https://bofip.impots.gouv.fr/doctrine/BOI-RFPI-PVI-20-10-20-20"),
+        ],
+    },
+    {
         "slug": "degat-des-eaux-copropriete-qui-paie",
         "title": "Dégât des eaux en copropriété : qui paie quoi ?",
         "h1": "Dégât des eaux en copropriété : qui paie la recherche de fuite et les réparations ?",

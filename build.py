@@ -124,6 +124,8 @@ LINKS = {
     "Santé.fr plantes air intérieur": {"url": "https://www.sante.fr/les-plantes-ameliorent-elles-la-qualite-de-lair-interieur", "aff": False},
     "Service-Public assurance dégâts des eaux": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1352", "aff": False},
     "Service-Public assurance copropriété": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2027", "aff": False},
+    "Service-Public plus-value immobilière": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864", "aff": False},
+    "BOFiP plus-value travaux": {"url": "https://bofip.impots.gouv.fr/doctrine/BOI-RFPI-PVI-20-10-20-20", "aff": False},
 }
 
 TODAY = date.today().isoformat()
