@@ -126,6 +126,8 @@ LINKS = {
     "Service-Public assurance copropriété": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2027", "aff": False},
     "Service-Public plus-value immobilière": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864", "aff": False},
     "BOFiP plus-value travaux": {"url": "https://bofip.impots.gouv.fr/doctrine/BOI-RFPI-PVI-20-10-20-20", "aff": False},
+    "Saint-Gobain isolation murs intérieur": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/isolation/isolation-murs-interieur", "aff": False},
+    "ADEME guide comment isoler sa maison": {"url": "https://librairie.ademe.fr/ged/9380/guide-comment-isoler-sa-maison.pdf", "aff": False},
 }
 
 TODAY = date.today().isoformat()

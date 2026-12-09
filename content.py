@@ -12,6 +12,89 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "isolation-murs-par-l-interieur-quelle-technique",
+        "title": "Isolation des murs par l'intérieur : quelle technique ?",
+        "h1": "Isolation des murs par l'intérieur : contre-cloison, doublage collé ou enduit isolant ?",
+        "description": "Isolation des murs par l'intérieur : contre-cloison sur ossature, isolant biosourcé, doublage collé ou enduit chanvre-chaux. Atouts, limites et comparatif.",
+        "date": "2026-12-09",
+        "read": 7,
+        "image": "/img/og/isolation-murs-par-l-interieur-quelle-technique.jpg",
+        "intro": """<p>Dans un appartement parisien, les murs donnant sur l'extérieur sont souvent froids en hiver : façade en pierre, en brique ou en béton, rarement isolée. L'isolation par l'extérieur se décide en copropriété et modifie la façade, ce qui est rarement possible en ville. L'<strong>isolation des murs par l'intérieur</strong> reste donc la solution la plus courante, logement par logement.</p>
+<p>L'ADEME, dans son guide {{lien:ADEME guide comment isoler sa maison|« Comment isoler sa maison »}} (édition de novembre 2024), lui reconnaît deux atouts : un coût inférieur à l'isolation par l'extérieur et un aspect extérieur inchangé. Elle a aussi des contreparties : perte de surface habitable, pièce indisponible pendant les travaux, fenêtres, prises et canalisations à reprendre, et des ponts thermiques difficiles à supprimer au niveau des planchers, des refends et des balcons. Voici les quatre techniques que nous comparons le plus souvent, d'après l'ADEME et le {{lien:Saint-Gobain isolation murs intérieur|guide de La Maison Saint-Gobain}} (mis à jour le 16 mai 2025). Nous ne donnons pas de prix : ils dépendent de la surface, de l'état du mur et des reprises (électricité, menuiseries, radiateurs).</p>""",
+        "verdict": """<ul>
+<li><strong>Le choix de référence pour la plupart des murs :</strong> la contre-cloison sur ossature métallique avec laine minérale, qui isole et masque les gaines.</li>
+<li><strong>Pour privilégier un isolant biosourcé :</strong> la même contre-cloison avec laine de bois ou de chanvre, en acceptant un peu plus d'épaisseur.</li>
+<li><strong>Pour un mur sain, plan et sans réseaux à passer :</strong> le doublage collé, plus compact.</li>
+<li><strong>Pour un mur ancien en pierre ou en brique :</strong> l'enduit isolant chanvre-chaux, moins performant mais respectueux du mur.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "contre-cloison-laine-minerale",
+                "name": "Contre-cloison sur ossature métallique + laine minérale",
+                "best_for": "La plupart des murs, notamment s'il faut passer des gaines électriques",
+                "watch": "Épaisseur d'environ 14 cm et membrane pare-vapeur à poser avec soin",
+                "body": """<p>C'est la solution que La Maison Saint-Gobain présente comme la plus recommandée : une laine minérale souple (verre ou roche) entre des rails et montants métalliques, fermée par des plaques de plâtre. Une lame d'air sépare le système du mur, et les gaines électriques passent entre l'isolant et la plaque. Saint-Gobain indique un encombrement d'environ 14 cm et de bonnes performances acoustiques, avec une bande résiliente entre le rail bas et le sol.</p>
+<p>La membrane posée côté pièce freine la vapeur d'eau venant du logement et assure l'étanchéité à l'air ; chaque traversée de gaine doit être rendue étanche avec des manchettes adhésives. C'est un vrai savoir-faire : une membrane percée ou mal raccordée fait perdre une partie de l'intérêt du système.</p>""",
+                "pros": ["Bonne performance thermique et acoustique", "Gaines et prises intégrées", "S'adapte aux murs irréguliers grâce à l'ossature"],
+                "cons": ["Encombrement le plus important", "Membrane à ne pas percer ensuite", "Prises et radiateurs à déplacer"],
+            },
+            {
+                "id": "contre-cloison-biosourcee",
+                "name": "Contre-cloison avec isolant biosourcé (fibre de bois, chanvre)",
+                "best_for": "Ceux qui veulent un isolant d'origine végétale",
+                "watch": "Il faut plus d'épaisseur que la laine minérale pour la même performance",
+                "body": """<p>Le principe est le même que la contre-cloison classique, mais l'isolant est en laine de bois ou de chanvre, que l'ADEME range parmi les isolants biosourcés. Selon La Maison Saint-Gobain, ces laines demandent une épaisseur supplémentaire pour atteindre des performances équivalentes à la laine de verre ou de roche : dans une petite pièce parisienne, chaque centimètre compte.</p>
+<p>L'ADEME rappelle aussi qu'un isolant biosourcé n'est pas « 100 % naturel » : il contient souvent des additifs. Comme pour tout isolant, vérifiez sur le devis la résistance thermique (R) et la certification ACERMI, qui garantit au minimum la résistance thermique, la conductivité, le comportement à l'eau et le comportement mécanique annoncés.</p>""",
+                "pros": ["Isolant d'origine végétale", "Même facilité pour passer les gaines", "Même principe de pose que la solution classique"],
+                "cons": ["Encore plus d'épaisseur", "Pas forcément 100 % naturel (additifs)", "Membrane et étanchéité à l'air tout aussi exigeantes"],
+            },
+            {
+                "id": "doublage-colle",
+                "name": "Doublage collé (complexe isolant + plaque de plâtre)",
+                "best_for": "Un mur sain et plan, quand chaque centimètre compte",
+                "watch": "Ne convient pas à tous les murs ni au passage des réseaux",
+                "body": """<p>Des panneaux isolants (polystyrène ou laine minérale) associés à une plaque de plâtre sont collés directement sur le mur : l'ADEME note que le produit sert à la fois d'isolant et de parement intérieur. C'est la technique la plus compacte et la plus rapide.</p>
+<p>Ses limites sont claires : La Maison Saint-Gobain précise qu'elle « ne convient pas à tous les types de rénovation », selon la nature du mur et le passage des réseaux. Le mur doit être plan, sain et sec : l'ADEME insiste sur le fait qu'une isolation ne doit jamais être posée sur une paroi présentant des signes d'humidité.</p>""",
+                "pros": ["Faible encombrement", "Pose rapide", "Une seule couche isolant + parement"],
+                "cons": ["Mur plan et sain indispensable", "Gaines difficiles à intégrer", "Isolation phonique moins travaillée qu'une contre-cloison"],
+            },
+            {
+                "id": "enduit-isolant",
+                "name": "Enduit isolant chanvre-chaux",
+                "best_for": "Les murs anciens en pierre ou en brique",
+                "watch": "Performance plus modeste, qui n'atteint pas toujours les seuils des aides",
+                "body": """<p>L'ADEME décrit ces enduits comme des mélanges de liants et de fibres végétales, par exemple chanvre et chaux, projetés ou coffrés contre le mur. Ils sont adaptés aux murs anciens, limitent la sensation de paroi froide et régulent l'humidité de la pièce. Pour ces murs, l'ADEME recommande d'une manière générale des enduits et joints perspirants, à la chaux ou au plâtre plutôt qu'au ciment.</p>
+<p>La contrepartie : à épaisseur raisonnable, l'enduit isole moins qu'un panneau isolant, et l'ADEME signale que certaines techniques comme l'enduit isolant n'atteignent pas toujours les seuils exigés pour les aides. C'est souvent un bon choix pour un mur ancien à corriger plutôt qu'à isoler fortement.</p>""",
+                "pros": ["Respecte les murs anciens", "Supprime l'effet de paroi froide", "Régule l'humidité intérieure"],
+                "cons": ["Performance thermique plus faible", "Temps de séchage", "Pas toujours éligible aux aides"],
+            },
+        ],
+        "how_to_choose": """<ol>
+<li><strong>Diagnostiquez le mur.</strong> Taches, salpêtre, enduit qui se décolle : une isolation ne se pose jamais sur un mur humide. Il faut d'abord traiter la cause. Un {{lien:Amazon hygromètre|hygromètre}} aide à suivre l'humidité de la pièce avant et après les travaux.</li>
+<li><strong>Mesurez la surface que vous acceptez de perdre.</strong> Une contre-cloison prend plus de place qu'un doublage collé ; dans un studio, comparez sur plan avant de décider.</li>
+<li><strong>Pensez réseaux et menuiseries.</strong> Prises, radiateurs et appuis de fenêtre sont à reprendre. Si vous changez les fenêtres en même temps, voyez notre guide <a href="/guides/fenetres-pvc-bois-aluminium-ou-mixte.html">fenêtres PVC, bois, alu ou mixte</a> et soignez la jonction mur-fenêtre, un pont thermique classique.</li>
+<li><strong>Anticipez la ventilation.</strong> L'ADEME et Saint-Gobain le rappellent : en supprimant les infiltrations d'air, l'isolation rend une ventilation efficace indispensable, sinon l'humidité s'installe.</li>
+<li><strong>Exigez un devis précis.</strong> Résistance thermique (R), épaisseur, référence ACERMI de l'isolant, membrane, traitement des ponts thermiques : tout doit y figurer (voir notre article sur les <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">points à vérifier sur un devis</a>). Si vous visez une aide comme l'<a href="/journal/eco-ptz-conditions-travaux-finances.html">éco-PTZ</a>, vérifiez les critères en vigueur sur les sites officiels et la qualification RGE de l'entreprise dans l'{{lien:France Rénov' annuaire RGE|annuaire officiel}}.</li>
+</ol>""",
+        "faq": [
+            ("Combien de centimètres perd-on avec une isolation intérieure ?",
+             "<p>Cela dépend de la technique et de l'isolant. La Maison Saint-Gobain indique environ 14 cm pour une contre-cloison sur ossature avec laine de verre ou de roche, et davantage avec laine de bois ou de chanvre. Le doublage collé est plus compact.</p>"),
+            ("Faut-il un pare-vapeur pour isoler un mur par l'intérieur ?",
+             "<p>La membrane côté pièce freine la vapeur d'eau et assure l'étanchéité à l'air. Saint-Gobain précise qu'elle n'est pas imposée par le DTU dans tous les cas, mais qu'elle est souvent nécessaire à la durabilité du système ; son type dépend du mur et de l'isolant.</p>"),
+            ("Peut-on isoler par l'intérieur un mur humide ?",
+             "<p>Non. L'ADEME est claire : une isolation ne doit jamais être posée sur une paroi présentant des signes d'humidité. Il faut d'abord en trouver et traiter la cause, puis laisser sécher.</p>"),
+            ("Faut-il l'accord de la copropriété pour isoler ses murs par l'intérieur ?",
+             "<p>Une isolation intérieure se fait dans les parties privatives, mais elle peut toucher des éléments communs (murs de façade, gaines, fenêtres). Relisez votre règlement de copropriété et notre article <a href=\"/journal/travaux-copropriete-faut-il-une-autorisation.html\">travaux en copropriété : faut-il une autorisation ?</a></p>"),
+            ("L'isolation intérieure améliore-t-elle aussi l'isolation phonique ?",
+             "<p>Une contre-cloison avec laine minérale et bande résiliente apporte, selon Saint-Gobain, de bonnes performances acoustiques, surtout avec des plaques prévues pour cela. Un doublage collé en polystyrène est moins efficace contre le bruit.</p>"),
+        ],
+        "sources": [
+            ("ADEME — Guide « Comment isoler sa maison » (novembre 2024)", "https://librairie.ademe.fr/ged/9380/guide-comment-isoler-sa-maison.pdf"),
+            ("La Maison Saint-Gobain — Isolation des murs par l'intérieur (mis à jour le 16 mai 2025)", "https://www.lamaisonsaintgobain.fr/guides-travaux/isolation/isolation-murs-interieur"),
+        ],
+        "cta": "Vous voulez isoler les murs d'un appartement à Paris ? Nous examinons l'état des murs, les réseaux et la ventilation, puis vous proposons la technique adaptée dans un devis détaillé.",
+    },
+    {
         "slug": "credence-cuisine-carrelage-verre-inox-ou-stratifie",
         "title": "Crédence de cuisine : carrelage, verre, inox ou stratifié ?",
         "h1": "Crédence de cuisine : carrelage, verre, inox, stratifié ou pierre, que choisir ?",
