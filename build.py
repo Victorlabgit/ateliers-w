@@ -128,6 +128,9 @@ LINKS = {
     "BOFiP plus-value travaux": {"url": "https://bofip.impots.gouv.fr/doctrine/BOI-RFPI-PVI-20-10-20-20", "aff": False},
     "Saint-Gobain isolation murs intérieur": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/isolation/isolation-murs-interieur", "aff": False},
     "ADEME guide comment isoler sa maison": {"url": "https://librairie.ademe.fr/ged/9380/guide-comment-isoler-sa-maison.pdf", "aff": False},
+    "Santé.fr amiante travaux": {"url": "https://www.sante.fr/amiante-travaux-et-bricolage-le-reperage-une-etape-essentielle-0", "aff": False},
+    "Santé.fr repérage amiante bâtiments": {"url": "https://www.sante.fr/le-reperage-de-lamiante-dans-les-batiments", "aff": False},
+    "INRS repérage amiante avant travaux": {"url": "https://www.inrs.fr/publications/juridique/focus-juridiques/focus-juridique-reperage-amiante-avant-travaux.html", "aff": False},
 }
 
 TODAY = date.today().isoformat()

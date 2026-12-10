@@ -14,6 +14,69 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "reperage-amiante-avant-travaux-obligatoire",
+        "title": "Repérage amiante avant travaux : est-ce obligatoire ?",
+        "h1": "Repérage amiante avant travaux : est-ce obligatoire dans un appartement ancien ?",
+        "description": "Repérage amiante avant travaux : quand il est obligatoire, qui le commande, ce qu'il change pour un appartement ancien à Paris et comment préparer le chantier.",
+        "date": "2026-12-10",
+        "category": "Rénovation",
+        "read": 5,
+        "guide": "revetement-de-sol-parquet-stratifie-vinyle-carrelage",
+        "image": "/img/og/reperage-amiante-avant-travaux-obligatoire.jpg",
+        "answer": """<p>Oui, dès que vous confiez des travaux à un professionnel dans un bâtiment ancien : le <strong>repérage amiante avant travaux</strong> (RAT) est à la charge de celui qui commande le chantier, propriétaire compris, et son rapport doit être transmis à l'entreprise avant qu'elle intervienne. Il est réalisé par un opérateur de repérage certifié, sur le périmètre des travaux prévus. Si vous bricolez vous-même, il n'est pas imposé, mais les autorités sanitaires le conseillent fortement.</p>""",
+        "body": """<p>Vous allez abattre une cloison, refaire un sol ou une salle de bains dans un appartement haussmannien ou un immeuble des années 1960 ? Avant même de comparer les devis, une question se pose : faut-il faire un <strong>repérage amiante avant travaux</strong> ? Nous avons repris les pages du ministère chargé de la santé sur {{lien:Santé.fr amiante travaux|l'amiante, les travaux et le bricolage}} (publiée le 17 février 2026) et sur {{lien:Santé.fr repérage amiante bâtiments|le repérage de l'amiante dans les bâtiments}}, ainsi que le {{lien:INRS repérage amiante avant travaux|focus juridique de l'INRS}} (mis à jour le 27 octobre 2026). Cet article résume le principe ; le détail se lit dans ces pages officielles.</p>
+
+<h2>Pourquoi l'amiante concerne encore les logements parisiens</h2>
+<p>L'amiante est interdit en France depuis le 1<sup>er</sup> janvier 1997, mais il reste présent dans de nombreux bâtiments plus anciens. Tant qu'il n'est pas touché, un matériau en bon état libère peu de fibres ; c'est au moment des travaux (perçage, ponçage, découpe, démolition) que le risque apparaît, pour les ouvriers comme pour les occupants et les voisins. Santé.fr cite par exemple des matériaux cachés, invisibles lors d'un simple coup d'œil : dans une cloison ou sous un revêtement de sol, comme d'anciennes dalles vinyle. À Paris, où l'essentiel du parc de logements date d'avant 1997, la question se pose sur presque tous les chantiers de rénovation.</p>
+
+<h2>Le repérage avant travaux : qui doit le faire ?</h2>
+<p>Le Code du travail fait peser l'obligation sur le <strong>donneur d'ordres, le maître d'ouvrage ou le propriétaire</strong>, rappelle l'INRS. Santé.fr le formule simplement : en amont de l'intervention de professionnels dans un immeuble bâti, le commanditaire des travaux doit faire réaliser un repérage avant travaux. Si vous faites intervenir un artisan dans votre appartement, c'est donc à vous de le commander.</p>
+<ul>
+<li><strong>Bâtiments concernés</strong> : Santé.fr vise les bâtiments construits avant le 1<sup>er</sup> janvier 1997 ; l'INRS invite à une vigilance particulière pour les immeubles dont le permis de construire a été délivré avant le 1<sup>er</sup> juillet 1997, date retenue par les autres repérages réglementaires.</li>
+<li><strong>Travaux concernés</strong> : tout type de travaux confiés à un professionnel mandaté, pas seulement la démolition.</li>
+<li><strong>Qui le réalise</strong> : un opérateur de repérage certifié, indépendant des entreprises qui feront les travaux. La liste des diagnostiqueurs certifiés est consultable dans l'{{lien:Annuaire diagnostiqueurs|annuaire officiel}}.</li>
+</ul>
+
+<h2>Ce que le repérage change pour votre chantier</h2>
+<p>Le RAT porte sur le <strong>périmètre des travaux programmés</strong> et examine une liste de matériaux plus large que les repérages classiques, qui se limitent souvent à ce qui est visible. Son rapport (ou un pré-rapport) est joint aux documents remis aux entreprises consultées : celles-ci en ont besoin pour chiffrer et organiser le chantier. Le commanditaire qui ne le transmet pas à l'entreprise s'expose à une amende.</p>
+<p>Selon le résultat :</p>
+<ul>
+<li><strong>Pas d'amiante dans le périmètre</strong> : le chantier suit son cours normal.</li>
+<li><strong>Amiante présent, travaux qui l'enlèvent ou l'encapsulent</strong> : l'intervention doit être confiée à une entreprise certifiée pour le retrait et le confinement de l'amiante. Santé.fr renvoie aux listes publiées par les organismes certificateurs (AFNOR, GLOBAL, Qualibat).</li>
+<li><strong>Amiante présent, travaux qui le touchent sans l'enlever</strong> (percer, fixer, réparer) : il est souhaitable de faire appel à une entreprise dont le personnel est formé à ces interventions et qui dispose d'un mode opératoire adapté.</li>
+</ul>
+
+<h2>Les cas où le repérage n'est pas exigé</h2>
+<p>L'INRS liste quatre dispenses prévues par le Code du travail : l'urgence liée à un sinistre présentant un risque grave pour la sécurité, la salubrité publique ou l'environnement ; l'urgence liée à un sinistre présentant un risque grave pour les personnes ou les biens ; un risque jugé excessif pour l'opérateur de repérage ; certaines petites réparations ou maintenances à faible empoussièrement. Dans ces situations, les protections s'appliquent comme si la présence d'amiante était avérée. Une rénovation de cuisine ou de salle de bains programmée n'entre en principe pas dans ces cas.</p>
+
+<h2>Et si vous faites les travaux vous-même ?</h2>
+<p>Pour le particulier qui bricole chez lui, le repérage n'est pas imposé, mais Santé.fr le conseille fortement et déconseille fortement toute intervention sur un matériau amianté. Le particulier reste responsable des conséquences pour lui-même et son voisinage. Si vous intervenez malgré tout, la page recommande notamment combinaison et gants jetables, masque FFP3, matériau humidifié, outils manuels plutôt qu'électriques et nettoyage à l'humide ; les déchets amiantés sont des déchets dangereux, à emballer et déposer dans une installation qui les accepte.</p>
+
+<h2>Préparer votre projet : nos conseils</h2>
+<ul>
+<li><strong>Rassemblez d'abord ce que vous avez</strong> : l'état amiante remis lors de votre achat (voir nos <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires pour vendre un appartement</a>), votre dossier amiante des parties privatives (DA-PP) et la fiche récapitulative du dossier technique amiante des parties communes, à demander au syndic. Ces documents ne remplacent pas le RAT, qui examine plus de matériaux, mais ils orientent le diagnostiqueur.</li>
+<li><strong>Commandez le repérage avant de consulter les entreprises</strong>, pour que tous les devis partent de la même base. Notre article sur les <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">points à vérifier sur un devis de travaux</a> vous aidera à les comparer.</li>
+<li><strong>Pensez aux sols</strong> : sous un vieux revêtement, dalles et colles anciennes sont des points d'attention. Notre guide <a href="/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html">parquet, stratifié, vinyle ou carrelage</a> vous aide à choisir le nouveau sol.</li>
+<li><strong>En copropriété</strong>, certains travaux demandent aussi l'accord de l'assemblée générale : voir <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a></li>
+</ul>
+<p>Vous préparez la rénovation d'un appartement ancien à Paris ? Décrivez-nous votre projet via la <a href="/contact.html">demande de devis</a> : nous étudions le rapport de repérage avec vous et vous remettons un devis détaillé, poste par poste, pour votre <a href="/renovation-appartement-paris.html">rénovation d'appartement</a>.</p>""",
+        "faq": [
+            ("Le repérage amiante avant travaux est-il obligatoire pour un particulier ?",
+             "<p>Oui s'il fait intervenir un professionnel : le commanditaire des travaux, propriétaire compris, doit faire réaliser le repérage et en transmettre le rapport à l'entreprise. S'il fait les travaux lui-même, le repérage n'est pas imposé mais fortement conseillé par Santé.fr.</p>"),
+            ("Quels logements sont concernés par le repérage amiante avant travaux ?",
+             "<p>Les bâtiments anciens : Santé.fr vise ceux construits avant le 1<sup>er</sup> janvier 1997, et l'INRS ceux dont le permis de construire a été délivré avant le 1<sup>er</sup> juillet 1997. La grande majorité des appartements parisiens est donc concernée.</p>"),
+            ("Le diagnostic amiante fait lors de l'achat suffit-il ?",
+             "<p>Non. Il porte sur une liste réduite de matériaux, souvent visibles. Le repérage avant travaux examine plus de matériaux, y compris cachés, sur le périmètre précis des travaux prévus. Le diagnostic de vente reste utile pour orienter l'opérateur.</p>"),
+            ("Qui peut réaliser un repérage amiante avant travaux ?",
+             "<p>Un opérateur de repérage certifié, indépendant des entreprises qui réaliseront les travaux. Les diagnostiqueurs certifiés sont listés dans l'annuaire du ministère chargé du logement.</p>"),
+        ],
+        "sources": [
+            ("Santé.fr (ministère chargé de la santé) — Amiante, travaux et bricolage : le repérage, une étape essentielle (publié le 17 février 2026)", "https://www.sante.fr/amiante-travaux-et-bricolage-le-reperage-une-etape-essentielle-0"),
+            ("Santé.fr (ministère chargé de la santé) — Le repérage de l'amiante dans les bâtiments", "https://www.sante.fr/le-reperage-de-lamiante-dans-les-batiments"),
+            ("INRS — Repérage amiante avant travaux : les règles essentielles à connaître (mis à jour le 27 octobre 2026)", "https://www.inrs.fr/publications/juridique/focus-juridiques/focus-juridique-reperage-amiante-avant-travaux.html"),
+        ],
+    },
+    {
         "slug": "plus-value-immobiliere-travaux-deductibles",
         "title": "Plus-value immobilière : quels travaux déduire ?",
         "h1": "Plus-value immobilière : quels travaux peut-on ajouter au prix d'achat ?",
