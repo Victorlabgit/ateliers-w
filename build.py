@@ -131,6 +131,9 @@ LINKS = {
     "Santé.fr amiante travaux": {"url": "https://www.sante.fr/amiante-travaux-et-bricolage-le-reperage-une-etape-essentielle-0", "aff": False},
     "Santé.fr repérage amiante bâtiments": {"url": "https://www.sante.fr/le-reperage-de-lamiante-dans-les-batiments", "aff": False},
     "INRS repérage amiante avant travaux": {"url": "https://www.inrs.fr/publications/juridique/focus-juridiques/focus-juridique-reperage-amiante-avant-travaux.html", "aff": False},
+    "Impots.gouv TVA travaux logements": {"url": "https://www.impots.gouv.fr/professionnel/questions/quel-taux-de-tva-appliquer-pour-les-travaux-realises-dans-les-logements", "aff": False},
+    "Entreprendre TVA rénovation logement": {"url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23568", "aff": False},
+    "Economie.gouv TVA travaux": {"url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mes-autres-impots-et-taxes/tva-taux-reduit-pour-quels-travaux", "aff": False},
 }
 
 TODAY = date.today().isoformat()

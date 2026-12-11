@@ -14,6 +14,68 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "tva-reduite-travaux-10-ou-5-5",
+        "title": "TVA réduite sur les travaux : 10 % ou 5,5 % ?",
+        "h1": "TVA réduite sur les travaux : 10 % ou 5,5 %, et à quelles conditions ?",
+        "description": "TVA réduite sur les travaux : quand appliquer 10 % ou 5,5 %, travaux exclus à 20 %, matériaux achetés soi-même et simple mention sur le devis depuis mars 2025.",
+        "date": "2026-12-11",
+        "category": "Aides & règles",
+        "read": 5,
+        "guide": "isolation-murs-par-l-interieur-quelle-technique",
+        "image": "/img/og/tva-reduite-travaux-10-ou-5-5.jpg",
+        "answer": """<p>La <strong>TVA réduite sur les travaux</strong> s'applique dans un logement achevé depuis plus de deux ans : 10 % pour l'amélioration, la transformation, l'aménagement et l'entretien, 5,5 % pour la rénovation énergétique qui respecte des critères techniques. Le taux normal de 20 % reste dû pour les travaux qui reviennent à produire un logement neuf, pour les équipements et matériaux que vous achetez vous-même, et, depuis le 1<sup>er</sup> mars 2025, pour les chaudières à combustibles fossiles. Depuis cette même date, une simple mention sur le devis ou la facture remplace l'ancienne attestation.</p>""",
+        "body": """<p>Sur un devis de rénovation, le taux de TVA change sensiblement la somme à payer. Encore faut-il savoir lequel s'applique, et ce que l'on certifie en signant. Nous avons repris la page d'impots.gouv.fr {{lien:Impots.gouv TVA travaux logements|« Quel taux de TVA appliquer pour les travaux réalisés dans les logements ? »}} (modifiée le 14 octobre 2026), la fiche Entreprendre.Service-Public sur le {{lien:Entreprendre TVA rénovation logement|taux de TVA des travaux de rénovation}} (vérifiée le 21 février 2026) et la page du ministère de l'Économie {{lien:Economie.gouv TVA travaux|« TVA à taux réduit : pour quels travaux ? »}} (écrite le 11 décembre 2025). Cet article résume le principe : les cas particuliers se lisent dans ces pages.</p>
+
+<h2>Les conditions communes aux deux taux réduits</h2>
+<p>Deux conditions s'appliquent quel que soit le taux réduit :</p>
+<ul>
+<li><strong>Un logement achevé depuis plus de deux ans</strong> à la date de début des travaux ;</li>
+<li><strong>Un usage d'habitation</strong>, actuel ou après les travaux, en résidence principale ou secondaire.</li>
+</ul>
+<p>Peu importe qui commande : propriétaire occupant ou bailleur, locataire, occupant à titre gratuit, SCI ou syndicat de copropriétaires pour les parties communes. Un bureau ou un local commercial reste en revanche au taux normal.</p>
+
+<h2>10 % : amélioration, transformation, aménagement, entretien</h2>
+<p>C'est le taux de la plupart des chantiers de rénovation intérieure : reprise des peintures et des sols, redistribution des pièces, réfection d'une cuisine ou d'une salle de bains, électricité, plomberie. Il porte sur la main-d'œuvre et sur les matériaux et équipements <strong>fournis et posés par l'entreprise</strong>.</p>
+<p>Restent au taux normal, même posés par un professionnel : les équipements électroménagers et le mobilier, ainsi que certains gros équipements listés par le Code général des impôts. Depuis le 1<sup>er</sup> mars 2025, la fourniture et l'installation d'une chaudière fonctionnant au gaz ou au fioul sont aussi à 20 % en métropole ; leur entretien reste à 10 %, précise impots.gouv.fr.</p>
+
+<h2>5,5 % : les travaux de rénovation énergétique</h2>
+<p>Le taux de 5,5 % vise la pose, l'installation, l'adaptation ou l'entretien de matériaux et d'équipements d'économie d'énergie. Les pages officielles citent notamment l'isolation, les portes d'entrée et volets isolants, la ventilation, la régulation du chauffage, les pompes à chaleur, les chauffe-eau thermodynamiques et les équipements solaires. Ces matériaux doivent respecter des critères techniques et des niveaux de performance minimaux fixés par arrêté (en vigueur depuis le 1<sup>er</sup> janvier 2025) : c'est à l'entreprise de vérifier que ses produits y répondent.</p>
+<p>Dans un appartement parisien, c'est typiquement le cas d'une isolation des murs par l'intérieur ou du remplacement de menuiseries. Notre guide <a href="/guides/isolation-murs-par-l-interieur-quelle-technique.html">isolation des murs par l'intérieur</a> compare les techniques, et notre guide <a href="/guides/fenetres-pvc-bois-aluminium-ou-mixte.html">fenêtres PVC, bois, alu ou mixte</a> les matériaux de menuiserie.</p>
+
+<h2>Les travaux qui restent à 20 %</h2>
+<p>Le taux réduit ne s'applique pas aux travaux qui reviennent à produire un immeuble neuf. Impots.gouv.fr en donne la liste, appréciée sur deux ans :</p>
+<ul>
+<li>une surélévation ou une addition de construction ;</li>
+<li>la remise à neuf de plus de la moitié du gros œuvre (fondations, structure porteuse, façades hors ravalement) ;</li>
+<li>la remise à neuf de plus des deux tiers de chaque élément de second œuvre (planchers non porteurs, huisseries extérieures, cloisons, sanitaires et plomberie, électricité, chauffage) ;</li>
+<li>une augmentation de la surface de plancher de plus de 10 %.</li>
+</ul>
+<p>Une rénovation lourde d'appartement peut donc s'approcher de ces seuils : c'est un point à examiner avec l'entreprise dès le devis.</p>
+
+<h2>Matériaux achetés vous-même : attention</h2>
+<p>Si vous achetez vous-même le carrelage, le parquet ou les sanitaires en magasin, ils sont payés avec une TVA à 20 %. Seule la pose facturée par l'artisan peut alors bénéficier du taux réduit. C'est un élément à intégrer quand vous comparez un devis « fourniture et pose » à un devis « pose seule ». Pour bien lire et comparer ces documents, voir notre article <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">devis de travaux : que vérifier avant de signer ?</a></p>
+
+<h2>La mention sur le devis ou la facture</h2>
+<p>Depuis le 1<sup>er</sup> mars 2025, les formulaires d'attestation (normale ou simplifiée) ne sont plus demandés : le client certifie, par une <strong>mention sur le devis ou la facture</strong>, que les conditions du taux réduit sont remplies (logement de plus de deux ans, usage d'habitation, nature des travaux). Les documents sont établis en deux exemplaires : l'un est remis à l'entreprise, vous conservez l'autre jusqu'au 31 décembre de la cinquième année qui suit les travaux. Si le taux réduit a été appliqué à tort par la faute du client, celui-ci peut devoir rembourser la différence de taxe.</p>
+<p>Le taux réduit se cumule avec les autres dispositifs, comme l'<a href="/journal/eco-ptz-conditions-travaux-finances.html">éco-prêt à taux zéro</a>.</p>
+<p>Vous préparez des travaux dans votre appartement à Paris ? Décrivez votre projet via la <a href="/contact.html">demande de devis</a> : nous vous remettons un devis détaillé poste par poste, avec le taux de TVA appliqué à chaque ligne, pour votre <a href="/renovation-appartement-paris.html">rénovation d'appartement</a>.</p>""",
+        "faq": [
+            ("Quels travaux bénéficient de la TVA à 10 % ?",
+             "<p>Les travaux d'amélioration, de transformation, d'aménagement et d'entretien d'un logement achevé depuis plus de deux ans, matériaux fournis et posés par l'entreprise compris. L'électroménager, le mobilier, certains gros équipements et, depuis le 1<sup>er</sup> mars 2025, les chaudières au gaz ou au fioul restent à 20 %.</p>"),
+            ("Quels travaux bénéficient de la TVA à 5,5 % ?",
+             "<p>Les travaux de rénovation énergétique : isolation, portes et volets isolants, ventilation, régulation, pompes à chaleur, chauffe-eau thermodynamiques ou solaires, à condition que les matériaux respectent les critères techniques fixés par arrêté.</p>"),
+            ("Faut-il encore remplir une attestation de TVA ?",
+             "<p>Non, depuis le 1<sup>er</sup> mars 2025. Le client certifie par une simple mention sur le devis ou la facture que les conditions du taux réduit sont remplies, et conserve son exemplaire jusqu'au 31 décembre de la cinquième année suivant les travaux.</p>"),
+            ("Les matériaux achetés soi-même ont-ils une TVA réduite ?",
+             "<p>Non. Les matériaux et équipements achetés directement par le particulier sont soumis au taux normal de 20 %. Seule la pose réalisée et facturée par l'entreprise peut bénéficier du taux réduit.</p>"),
+        ],
+        "sources": [
+            ("impots.gouv.fr — Quel taux de TVA appliquer pour les travaux réalisés dans les logements ? (modifié le 14 octobre 2026)", "https://www.impots.gouv.fr/professionnel/questions/quel-taux-de-tva-appliquer-pour-les-travaux-realises-dans-les-logements"),
+            ("Entreprendre.Service-Public — Taux de TVA pour les travaux de rénovation d'un logement (vérifié le 21 février 2026)", "https://entreprendre.service-public.gouv.fr/vosdroits/F23568"),
+            ("Ministère de l'Économie — TVA à taux réduit : pour quels travaux ? (11 décembre 2025)", "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mes-autres-impots-et-taxes/tva-taux-reduit-pour-quels-travaux"),
+        ],
+    },
+    {
         "slug": "reperage-amiante-avant-travaux-obligatoire",
         "title": "Repérage amiante avant travaux : est-ce obligatoire ?",
         "h1": "Repérage amiante avant travaux : est-ce obligatoire dans un appartement ancien ?",
