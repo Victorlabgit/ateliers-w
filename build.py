@@ -134,6 +134,9 @@ LINKS = {
     "Impots.gouv TVA travaux logements": {"url": "https://www.impots.gouv.fr/professionnel/questions/quel-taux-de-tva-appliquer-pour-les-travaux-realises-dans-les-logements", "aff": False},
     "Entreprendre TVA rénovation logement": {"url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23568", "aff": False},
     "Economie.gouv TVA travaux": {"url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mes-autres-impots-et-taxes/tva-taux-reduit-pour-quels-travaux", "aff": False},
+    "ADEME guide changer de chauffage": {"url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=8225", "aff": False},
+    "Saint-Gobain radiateur électrique": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/tout-savoir-sur-le-chauffage-et-la-ventilation/bien-choisir-son-radiateur-electrique", "aff": False},
+    "France Rénov' émetteurs électriques appartement": {"url": "https://france-renov.gouv.fr/renovation/chauffage/electrique-emetteurs-appartement", "aff": False},
 }
 
 TODAY = date.today().isoformat()

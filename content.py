@@ -12,6 +12,100 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "radiateur-electrique-convecteur-rayonnant-ou-inertie",
+        "title": "Radiateur électrique : convecteur, rayonnant ou inertie ?",
+        "h1": "Radiateur électrique : convecteur, panneau rayonnant, inertie ou pompe à chaleur air/air ?",
+        "description": "Radiateur électrique : convecteur, panneau rayonnant, inertie, plafond rayonnant ou PAC air/air. Confort, limites et conseils pour un appartement parisien.",
+        "date": "2026-12-11",
+        "read": 7,
+        "image": "/img/og/radiateur-electrique-convecteur-rayonnant-ou-inertie.jpg",
+        "intro": """<p>Beaucoup d'appartements parisiens sont chauffés à l'électricité, souvent avec de vieux convecteurs installés il y a des décennies. Au moment de rénover, la question revient : quel <strong>radiateur électrique</strong> choisir, ou faut-il passer à autre chose ? L'ADEME, dans son guide {{lien:ADEME guide changer de chauffage|« Comment changer de chauffage ? »}} (décembre 2025), résume le point clé : le confort d'un chauffage électrique « dépend beaucoup des émetteurs de chaleur ». Elle rappelle aussi qu'il est coûteux à l'usage et ne doit être envisagé que dans un logement bien isolé, avec des émetteurs programmables.</p>
+<p>Deux modes de chauffe se combinent : la <strong>convection</strong> chauffe l'air de la pièce, le <strong>rayonnement</strong> chauffe directement les parois, les objets et les personnes, avec une sensation de confort rapide. Selon l'ADEME, les émetteurs qui associent les deux procurent le meilleur confort. Nous comparons ci-dessous cinq solutions, d'après ce guide, le {{lien:Saint-Gobain radiateur électrique|guide de La Maison Saint-Gobain}} (mis à jour le 7 septembre 2022) et la page {{lien:France Rénov' émetteurs électriques appartement|France Rénov' sur les émetteurs électriques en appartement}}. Aucun prix ici : ils dépendent du nombre de pièces, de l'état de l'installation électrique et des finitions.</p>""",
+        "verdict": """<ul>
+<li><strong>Le meilleur compromis pour la plupart des pièces :</strong> le radiateur à inertie (« chaleur douce »), plus confortable qu'un convecteur, à condition d'accepter son volume et sa montée en température lente.</li>
+<li><strong>Pour un budget serré ou une pièce peu occupée :</strong> le panneau rayonnant, plus performant qu'un convecteur et facile à poser.</li>
+<li><strong>À remplacer en priorité :</strong> les vieux convecteurs, que l'ADEME juge peu confortables et coûteux à l'usage.</li>
+<li><strong>Si vous refaites les plafonds :</strong> le plafond rayonnant, invisible et confortable, mais qui réduit la hauteur sous plafond.</li>
+<li><strong>Pour sortir du « tout électrique » direct :</strong> la pompe à chaleur air/air, que l'ADEME juge adaptée pour remplacer un chauffage électrique, sous réserve de l'accord de la copropriété pour l'unité extérieure.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "convecteur",
+                "name": "Convecteur électrique",
+                "best_for": "Une pièce rarement chauffée, en attendant mieux",
+                "watch": "Confort médiocre et coût de fonctionnement élevé selon l'ADEME",
+                "body": """<p>Le convecteur chauffe l'air qui le traverse ; cet air chaud monte et circule dans la pièce. C'est l'émetteur le moins cher à l'achat. Le tableau des émetteurs de l'ADEME est sévère : « confort médiocre, dessèche l'air ambiant », « rendement mauvais et coût de fonctionnement élevé ». La Maison Saint-Gobain ajoute qu'il chauffe mal le bas de la pièce.</p>
+<p>L'ADEME nuance pour les modèles récents : grâce à leurs fonctions de régulation et de programmation, les convecteurs « dernière génération » procurent un meilleur confort que les vieux radiateurs électriques. Mais à rénovation égale, d'autres émetteurs font mieux.</p>""",
+                "pros": ["Le moins cher à l'achat", "Pose simple", "Chauffe l'air rapidement"],
+                "cons": ["Confort médiocre, air desséché", "Coût d'usage élevé", "Chaleur concentrée en haut de la pièce"],
+            },
+            {
+                "id": "panneau-rayonnant",
+                "name": "Panneau rayonnant (radiant)",
+                "best_for": "Un budget limité, une chambre ou une pièce secondaire",
+                "watch": "Confort moyen et air encore asséché",
+                "body": """<p>Une grande plaque chauffée diffuse la chaleur par rayonnement, complété par de la convection. L'ADEME le juge « plus performant que les convecteurs, facile à installer et assez peu coûteux », avec un « confort moyen » et un air ambiant qui reste asséché.</p>
+<p>C'est souvent le remplacement le plus simple d'un vieux convecteur : même emplacement, même alimentation. Choisissez un modèle avec régulation électronique et programmation, sans quoi l'intérêt du changement se réduit.</p>""",
+                "pros": ["Plus performant qu'un convecteur", "Facile à installer", "Sensation de chaleur rapide"],
+                "cons": ["Confort moyen", "Dessèche l'air", "Coût d'usage élevé, comme tout chauffage électrique direct (ADEME)"],
+            },
+            {
+                "id": "radiateur-inertie",
+                "name": "Radiateur à inertie (« chaleur douce »)",
+                "best_for": "Les pièces de vie occupées longtemps : séjour, chambre, bureau",
+                "watch": "Encombrant et lent à monter en température",
+                "body": """<p>Son cœur de chauffe en aluminium, fonte, pierre de lave ou céramique accumule la chaleur et, selon l'ADEME, « la restitue sans à-coups ». La Maison Saint-Gobain distingue les modèles à fluide caloporteur et ceux à double corps de chauffe, et décrit des radiateurs « chaleur douce » qui rayonnent à basse température, avec une surface sous 70 °C.</p>
+<p>L'ADEME lui reconnaît un « assez bon confort » et la possibilité de profiter d'un tarif électrique de nuit, mais signale un volume important et une chauffe lente. Dans un petit appartement, vérifiez la place disponible sous les fenêtres ou contre les murs avant de choisir.</p>""",
+                "pros": ["Chaleur plus douce et homogène", "Peut tirer parti d'un tarif de nuit", "Bon confort pour les pièces occupées longtemps"],
+                "cons": ["Volume et poids importants", "Ne chauffe pas vite", "Coût d'usage élevé, comme tout chauffage électrique direct (ADEME)"],
+            },
+            {
+                "id": "plafond-rayonnant",
+                "name": "Plafond rayonnant électrique",
+                "best_for": "Une rénovation complète où les plafonds sont refaits",
+                "watch": "Équipement cher qui réduit la hauteur sous plafond",
+                "body": """<p>Des éléments chauffants intégrés au plafond rayonnent vers la pièce. Dans le tableau de l'ADEME, c'est l'émetteur électrique le mieux noté : « pas d'entretien, aucun appareil visible, économique à l'usage, bon confort ». Les murs restent libres pour les meubles, un vrai atout dans un petit espace.</p>
+<p>Les contreparties sont lourdes : il « nécessite la rénovation du plafond », l'équipement est cher et il réduit la hauteur sous plafond. Sous des moulures haussmanniennes que l'on veut conserver, ce n'est généralement pas envisageable. Il a du sens si le plafond est de toute façon refait.</p>""",
+                "pros": ["Aucun appareil visible", "Bon confort, économique à l'usage selon l'ADEME", "Murs libres"],
+                "cons": ["Plafond à refaire", "Équipement cher", "Hauteur sous plafond réduite, moulures incompatibles"],
+            },
+            {
+                "id": "pac-air-air",
+                "name": "Pompe à chaleur air/air",
+                "best_for": "Remplacer tout un chauffage électrique direct",
+                "watch": "Unité extérieure à faire accepter par la copropriété",
+                "body": """<p>Une pompe à chaleur air/air prélève les calories de l'air extérieur et souffle de l'air chaud dans les pièces. L'ADEME la juge « adaptée pour remplacer un chauffage électrique » et note qu'elle améliore le rendement de l'installation. Ces PAC sont sensibles à la température extérieure : leur rendement varie et elles nécessitent un appoint, souvent électrique et intégré.</p>
+<p>Points de vigilance : l'ADEME rappelle qu'une PAC demande un entretien régulier, notamment du circuit de fluide frigorigène, un puissant gaz à effet de serre s'il s'échappe. Elle chauffe par air pulsé, donc sans rayonnement. En appartement, l'unité extérieure se pose sur une façade, un balcon ou une cour : c'est un sujet de copropriété, et parfois d'urbanisme (voir plus bas).</p>""",
+                "pros": ["Adaptée pour remplacer un chauffage électrique (ADEME)", "Meilleur rendement de l'installation", "Appoint électrique souvent intégré à l'installation"],
+                "cons": ["Accord de copropriété souvent nécessaire", "Entretien régulier du circuit frigorigène", "Air pulsé, sans rayonnement"],
+            },
+        ],
+        "how_to_choose": """<ol>
+<li><strong>Isolez d'abord, chauffez ensuite.</strong> L'ADEME le conseille avant tout changement de chauffage : un logement isolé consomme moins et un système choisi avant isolation risque d'être surdimensionné. Voir notre guide <a href="/guides/isolation-murs-par-l-interieur-quelle-technique.html">isolation des murs par l'intérieur</a> et, pour les menuiseries, <a href="/guides/fenetres-pvc-bois-aluminium-ou-mixte.html">fenêtres PVC, bois, alu ou mixte</a>.</li>
+<li><strong>Raisonnez pièce par pièce.</strong> Rien n'oblige à installer partout le même émetteur : inertie dans le séjour et les chambres, panneau rayonnant dans une pièce peu occupée, par exemple.</li>
+<li><strong>Exigez régulation et programmation.</strong> L'ADEME rappelle qu'elles permettent d'avoir la bonne température au bon endroit et au bon moment. France Rénov' cite les fonctions utiles des émetteurs à régulation électronique : détection de présence, détection d'ouverture de fenêtre, programmation, pilotage à distance, suivi de la consommation.</li>
+<li><strong>Bannissez les appareils d'appoint.</strong> L'ADEME déconseille les radiateurs d'appoint et les poêles à pétrole, peu performants ; elle déconseille aussi fortement les cheminées à éthanol, qui ne sont pas des systèmes de chauffage.</li>
+<li><strong>Pour une PAC air/air, passez par la copropriété.</strong> L'unité extérieure touche les parties communes ou l'aspect de l'immeuble : voir notre article <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a> et, pour la façade, <a href="/journal/declaration-prealable-de-travaux-quand-la-deposer.html">déclaration préalable de travaux</a>.</li>
+<li><strong>Faites vérifier l'installation électrique</strong> et demandez un devis détaillé par pièce (voir <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">ce qu'il faut vérifier sur un devis</a>). Sur la TVA applicable selon les équipements, voir <a href="/journal/tva-reduite-travaux-10-ou-5-5.html">TVA réduite sur les travaux : 10 % ou 5,5 % ?</a></li>
+</ol>""",
+        "faq": [
+            ("Quel radiateur électrique est le plus confortable ?",
+             "<p>Selon le tableau de l'ADEME, le plafond rayonnant offre un bon confort sans appareil visible, mais demande de refaire le plafond. Parmi les radiateurs muraux, le radiateur à inertie offre un assez bon confort, meilleur que le panneau rayonnant et nettement meilleur que le convecteur.</p>"),
+            ("Faut-il remplacer ses vieux convecteurs ?",
+             "<p>C'est souvent pertinent : l'ADEME note que les panneaux rayonnants ou convecteurs dernière génération, grâce à leur régulation et leur programmation, procurent un meilleur confort que les vieux radiateurs électriques. Mais elle conseille d'isoler d'abord le logement.</p>"),
+            ("Une pompe à chaleur air/air peut-elle remplacer des radiateurs électriques en appartement ?",
+             "<p>Oui sur le principe : l'ADEME la juge adaptée pour remplacer un chauffage électrique. En copropriété, l'installation de l'unité extérieure demande en général l'accord de l'assemblée générale, et un entretien régulier du circuit frigorigène est nécessaire.</p>"),
+            ("Le chauffage électrique convient-il à un appartement mal isolé ?",
+             "<p>L'ADEME est claire : le chauffage électrique est coûteux à l'usage et ne peut être envisagé que dans un logement bien isolé, avec des émetteurs équipés de programmation. Dans un appartement mal isolé, l'isolation est la première étape.</p>"),
+        ],
+        "sources": [
+            ("ADEME — Guide « Comment changer de chauffage ? » (décembre 2025)", "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=8225"),
+            ("La Maison Saint-Gobain — Bien choisir son radiateur électrique (mis à jour le 7 septembre 2022)", "https://www.lamaisonsaintgobain.fr/guides-travaux/tout-savoir-sur-le-chauffage-et-la-ventilation/bien-choisir-son-radiateur-electrique"),
+            ("France Rénov' — Émetteur pour chauffage électrique en appartement", "https://france-renov.gouv.fr/renovation/chauffage/electrique-emetteurs-appartement"),
+        ],
+        "cta": "Vous voulez changer le chauffage électrique d'un appartement à Paris ? Nous regardons l'isolation, l'installation électrique et l'usage de chaque pièce, puis vous proposons les émetteurs adaptés dans un devis détaillé.",
+    },
+    {
         "slug": "isolation-murs-par-l-interieur-quelle-technique",
         "title": "Isolation des murs par l'intérieur : quelle technique ?",
         "h1": "Isolation des murs par l'intérieur : contre-cloison, doublage collé ou enduit isolant ?",
