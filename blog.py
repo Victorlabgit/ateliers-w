@@ -14,6 +14,80 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "location-meublee-liste-meubles-obligatoires",
+        "title": "Location meublée : la liste des meubles obligatoires",
+        "h1": "Location meublée : la liste des meubles obligatoires et comment bien équiper le logement",
+        "description": "Location meublée : la liste des meubles obligatoires fixée par décret, l'inventaire à joindre au bail et le risque de requalification en location vide.",
+        "date": "2026-12-13",
+        "category": "Vendre / louer",
+        "read": 5,
+        "guide": None,
+        "image": "/img/og/location-meublee-liste-meubles-obligatoires.jpg",
+        "answer": """<p>Pour une <strong>location meublée</strong> louée en résidence principale, un décret de 2015 fixe la liste des meubles obligatoires : literie avec couette ou couverture, volets ou rideaux dans les chambres, plaques de cuisson, four ou micro-ondes, réfrigérateur avec congélateur (ou compartiment à -6 °C au plus), vaisselle, ustensiles de cuisine, table et sièges, étagères de rangement, luminaires et matériel d'entretien adapté. Un inventaire et un état détaillé du mobilier sont annexés au bail. S'il manque des éléments, le juge peut requalifier le bail en location vide.</p>""",
+        "body": """<p>Vous mettez en location un studio ou un deux-pièces à Paris et hésitez entre location vide et <strong>location meublée</strong> ? Le meublé obéit à des règles propres (durée du bail, dépôt de garantie) qui ne s'appliquent que si le logement est réellement équipé. Nous avons repris la fiche Service-public {{lien:Service-Public logement meublé|« Bail d'habitation : qu'est-ce qu'un logement meublé ? »}} (vérifiée le 6 mars 2026), l'{{lien:ANIL liste mobilier meublé|analyse juridique de l'ANIL sur le décret du 31 juillet 2015}} et sa page {{lien:ANIL équipements meublé|« Logement meublé : quels équipements mettre à disposition du locataire ? »}} (à jour au 20 février 2024). Cet article résume le principe ; les cas particuliers se lisent dans ces pages.</p>
+
+<h2>Ce que dit la loi : de quoi « vivre convenablement »</h2>
+<p>La loi du 6 juillet 1989 (article 25-4) définit le logement meublé loué en résidence principale comme un logement décent, équipé d'un mobilier en nombre et en qualité suffisants pour permettre au locataire d'y dormir, manger et vivre convenablement au regard des exigences de la vie courante. Le décret n° 2015-981 du 31 juillet 2015, entré en vigueur le 1<sup>er</sup> septembre 2015, a traduit cette formule en une liste minimale. Service-public précise qu'elle vaut aussi pour le bail mobilité.</p>
+<p>La location saisonnière d'un meublé de tourisme suit d'autres règles : cet article ne concerne que le logement loué comme résidence principale du locataire.</p>
+
+<h2>La liste des meubles obligatoires</h2>
+<p>Le logement doit comporter au minimum :</p>
+<ul>
+<li><strong>literie</strong> comprenant couette ou couverture ;</li>
+<li><strong>dispositif d'occultation des fenêtres</strong> (volets ou rideaux) dans les pièces utilisées comme chambre ;</li>
+<li><strong>plaques de cuisson</strong> ;</li>
+<li><strong>four ou four à micro-ondes</strong> ;</li>
+<li><strong>réfrigérateur et congélateur</strong> ou, au minimum, un réfrigérateur avec un compartiment à une température inférieure ou égale à -6 °C ;</li>
+<li><strong>vaisselle</strong> nécessaire à la prise des repas ;</li>
+<li><strong>ustensiles de cuisine</strong> ;</li>
+<li><strong>table et sièges</strong> ;</li>
+<li><strong>étagères de rangement</strong> ;</li>
+<li><strong>luminaires</strong> ;</li>
+<li><strong>matériel d'entretien ménager</strong> adapté au logement : Service-public cite un aspirateur pour une moquette, un balai et une serpillière pour un carrelage.</li>
+</ul>
+<p>L'ANIL rappelle que ces équipements n'ont pas à être neufs, mais doivent être en bon état de fonctionnement. Lave-linge, lave-vaisselle, cafetière, miroir ou linge de maison restent facultatifs.</p>
+
+<h2>L'inventaire et l'état détaillé du mobilier</h2>
+<p>Selon Service-public, un inventaire et un état détaillé du mobilier sont établis à la remise des clés et à leur restitution, signés par le bailleur et le locataire et annexés au bail, en plus de l'état des lieux. C'est ce document qui permet, au départ du locataire, de comparer l'état des meubles. L'ANIL indique qu'un meuble détérioré par le locataire doit être réparé ou remplacé par un meuble de qualité équivalente.</p>
+<p>Un inventaire précis (nombre de couverts, état de chaque meuble, photos datées) évite bien des discussions sur le dépôt de garantie.</p>
+
+<h2>Ce que le meublé change pour le bail</h2>
+<p>La fiche Service-public sur les {{lien:Service-Public règles meublé|règles de la location meublée}} (vérifiée le 6 mars 2026) rappelle les principales différences avec la location vide :</p>
+<ul>
+<li><strong>durée du bail</strong> : un an minimum, ou neuf mois si le locataire est étudiant ;</li>
+<li><strong>dépôt de garantie</strong> : deux mois de loyer hors charges au maximum.</li>
+</ul>
+<p>Ces règles supposent que le logement soit vraiment meublé. En cas de litige, le juge des contentieux de la protection peut <strong>requalifier le bail en location vide</strong> si la liste n'est pas respectée, préviennent Service-public et l'ANIL. Le bail suit alors les règles de la location vide.</p>
+
+<h2>Équiper un meublé : nos conseils d'aménagement</h2>
+<p>Respecter la liste est un minimum ; un meublé bien pensé se loue aussi plus facilement. Dans les petites surfaces parisiennes, quelques principes nous guident :</p>
+<ul>
+<li><strong>Du rangement intégré</strong> : des étagères et placards sur mesure, jusqu'au plafond, libèrent le sol mieux qu'une accumulation de meubles.</li>
+<li><strong>Un vrai coin repas</strong> : table et sièges sont obligatoires ; une table extensible ou un plan snack évitent d'encombrer un séjour étroit.</li>
+<li><strong>Un éclairage par zones</strong> : plafonnier, lampe de lecture, éclairage du plan de travail. Notre article <a href="/journal/ampoule-led-comment-choisir-lumens-kelvins.html">ampoule LED : comment choisir lumens, kelvins et culot</a> vous aidera à choisir.</li>
+<li><strong>Des matériaux faciles à entretenir</strong> : sols et plans de travail résistants limitent l'usure entre deux locataires. Voir nos guides <a href="/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html">revêtement de sol</a> et <a href="/guides/plan-de-travail-cuisine-quel-materiau-choisir.html">plan de travail de cuisine</a>.</li>
+<li><strong>Des photos soignées</strong> pour l'annonce : voir <a href="/journal/annonce-immobiliere-mentions-obligatoires-photos.html">annonce immobilière : mentions obligatoires et photos</a>.</li>
+</ul>
+<p>Si des travaux sont nécessaires alors que le logement est déjà loué, d'autres règles s'appliquent : voir notre article <a href="/journal/travaux-logement-loue-droits-bailleur.html">travaux dans un logement loué</a>.</p>
+<p>Vous préparez la mise en location d'un appartement meublé à Paris ? Nous pouvons repenser l'aménagement, rafraîchir le logement et l'équiper avec vous, dans le cadre de notre offre de <a href="/design-interieur-paris.html">design d'intérieur</a>. Décrivez votre projet via la <a href="/contact.html">demande de devis</a>.</p>""",
+        "faq": [
+            ("Quels meubles sont obligatoires dans une location meublée ?",
+             "<p>Le décret du 31 juillet 2015 en liste onze : literie avec couette ou couverture, occultation des fenêtres des chambres, plaques de cuisson, four ou micro-ondes, réfrigérateur et congélateur (ou compartiment à -6 °C au plus), vaisselle, ustensiles de cuisine, table et sièges, étagères de rangement, luminaires, matériel d'entretien ménager adapté.</p>"),
+            ("Le lave-linge est-il obligatoire dans un meublé ?",
+             "<p>Non. Le lave-linge, comme le lave-vaisselle ou le linge de maison, ne figure pas dans la liste du décret : l'ANIL le classe parmi les équipements facultatifs.</p>"),
+            ("Que risque le bailleur si un équipement manque ?",
+             "<p>En cas de litige, le juge des contentieux de la protection peut requalifier le bail meublé en bail de location vide, avec les règles de durée et de dépôt de garantie de la location vide.</p>"),
+            ("L'inventaire du mobilier est-il obligatoire ?",
+             "<p>Oui. Selon Service-public, un inventaire et un état détaillé du mobilier sont établis à l'entrée et à la sortie du locataire, signés par les deux parties et annexés au bail.</p>"),
+        ],
+        "sources": [
+            ("Service-public — Bail d'habitation : qu'est-ce qu'un logement meublé ? (vérifié le 6 mars 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F34769"),
+            ("Service-public — Quelles sont les règles de location que le propriétaire d'un logement meublé doit respecter ? (vérifié le 6 mars 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2315"),
+            ("ANIL — Liste des éléments de mobilier d'un logement meublé (décret n° 2015-981, à jour au 6 août 2015)", "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques/analyses-juridiques-2015/liste-des-elements-de-mobilier-dun-logement-meuble/"),
+            ("ANIL — Logement meublé : quels équipements mettre à disposition du locataire ? (à jour au 20 février 2024)", "https://anil.org/parole-expert-logement-location-meublee-quels-equipement"),
+        ],
+    },
+    {
         "slug": "tva-reduite-travaux-10-ou-5-5",
         "title": "TVA réduite sur les travaux : 10 % ou 5,5 % ?",
         "h1": "TVA réduite sur les travaux : 10 % ou 5,5 %, et à quelles conditions ?",

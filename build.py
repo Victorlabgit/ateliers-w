@@ -137,6 +137,10 @@ LINKS = {
     "ADEME guide changer de chauffage": {"url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=8225", "aff": False},
     "Saint-Gobain radiateur électrique": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/tout-savoir-sur-le-chauffage-et-la-ventilation/bien-choisir-son-radiateur-electrique", "aff": False},
     "France Rénov' émetteurs électriques appartement": {"url": "https://france-renov.gouv.fr/renovation/chauffage/electrique-emetteurs-appartement", "aff": False},
+    "Service-Public logement meublé": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34769", "aff": False},
+    "Service-Public règles meublé": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2315", "aff": False},
+    "ANIL liste mobilier meublé": {"url": "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques/analyses-juridiques-2015/liste-des-elements-de-mobilier-dun-logement-meuble/", "aff": False},
+    "ANIL équipements meublé": {"url": "https://anil.org/parole-expert-logement-location-meublee-quels-equipement", "aff": False},
 }
 
 TODAY = date.today().isoformat()
