@@ -141,6 +141,9 @@ LINKS = {
     "Service-Public règles meublé": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2315", "aff": False},
     "ANIL liste mobilier meublé": {"url": "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques/analyses-juridiques-2015/liste-des-elements-de-mobilier-dun-logement-meuble/", "aff": False},
     "ANIL équipements meublé": {"url": "https://anil.org/parole-expert-logement-location-meublee-quels-equipement", "aff": False},
+    "ADEME choisir ventilation": {"url": "https://agirpourlatransition.ademe.fr/particuliers/maison/travaux/systeme-ventilation-choisir", "aff": False},
+    "ADEME air sain chez soi": {"url": "https://agirpourlatransition.ademe.fr/particuliers/proteger-sante/eviter-polluants/respirer-air-sain-chez-soi", "aff": False},
+    "FFB VMC hygroréglable": {"url": "https://www.ffbatiment.fr/actualites-batiment/actualite-bam/vmc-hygroreglable-bonnes-pratiques", "aff": False},
 }
 
 TODAY = date.today().isoformat()

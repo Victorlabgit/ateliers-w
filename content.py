@@ -12,6 +12,101 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "vmc-simple-flux-hygroreglable-ou-double-flux",
+        "title": "VMC : simple flux, hygroréglable ou double flux ?",
+        "h1": "VMC simple flux, hygroréglable, double flux ou ventilation répartie : que choisir en rénovation ?",
+        "description": "VMC simple flux, hygroréglable, double flux, ventilation répartie ou insufflation : atouts et limites de chaque système pour un appartement parisien.",
+        "date": "2026-12-13",
+        "read": 7,
+        "image": "/img/og/vmc-simple-flux-hygroreglable-ou-double-flux.jpg",
+        "intro": """<p>Condensation sur les vitres, moisissures dans la salle de bains, odeurs de cuisine qui s'attardent : dans un appartement parisien que l'on rénove, et surtout que l'on isole, la ventilation devient vite un sujet. L'ADEME le rappelle dans sa page {{lien:ADEME choisir ventilation|« Quel système de ventilation choisir pour assainir l'air ? »}} (3 novembre 2025) : la ventilation mécanique contrôlée (VMC) est apparue au milieu des années 1970 dans les logements neufs mieux isolés et s'est généralisée après les exigences de 1982. Beaucoup d'immeubles anciens n'en ont donc pas, ou seulement des grilles et des conduits d'origine.</p>
+<p>Nous comparons ci-dessous cinq systèmes de <strong>VMC</strong> et de ventilation, d'après cette page de l'ADEME, sa page {{lien:ADEME air sain chez soi|« Comment respirer un air sain chez soi ? »}} (20 novembre 2025) et la fiche de la Fédération française du bâtiment sur les {{lien:FFB VMC hygroréglable|bonnes pratiques de la VMC hygroréglable}} (10 mars 2025). Aucun prix ici : le coût dépend surtout de l'existant (conduits, gaines, place disponible) et des règles de l'immeuble.</p>""",
+        "verdict": """<ul>
+<li><strong>Le meilleur choix pour la plupart des appartements déjà équipés de conduits :</strong> la VMC simple flux hygroréglable, qui évacue vite l'air humide et limite les pertes de chaleur.</li>
+<li><strong>Dans un immeuble ancien sans réseau de gaines :</strong> la ventilation mécanique répartie (VMR), que l'ADEME présente comme une bonne alternative en rénovation, notamment pour les bâtiments antérieurs à 1982.</li>
+<li><strong>Pour une rénovation lourde, avec de la place pour deux réseaux :</strong> la VMC double flux, la plus performante sur le plan énergétique, mais la plus chère et la plus exigeante en entretien.</li>
+<li><strong>Si le budget est serré et l'existant simple :</strong> la VMC autoréglable fait le travail, sans s'adapter à l'humidité.</li>
+<li><strong>Rarement le bon choix en appartement :</strong> la ventilation par insufflation, aux limites réglementaires et techniques signalées par l'ADEME.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "simple-flux-autoreglable",
+                "name": "VMC simple flux autoréglable",
+                "best_for": "Un remplacement simple, à budget serré",
+                "watch": "Débit constant, sans tenir compte de l'humidité",
+                "body": """<p>Un caisson extrait l'air vicié par des bouches placées dans les pièces humides (cuisine, salle de bains, WC) ; l'air neuf entre par des entrées d'air dans les pièces principales. Selon l'ADEME, la VMC autoréglable « assure des débits d'air constants, quelles que soient les conditions extérieures (vent, pluie) ». Une grande vitesse, commandée en cuisine, permet d'augmenter la ventilation pendant la cuisson.</p>
+<p>Sa limite : elle ne tient compte ni de l'humidité ni de l'occupation, donc elle extrait autant d'air chauffé dans un logement vide que pendant une douche. L'ADEME conseille des entrées d'air acoustiques pour limiter le bruit extérieur, un vrai sujet sur rue à Paris.</p>""",
+                "pros": ["Système simple et éprouvé", "Débits constants quelle que soit la météo", "Grande vitesse en cuisine"],
+                "cons": ["Ne s'adapte pas à l'humidité", "Pertes de chaleur plus élevées qu'une hygroréglable", "Entrées d'air en façade à prévoir"],
+            },
+            {
+                "id": "simple-flux-hygroreglable",
+                "name": "VMC simple flux hygroréglable (A ou B)",
+                "best_for": "La plupart des appartements rénovés, avec conduits existants",
+                "watch": "Un peu plus chère que l'autoréglable",
+                "body": """<p>Le principe est le même, mais les bouches s'ouvrent plus ou moins selon l'humidité intérieure. L'ADEME résume : elle « permet d'évacuer rapidement l'air humide et limite les pertes de chaleur », pour un coût un peu supérieur à l'autoréglable.</p>
+<p>La FFB distingue deux types : en <strong>hygro A</strong>, seules les bouches d'extraction s'ajustent à l'hygrométrie ; en <strong>hygro B</strong>, les entrées d'air modulent aussi leur débit, pour un gain thermique plus important. La fiche rappelle quelques règles de pose : bouches hors de la zone d'influence des radiateurs et appareils de cuisson, à distance des angles, conduits isolés s'ils traversent un volume non chauffé, débits réglés par l'installateur selon le nombre de pièces.</p>""",
+                "pros": ["Évacue vite l'humidité (douche, cuisson)", "Limite les pertes de chaleur", "Se pose sur le même principe qu'une simple flux classique"],
+                "cons": ["Un peu plus chère que l'autoréglable", "Entrées d'air en façade, comme toute simple flux", "Parties hygroréglables à ne pas mouiller au nettoyage"],
+            },
+            {
+                "id": "double-flux",
+                "name": "VMC double flux avec récupération de chaleur",
+                "best_for": "Une rénovation complète, avec faux plafonds pour les gaines",
+                "watch": "Deux réseaux de gaines, coût et entretien élevés",
+                "body": """<p>Elle extrait l'air vicié et insuffle de l'air neuf, en faisant passer les deux flux dans un échangeur : elle « récupère la chaleur ou la fraîcheur de l'air vicié extrait », selon l'ADEME. Atouts : moins de besoins de chauffage et de climatisation, un air neuf filtré (pollens, particules) et, sans entrées d'air en façade, moins de bruit extérieur.</p>
+<p>Les contreparties sont lourdes, surtout en appartement : deux réseaux de gaines demandent de la place, ce qui la rend difficile à installer en rénovation ; c'est le système le plus cher à l'achat, et ses filtres se changent une à deux fois par an. L'ADEME signale aussi que des bouches de soufflage mal conçues peuvent être bruyantes. Les prises et rejets d'air extérieurs touchent la façade ou la toiture : en copropriété, renseignez-vous avant tout projet.</p>""",
+                "pros": ["Récupère la chaleur de l'air extrait", "Air neuf filtré", "Pas d'entrées d'air en façade : moins de bruit"],
+                "cons": ["Deux réseaux de gaines, peu compatibles avec les moulures", "Système le plus cher à l'achat", "Filtres à changer une à deux fois par an"],
+            },
+            {
+                "id": "vmr",
+                "name": "Ventilation mécanique répartie (VMR)",
+                "best_for": "Un immeuble ancien sans réseau de ventilation",
+                "watch": "Un extracteur visible dans chaque pièce humide",
+                "body": """<p>Au lieu d'un caisson central et de gaines, chaque pièce humide reçoit son propre extracteur. L'ADEME la présente comme « une bonne alternative en rénovation (des bâtiments antérieurs à 1982 notamment) », quand installer une VMC est trop compliqué. Pas de réseau de conduits à entretenir, et des éléments faciles d'accès à nettoyer.</p>
+<p>En contrepartie, les appareils sont posés dans chaque pièce, ce qui peut être encombrant et peser sur l'esthétique ; certains ventilateurs sont bruyants, d'où le conseil de l'ADEME de choisir des modèles silencieux. Chaque extracteur rejette l'air vers l'extérieur : l'emplacement des sorties est à valider avec la copropriété.</p>""",
+                "pros": ["Adaptée aux bâtiments anciens sans gaines (ADEME)", "Pas de réseau de conduits à entretenir", "Pose pièce par pièce"],
+                "cons": ["Appareils visibles dans chaque pièce", "Certains modèles bruyants", "Rejets extérieurs à faire valider"],
+            },
+            {
+                "id": "insufflation",
+                "name": "Ventilation par insufflation (VI)",
+                "best_for": "Des cas particuliers, sur avis d'un professionnel",
+                "watch": "Peut ne pas respecter la réglementation selon l'année de construction",
+                "body": """<p>Le principe est inversé : l'air neuf est filtré, éventuellement préchauffé, puis insufflé dans le logement, qui se met en légère surpression. L'ADEME cite comme atouts la filtration, la baisse des besoins de chauffage et l'intérêt de la surpression dans les zones exposées au radon.</p>
+<p>Elle liste aussi des limites nettes : selon l'année de construction, le système peut ne pas respecter la réglementation ; il existe un risque de condensation si l'enveloppe n'est pas étanche à l'air ; la répartition de l'air est incertaine ; les filtres se changent une à deux fois par an. Dans un appartement ancien, ces réserves en font rarement la première option.</p>""",
+                "pros": ["Air neuf filtré", "Air préchauffable", "Surpression utile en zone radon"],
+                "cons": ["Conformité réglementaire à vérifier", "Risque de condensation si le bâti n'est pas étanche", "Répartition de l'air incertaine"],
+            },
+        ],
+        "how_to_choose": """<ol>
+<li><strong>Partez de l'existant et de l'immeuble.</strong> Conduits d'origine, VMC collective, aucune ventilation ? Dans un immeuble, la ventilation peut être commune à plusieurs logements : renseignez-vous auprès du syndic avant de toucher aux bouches ou aux conduits, et voyez notre article <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a></li>
+<li><strong>Pensez ventilation dès que vous isolez.</strong> Un logement plus étanche à l'air doit être mieux ventilé. Notre guide <a href="/guides/isolation-murs-par-l-interieur-quelle-technique.html">isolation des murs par l'intérieur</a> et le guide <a href="/guides/fenetres-pvc-bois-aluminium-ou-mixte.html">fenêtres PVC, bois, alu ou mixte</a> sont à lire en parallèle : des fenêtres neuves sans entrées d'air peuvent aggraver la condensation.</li>
+<li><strong>Préparez le logement.</strong> L'ADEME conseille de supprimer les fuites d'air parasites (sous la porte d'entrée, par exemple), de prévoir pour la hotte un conduit propre et de laisser un espace d'environ 2 cm sous les portes intérieures pour que l'air circule.</li>
+<li><strong>Prévoyez l'entretien.</strong> L'ADEME recommande de ne jamais éteindre la VMC, de ne jamais boucher une entrée d'air ou une bouche, et de nettoyer les bouches une fois par trimestre. Un test simple : une feuille de papier toilette doit être attirée par la bouche d'extraction.</li>
+<li><strong>Faites appel à un professionnel qualifié</strong> et demandez un devis détaillé (voir <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">ce qu'il faut vérifier sur un devis</a>). Les équipements de ventilation figurent parmi les travaux pouvant relever de la TVA à 5,5 % sous conditions : voir <a href="/journal/tva-reduite-travaux-10-ou-5-5.html">TVA réduite sur les travaux</a>.</li>
+</ol>""",
+        "faq": [
+            ("Quelle VMC choisir pour un appartement ?",
+             "<p>Si le logement dispose déjà de conduits, la VMC simple flux hygroréglable est souvent le meilleur compromis : elle évacue vite l'humidité et limite les pertes de chaleur selon l'ADEME. Sans réseau de gaines, dans un immeuble ancien, la ventilation mécanique répartie est une bonne alternative.</p>"),
+            ("Quelle différence entre VMC hygro A et hygro B ?",
+             "<p>En hygro A, seules les bouches d'extraction ajustent leur débit selon l'humidité intérieure. En hygro B, les entrées d'air modulent aussi leur débit, ce qui donne un gain thermique plus important, selon la Fédération française du bâtiment.</p>"),
+            ("Peut-on installer une VMC double flux en rénovation ?",
+             "<p>C'est possible mais difficile : l'ADEME rappelle qu'il faut de la place pour deux réseaux de gaines, que c'est le système le plus cher à l'achat et que ses filtres se changent une à deux fois par an. Elle a du sens lors d'une rénovation complète, avec faux plafonds.</p>"),
+            ("Faut-il couper la VMC en hiver ?",
+             "<p>Non. L'ADEME recommande de ne jamais éteindre la VMC et de ne jamais boucher une entrée d'air ou une bouche d'extraction. Aérer aussi 5 à 10 minutes matin et soir reste conseillé.</p>"),
+            ("Comment entretenir une VMC ?",
+             "<p>L'ADEME conseille de nettoyer les bouches d'extraction une fois par trimestre, en déclipsant la partie amovible, sans mouiller les parties fixes des entrées d'air hygroréglables. Les filtres d'une double flux ou d'une insufflation se changent une à deux fois par an.</p>"),
+        ],
+        "sources": [
+            ("ADEME — Quel système de ventilation choisir pour assainir l'air ? (3 novembre 2025)", "https://agirpourlatransition.ademe.fr/particuliers/maison/travaux/systeme-ventilation-choisir"),
+            ("ADEME — Comment respirer un air sain chez soi ? (20 novembre 2025)", "https://agirpourlatransition.ademe.fr/particuliers/proteger-sante/eviter-polluants/respirer-air-sain-chez-soi"),
+            ("Fédération française du bâtiment — VMC hygroréglable, quelles sont les bonnes pratiques ? (10 mars 2025)", "https://www.ffbatiment.fr/actualites-batiment/actualite-bam/vmc-hygroreglable-bonnes-pratiques"),
+        ],
+        "cta": "Vous rénovez ou isolez un appartement à Paris et la ventilation vous pose question ? Nous regardons l'existant et les contraintes de l'immeuble, puis vous proposons la solution adaptée dans un devis détaillé.",
+    },
+    {
         "slug": "radiateur-electrique-convecteur-rayonnant-ou-inertie",
         "title": "Radiateur électrique : convecteur, rayonnant ou inertie ?",
         "h1": "Radiateur électrique : convecteur, panneau rayonnant, inertie ou pompe à chaleur air/air ?",
