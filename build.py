@@ -144,6 +144,11 @@ LINKS = {
     "ADEME choisir ventilation": {"url": "https://agirpourlatransition.ademe.fr/particuliers/maison/travaux/systeme-ventilation-choisir", "aff": False},
     "ADEME air sain chez soi": {"url": "https://agirpourlatransition.ademe.fr/particuliers/proteger-sante/eviter-polluants/respirer-air-sain-chez-soi", "aff": False},
     "FFB VMC hygroréglable": {"url": "https://www.ffbatiment.fr/actualites-batiment/actualite-bam/vmc-hygroreglable-bonnes-pratiques", "aff": False},
+    "ADEME gagner de la place": {"url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/meubler-equiper/gagner-place-chez-soi", "aff": False},
+    "Paris meubles usagés": {"url": "https://www.paris.fr/pages/donner-une-seconde-vie-a-nos-meubles-usages-paris-engagee-pour-faciliter-le-tri-et-le-reemploi-36096", "aff": False},
+    "Paris déchèteries": {"url": "https://www.paris.fr/pages/huit-decheteries-parisiennes-recyclent-vos-encombrants-17799", "aff": False},
+    "Paris encombrants": {"url": "https://www.paris.fr/pages/les-encombrants-un-service-public-hors-norme-17519", "aff": False},
+    "Paris Trimobile": {"url": "https://www.paris.fr/pages/avec-le-trimobile-deposez-vos-petits-encombrants-6058", "aff": False},
 }
 
 TODAY = date.today().isoformat()

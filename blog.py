@@ -14,6 +14,83 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "desencombrer-avant-de-vendre-que-faire-des-meubles",
+        "title": "Désencombrer avant de vendre : que faire des meubles ?",
+        "h1": "Désencombrer avant de vendre : que faire des meubles et objets en trop à Paris ?",
+        "description": "Désencombrer avant de vendre son appartement à Paris : méthode de tri, et où donner, faire reprendre ou déposer les meubles (ressourceries, encombrants).",
+        "date": "2026-12-14",
+        "category": "Home staging",
+        "read": 5,
+        "guide": None,
+        "image": "/img/og/desencombrer-avant-de-vendre-que-faire-des-meubles.jpg",
+        "answer": """<p>Pour <strong>désencombrer avant de vendre</strong>, triez pièce par pièce en quatre piles (garder pour les visites, donner ou vendre, réparer, jeter), puis ne gardez que les meubles qui montrent l'usage de chaque pièce. À Paris, les meubles en bon état peuvent partir en ressourcerie ou recyclerie ; les autres en déchèterie ou via l'enlèvement gratuit des encombrants sur rendez-vous auprès de la Ville. Les déposer sur le trottoir sans rendez-vous est interdit et puni d'une amende.</p>""",
+        "body": """<p>Avant les photos et les premières visites, le premier geste de home staging ne coûte presque rien : <strong>désencombrer avant de vendre</strong>. Une pièce dégagée paraît plus grande et laisse l'acheteur s'y projeter. Reste une question très concrète, surtout dans un appartement parisien sans cave ni voiture : que faire des meubles et des cartons qui sortent ? Nous avons repris la méthode de l'ADEME ({{lien:ADEME gagner de la place|« Comment gagner de la place chez soi ? »}}, publiée le 27 novembre 2025) et les pages de la Ville de Paris sur les {{lien:Paris meubles usagés|meubles usagés}} (mise à jour du 25 août 2026), les {{lien:Paris déchèteries|déchèteries}} (30 octobre 2026) et les {{lien:Paris encombrants|encombrants}} (19 mars 2024), consultées le 14 décembre 2026. Les conditions pratiques peuvent changer : vérifiez-les sur ces pages au moment de vous organiser.</p>
+
+<h2>Pourquoi désencombrer avant les photos et les visites</h2>
+<p>L'annonce se joue sur les photos : un séjour chargé de meubles, de bibelots et de piles de papiers paraît plus petit qu'il n'est et détourne l'œil des volumes, de la lumière, des moulures ou du parquet. Désencombrer, c'est aussi préparer le déménagement : ce qui part maintenant n'aura pas à être emballé ensuite.</p>
+<p>Le désencombrement reste une mise en valeur honnête : on dégage, on nettoie, on répare, sans masquer un défaut. Nous détaillons la limite dans notre article <a href="/journal/home-staging-vices-caches-que-peut-on-rafraichir.html">home staging et vices cachés</a>.</p>
+
+<h2>Une méthode de tri en quelques séances</h2>
+<p>L'ADEME propose une méthode simple, que nous adaptons à la vente :</p>
+<ul>
+<li><strong>Trier pièce par pièce ou par catégorie</strong>, en plusieurs séances sur quelques semaines, avec un objectif par séance plutôt qu'un grand week-end épuisant.</li>
+<li><strong>Préparer des contenants étiquetés</strong> : « à donner », « à vendre », « à réparer », « à recycler », plus un carton « à traiter » pour ce qui demande réflexion.</li>
+<li><strong>Se poser quelques questions</strong> pour chaque objet : est-ce que je l'utilise, est-ce que je l'aime, a-t-il une valeur sentimentale ou financière ? Face au « au cas où », l'ADEME suggère de se demander « au cas où quoi ? ».</li>
+<li><strong>Ne jamais trier les affaires de quelqu'un d'autre sans son accord</strong> : c'est la règle d'or rappelée par l'ADEME, utile quand on vend un logement familial.</li>
+</ul>
+<p>Pour la vente, ajoutez une cinquième pile : <strong>« à garder pour les visites »</strong>. Ce sont les meubles qui expliquent l'usage de chaque pièce : un lit fait dans la chambre, une table et des chaises dans la pièce à vivre, un bureau si un coin peut servir d'espace de travail.</p>
+
+<h2>Ce qu'il faut garder pour les visites</h2>
+<p>Un appartement vide n'est pas toujours idéal : sans repères, il est difficile d'estimer si un lit double ou une table pour quatre tiennent dans la pièce. Visez plutôt une pièce « habitée mais dégagée » :</p>
+<ul>
+<li>un meuble principal par fonction (dormir, manger, s'asseoir, ranger) ;</li>
+<li>des passages libres et des fenêtres dégagées pour laisser entrer la lumière ;</li>
+<li>des plans de travail, rebords et étagères presque vides ;</li>
+<li>des objets personnels (photos de famille, collections, documents) rangés hors de vue ;</li>
+<li>des placards à moitié pleins : les acheteurs les ouvrent pour juger le rangement.</li>
+</ul>
+<p>Pour la séance photo, notre article <a href="/journal/annonce-immobiliere-mentions-obligatoires-photos.html">annonce immobilière : mentions obligatoires et photos</a> donne la liste des points à soigner.</p>
+
+<h2>Donner ou vendre : les meubles en bon état</h2>
+<p>Ce qui est en bon état mérite une seconde vie, et l'ADEME rappelle que vendre redonne de la valeur aux objets tout en rapportant un peu d'argent. Plusieurs solutions existent :</p>
+<ul>
+<li><strong>Ressourceries et recycleries</strong> : la Ville de Paris publie leur carte et conseille de les contacter avant de venir, car certaines ont peu de place de stockage.</li>
+<li><strong>Espaces de réemploi en déchèterie</strong> : selon la Ville, les déchèteries de la porte de Pantin et Hyacinthe Vincent disposent d'un espace où une ressourcerie récupère les meubles en bon état.</li>
+<li><strong>Dons à des associations et vente entre particuliers</strong> : la carte « bonnes adresses » de l'ADEME recense aussi des lieux pour donner, vendre, échanger ou faire réparer.</li>
+</ul>
+<p>Commencez tôt : un meuble se vend ou se donne rarement en quelques jours.</p>
+
+<h2>Jeter : déchèteries et encombrants à Paris</h2>
+<p>Pour le reste, la Ville de Paris propose des services gratuits :</p>
+<ul>
+<li><strong>Les déchèteries</strong> : la page de la Ville en liste douze dans Paris, dont trois mini-déchèteries réservées aux usagers à pied. Elles acceptent notamment meubles, matelas, objets encombrants, cartons et équipements électriques ; elles refusent entre autres gravats, verre, textiles et déchets contenant de l'amiante. Les meubles y partent dans une benne dédiée, collectée par l'éco-organisme Ecomaison.</li>
+<li><strong>L'enlèvement des encombrants au pied de l'immeuble</strong> : gratuit, sur rendez-vous pris via le téléservice de la Ville ou par téléphone. La page de la Ville (mise à jour le 19 mars 2024) indique une limite de 3 m³ par demande.</li>
+<li><strong>Le gros électroménager</strong> : la Ville indique qu'Ecosystem le collecte gratuitement à domicile, sur rendez-vous. Le mobilier électrique ou électronique ne va pas dans la filière meubles, mais avec les équipements électriques.</li>
+<li><strong>Le Trimobile</strong> : un point de collecte mobile et gratuit pour les petits encombrants, présent sur différents sites selon un calendrier par arrondissement ({{lien:Paris Trimobile|voir la page de la Ville}}).</li>
+</ul>
+<p>Attention : déposer un meuble sur le trottoir sans rendez-vous est un dépôt sauvage, interdit. La Ville rappelle qu'il est puni d'une amende de 135 € à 750 €.</p>
+
+<h2>Après le tri : rafraîchir ce qui reste</h2>
+<p>Une fois la pièce dégagée, les petits défauts se voient davantage : murs marqués, joints ternis, luminaires dépareillés. C'est le bon moment pour un rafraîchissement ciblé : peinture (notre guide <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">finition peinture</a> aide à choisir), éclairage, petites réparations. Pensez aussi aux <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires pour vendre</a>, à commander en parallèle.</p>
+<p>Vous vendez un appartement à Paris et manquez de temps pour le préparer ? Notre offre de <a href="/home-staging-paris.html">home staging</a> couvre la mise en scène, les petits travaux et les photos. Décrivez votre bien via la <a href="/contact.html">demande de devis</a>.</p>""",
+        "faq": [
+            ("Faut-il vider complètement un appartement avant de le vendre ?",
+             "<p>Pas forcément. Un logement vide aide moins l'acheteur à se représenter les dimensions. Mieux vaut garder un meuble principal par fonction (lit, table, canapé, rangement) et retirer le reste, en particulier les objets personnels.</p>"),
+            ("L'enlèvement des encombrants est-il gratuit à Paris ?",
+             "<p>Oui, selon la Ville de Paris : l'enlèvement au pied de l'immeuble est gratuit, sur rendez-vous pris en ligne ou par téléphone. La page de la Ville indique une limite de 3 m³ par demande ; vérifiez les conditions au moment de la réservation.</p>"),
+            ("Peut-on laisser un meuble sur le trottoir pour qu'il soit récupéré ?",
+             "<p>Non. Sans rendez-vous, c'est un dépôt sauvage, interdit et puni d'une amende de 135 € à 750 € selon la Ville de Paris. Prenez rendez-vous pour l'enlèvement des encombrants ou passez par une déchèterie ou une ressourcerie.</p>"),
+            ("Où donner des meubles en bon état à Paris ?",
+             "<p>Aux ressourceries et recycleries (carte sur paris.fr, à contacter avant de venir), à l'espace de réemploi des déchèteries de la porte de Pantin et Hyacinthe Vincent, ou à des associations. La carte « bonnes adresses » de l'ADEME recense aussi des lieux de don et d'échange.</p>"),
+        ],
+        "sources": [
+            ("ADEME — Comment gagner de la place chez soi ? (publié le 27 novembre 2025)", "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/meubler-equiper/gagner-place-chez-soi"),
+            ("Ville de Paris — Donner une seconde vie à nos meubles usagés (mise à jour du 25 août 2026)", "https://www.paris.fr/pages/donner-une-seconde-vie-a-nos-meubles-usages-paris-engagee-pour-faciliter-le-tri-et-le-reemploi-36096"),
+            ("Ville de Paris — Les déchèteries parisiennes (mise à jour du 30 octobre 2026)", "https://www.paris.fr/pages/huit-decheteries-parisiennes-recyclent-vos-encombrants-17799"),
+            ("Ville de Paris — Les encombrants (mise à jour du 19 mars 2024)", "https://www.paris.fr/pages/les-encombrants-un-service-public-hors-norme-17519"),
+        ],
+    },
+    {
         "slug": "location-meublee-liste-meubles-obligatoires",
         "title": "Location meublée : la liste des meubles obligatoires",
         "h1": "Location meublée : la liste des meubles obligatoires et comment bien équiper le logement",
