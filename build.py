@@ -149,6 +149,9 @@ LINKS = {
     "Paris déchèteries": {"url": "https://www.paris.fr/pages/huit-decheteries-parisiennes-recyclent-vos-encombrants-17799", "aff": False},
     "Paris encombrants": {"url": "https://www.paris.fr/pages/les-encombrants-un-service-public-hors-norme-17519", "aff": False},
     "Paris Trimobile": {"url": "https://www.paris.fr/pages/avec-le-trimobile-deposez-vos-petits-encombrants-6058", "aff": False},
+    "ADEME bons gestes chauffage": {"url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique", "aff": False},
+    "France Rénov' bons gestes chauffage": {"url": "https://france-renov.gouv.fr/bons-gestes-energetiques/chauffage", "aff": False},
+    "Écologie guide hiver tout confort": {"url": "https://www.ecologie.gouv.fr/sites/default/files/documents/guide-hiver-tout-confort.pdf", "aff": False},
 }
 
 TODAY = date.today().isoformat()

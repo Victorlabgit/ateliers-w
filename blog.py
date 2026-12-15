@@ -14,6 +14,74 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "rideaux-isolants-efficaces-contre-le-froid",
+        "title": "Rideaux isolants : sont-ils efficaces contre le froid ?",
+        "h1": "Rideaux isolants : sont-ils efficaces contre le froid, et comment bien les choisir ?",
+        "description": "Rideaux isolants : ce qu'ils apportent vraiment contre le froid selon l'ADEME, comment les choisir et les poser sans couvrir les radiateurs, et leurs limites.",
+        "date": "2026-12-15",
+        "category": "Décoration",
+        "read": 5,
+        "guide": "fenetres-pvc-bois-aluminium-ou-mixte",
+        "image": "/img/og/rideaux-isolants-efficaces-contre-le-froid.jpg",
+        "answer": """<p>Oui, des <strong>rideaux isolants</strong> aident contre le froid, à condition de les tirer tous les soirs et de les poser au plus près de la fenêtre : l'ADEME conseille des rideaux épais « de type isolant thermique » devant toutes les fenêtres, avec les volets fermés la nuit. Ils ne doivent jamais couvrir un radiateur, et ils ne remplacent pas des joints en bon état ni une fenêtre performante : c'est un complément de confort, pas une isolation.</p>""",
+        "body": """<p>En décembre, dans un appartement parisien aux grandes fenêtres anciennes, on sent vite l'air froid descendre le long des vitres. Avant d'envisager des travaux, beaucoup se demandent si des <strong>rideaux isolants</strong> suffisent à gagner en confort. Nous avons repris les conseils de l'ADEME ({{lien:ADEME bons gestes chauffage|« Les bons gestes pour un chauffage plus économique »}}, publié le 12 décembre 2025), la page {{lien:France Rénov' bons gestes chauffage|« Les bons gestes en matière de chauffage »}} de France Rénov' et le guide {{lien:Écologie guide hiver tout confort|« Un hiver tout confort »}} du ministère de la Transition écologique (édition de décembre 2021), consultés le 15 décembre 2026. Voici ce qu'ils disent, et comment nous l'appliquons en décoration.</p>
+
+<h2>Ce que disent l'ADEME et le ministère</h2>
+<p>Les recommandations officielles vont toutes dans le même sens :</p>
+<ul>
+<li><strong>Des rideaux épais devant toutes les fenêtres</strong> : l'ADEME parle de rideaux « de type isolant thermique ».</li>
+<li><strong>Volets fermés et rideaux tirés tous les soirs</strong> : le geste compte autant que le tissu.</li>
+<li><strong>Le moins d'espace possible entre la fenêtre et le rideau</strong> : c'est la précision du guide du ministère.</li>
+<li><strong>Jamais de rideau devant un radiateur</strong> : l'ADEME rappelle que meubles, linge ou rideaux devant un radiateur bloquent la diffusion de la chaleur.</li>
+</ul>
+<p>Le même guide indique que des volets fermés réduisent « jusqu'à 60 % » les déperditions de chaleur par les fenêtres. Ce chiffre concerne les volets, pas les rideaux : aucune des sources consultées ne chiffre le gain d'un rideau seul, et nous ne l'inventerons pas.</p>
+
+<h2>Comment un rideau limite la sensation de froid</h2>
+<p>Le principe est simple : un tissu épais, tiré le soir, crée une couche d'air plus calme entre la vitre froide et la pièce. On sent moins la paroi froide et les petits courants d'air autour d'une fenêtre peu étanche. L'ADEME rappelle d'ailleurs que le ressenti peut être bien inférieur à la température affichée par le thermostat à cause de l'humidité, des courants d'air ou des murs froids.</p>
+<p>Le rideau agit donc surtout sur le confort, la nuit. Il n'empêche pas l'air de passer par des joints usés ou un coffre de volet roulant mal isolé.</p>
+
+<h2>Bien choisir ses rideaux isolants</h2>
+<p>Côté décoration, quelques critères font la différence :</p>
+<ul>
+<li><strong>L'épaisseur et la doublure</strong> : un tissu lourd ou doublé (souvent vendu comme « thermique » ou « isolant ») plutôt qu'un voilage léger. Lisez la fiche du fabricant : la mention commerciale ne dit pas tout.</li>
+<li><strong>La largeur</strong> : prévoyez des rideaux qui débordent de chaque côté de la fenêtre, pour couvrir aussi l'encadrement.</li>
+<li><strong>La hauteur</strong> : sur une porte-fenêtre sans radiateur, un rideau qui effleure le sol limite l'air froid au ras du parquet.</li>
+<li><strong>La couleur</strong> : dans un séjour parisien souvent peu lumineux, une teinte claire côté pièce garde la clarté quand les rideaux sont ouverts ; vous pouvez superposer un voilage pour la journée.</li>
+<li><strong>L'entretien</strong> : un rideau lourd se lave moins facilement ; vérifiez s'il passe en machine.</li>
+</ul>
+
+<h2>La pose : au plus près de la fenêtre, sans couvrir le radiateur</h2>
+<p>Dans beaucoup d'immeubles anciens, le radiateur est placé sous la fenêtre. Dans ce cas, choisissez une longueur qui s'arrête au niveau de l'appui de fenêtre, ou posez le rideau dans l'embrasure, au plus près du vitrage : la chaleur du radiateur doit rester du côté de la pièce. Une tringle ou un rail fixé près du mur, avec des rideaux qui retombent contre lui, laisse moins d'espace pour que l'air circule.</p>
+<p>Le ministère suggère aussi le rideau épais pour s'isoler d'une cage d'escalier ou d'une entrée froide. Le jour, à l'inverse, ouvrez grand rideaux et volets quand il fait soleil, surtout au sud et à l'ouest, pour profiter des apports gratuits.</p>
+
+<h2>Les gestes qui comptent autant que les rideaux</h2>
+<ul>
+<li><strong>Les joints</strong> : l'ADEME conseille de vérifier l'étanchéité des fenêtres et des portes, et de remplacer les joints si besoin ; le guide du ministère conseille aussi des bas de porte.</li>
+<li><strong>Les coffres de volets roulants</strong> : ils s'isolent avec de la laine de roche, une mousse dite « massique » ou des kits dédiés.</li>
+<li><strong>La température</strong> : l'ADEME recommande 19 °C dans les pièces de vie occupées et 17 °C dans les chambres la nuit ; France Rénov' indique qu'un degré de moins peut représenter 7 % d'économie d'énergie.</li>
+<li><strong>L'aération</strong> : même en hiver, ouvrez 5 minutes le matin et 5 minutes le soir, radiateurs coupés. Un logement qui manque de renouvellement d'air devient humide : notre guide <a href="/guides/vmc-simple-flux-hygroreglable-ou-double-flux.html">VMC</a> fait le point.</li>
+</ul>
+
+<h2>Quand faut-il aller plus loin ?</h2>
+<p>Si, rideaux tirés et joints refaits, la pièce reste froide, le problème vient sans doute des menuiseries ou des murs. Notre guide <a href="/guides/fenetres-pvc-bois-aluminium-ou-mixte.html">fenêtres PVC, bois, alu ou mixte</a> compare les options, et celui sur l'<a href="/guides/isolation-murs-par-l-interieur-quelle-technique.html">isolation des murs par l'intérieur</a> détaille les techniques. En copropriété, changer des fenêtres touche à l'aspect extérieur de l'immeuble : lisez avant notre article <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a></p>
+<p>Vous voulez rendre une pièce plus chaleureuse, dans tous les sens du terme ? L'atelier conçoit des projets de <a href="/design-interieur-paris.html">design d'intérieur</a> qui associent textiles, éclairage et petits travaux. Décrivez votre pièce via la <a href="/contact.html">demande de devis</a>.</p>""",
+        "faq": [
+            ("Les rideaux thermiques remplacent-ils le double vitrage ?",
+             "<p>Non. L'ADEME les présente comme un geste de confort, à côté des volets fermés la nuit et de joints en bon état. Ils limitent la sensation de paroi froide le soir, mais n'isolent pas la fenêtre en permanence. Si une pièce reste froide, ce sont les menuiseries qu'il faut examiner.</p>"),
+            ("Peut-on mettre un rideau devant un radiateur ?",
+             "<p>Non. L'ADEME et le ministère de la Transition écologique déconseillent de placer meubles, linge ou rideaux devant les radiateurs, car cela bloque la diffusion de la chaleur. Sous une fenêtre, arrêtez le rideau à l'appui ou posez-le dans l'embrasure.</p>"),
+            ("Faut-il fermer les rideaux en journée en hiver ?",
+             "<p>Pas quand il fait soleil : le guide du ministère conseille d'ouvrir grand volets et rideaux les jours ensoleillés, surtout au sud et à l'ouest, puis de les fermer quand le soir tombe.</p>"),
+            ("Quelle température viser dans un appartement en hiver ?",
+             "<p>L'ADEME recommande 19 °C dans les pièces de vie quand elles sont occupées, 16 à 17 °C quand elles sont inoccupées, 17 °C dans les chambres la nuit et 22 °C dans la salle de bains quand on l'utilise.</p>"),
+        ],
+        "sources": [
+            ("ADEME — Les bons gestes pour un chauffage plus économique (publié le 12 décembre 2025)", "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique"),
+            ("France Rénov' — Les bons gestes en matière de chauffage (consulté le 15 décembre 2026)", "https://france-renov.gouv.fr/bons-gestes-energetiques/chauffage"),
+            ("Ministère de la Transition écologique — Un hiver tout confort (édition de décembre 2021)", "https://www.ecologie.gouv.fr/sites/default/files/documents/guide-hiver-tout-confort.pdf"),
+        ],
+    },
+    {
         "slug": "desencombrer-avant-de-vendre-que-faire-des-meubles",
         "title": "Désencombrer avant de vendre : que faire des meubles ?",
         "h1": "Désencombrer avant de vendre : que faire des meubles et objets en trop à Paris ?",
