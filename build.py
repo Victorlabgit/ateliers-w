@@ -368,7 +368,7 @@ def newsletter_block(place):
 </section>"""
 
 
-def footer():
+def footer(path=""):
     expl = "".join(f'<a href="{u}">{t}</a>' for u, t in NAV + [("/contact.html", "Contact")])
     return f"""
 <footer class="pied">
@@ -410,6 +410,7 @@ def footer():
     </div>
   </div>
 </footer>
+{'' if path in ('/contact.html', '/merci.html') else '<a class="devis-flottant" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="flottant">Demandez un devis</a>'}
 <script src="/js/main.js?v={css_version()}"></script>
 </body>
 </html>
@@ -430,7 +431,7 @@ PAGES = []  # (path, lastmod, priority)
 
 def page(path, title, description, body, jsonld=(), hero=False, lastmod=TODAY, priority="0.6", **kw):
     write(path if not path.endswith("/") else path + "index.html",
-          head(title, description, path, jsonld, **kw) + header(hero) + body + footer())
+          head(title, description, path, jsonld, **kw) + header(hero) + body + footer(path))
     PAGES.append((path, lastmod, priority))
 
 
@@ -896,7 +897,7 @@ def build_404():
 <h1 class="titre-page">Page introuvable</h1>
 <p>Cette page n'existe pas ou a été déplacée. <a href="/">Retour à l'accueil</a> ou <a href="/journal/">voir le Journal</a>.</p>
 </div></main>"""
-    write("/404.html", head(f"Page introuvable | {BRAND}", "Page introuvable.", "/404.html", robots="noindex, follow") + header() + body + footer())
+    write("/404.html", head(f"Page introuvable | {BRAND}", "Page introuvable.", "/404.html", robots="noindex, follow") + header() + body + footer("/404.html"))
 
 
 def main():
