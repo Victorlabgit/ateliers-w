@@ -152,6 +152,14 @@ LINKS = {
     "ADEME bons gestes chauffage": {"url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique", "aff": False},
     "France Rénov' bons gestes chauffage": {"url": "https://france-renov.gouv.fr/bons-gestes-energetiques/chauffage", "aff": False},
     "Écologie guide hiver tout confort": {"url": "https://www.ecologie.gouv.fr/sites/default/files/documents/guide-hiver-tout-confort.pdf", "aff": False},
+    "Service-Public ravalement fréquence": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F640", "aff": False},
+    "Paris rénover immeuble": {"url": "https://www.paris.fr/pages/renover-son-logement-ou-son-immeuble-121", "aff": False},
+    "Paris autorisations urbanisme": {"url": "https://www.paris.fr/pages/permis-de-construire-declaration-de-travaux-40", "aff": False},
+    "Justice.fr isolation ravalement": {"url": "https://www.justice.fr/fiche/obligation-isolation-batiments-ravalements-refections-toiture", "aff": False},
+    "ANIL travaux et majorités": {"url": "https://www.anil.org/votre-besoin/gerer-un-bien/copropriete/travaux-et-majorites/", "aff": False},
+    "ADEME eau chaude renouvelable": {"url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/production-eau-chaude-avec-energies-renouvelables", "aff": False},
+    "ADEME infographie chauffe-eau": {"url": "https://librairie.ademe.fr/cadic/7227/infographie-chauffe-eau-eviter-surconsommations.pdf", "aff": False},
+    "Saint-Gobain chauffe-eau électrique": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/plomberie-sanitaire/choix-chauffe-eau-electrique", "aff": False},
 }
 
 TODAY = date.today().isoformat()

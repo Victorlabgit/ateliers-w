@@ -14,6 +14,71 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "ravalement-facade-obligatoire-paris",
+        "title": "Ravalement de façade à Paris : est-il obligatoire ?",
+        "h1": "Ravalement de façade à Paris : est-il obligatoire, et comment se déroule-t-il en copropriété ?",
+        "description": "Ravalement de façade à Paris : obligation tous les 10 ans, injonction de la Ville, vote en copropriété, déclaration préalable et isolation à prévoir.",
+        "date": "2026-12-16",
+        "category": "Copropriété",
+        "read": 6,
+        "guide": "isolation-murs-par-l-interieur-quelle-technique",
+        "image": "/img/og/ravalement-facade-obligatoire-paris.jpg",
+        "answer": """<p>Oui : à Paris, le <strong>ravalement de façade</strong> est obligatoire au moins une fois tous les dix ans, en application des articles L126-2 et L126-3 du code de la construction et de l'habitation et d'un arrêté municipal. Si l'immeuble est en mauvais état, la Ville peut adresser une injonction, puis faire réaliser les travaux d'office aux frais des propriétaires. En copropriété, c'est l'assemblée générale qui vote le ravalement, et un ravalement important peut imposer d'isoler la façade.</p>""",
+        "body": """<p>Dans un immeuble haussmannien comme dans un bâtiment des années 1970, le <strong>ravalement de façade obligatoire à Paris</strong> finit toujours par arriver à l'ordre du jour de l'assemblée générale. Pour un copropriétaire, un acheteur ou un vendeur, mieux vaut savoir d'où vient cette obligation, ce que la Ville peut imposer et ce que le chantier change pour son propre appartement. Nous avons repris la fiche {{lien:Service-Public ravalement fréquence|« Ravalement de façade : à quelle fréquence ? »}} de Service-Public (vérifiée le 15 mars 2024), la page {{lien:Paris rénover immeuble|« Rénover son logement ou son immeuble »}} de la Ville de Paris (mise à jour le 18 août 2026) et la fiche {{lien:Service-Public ravalement|Service-Public sur les autorisations}} (vérifiée le 11 décembre 2026), toutes consultées le 16 décembre 2026.</p>
+
+<h2>D'où vient l'obligation de ravalement à Paris ?</h2>
+<p>Le principe figure dans le code de la construction et de l'habitation (articles L126-1 à L126-6). Selon Service-Public, dans les communes concernées par un arrêté préfectoral, les propriétaires, ou le syndicat des copropriétaires, doivent refaire les façades <strong>au moins tous les dix ans</strong>. La fiche cite Paris parmi ces communes ; ailleurs, sans arrêté, il n'y a pas d'obligation périodique, et c'est le service urbanisme de la mairie qui renseigne.</p>
+<p>La Ville de Paris rappelle de son côté les articles L126-2 et L126-3 et un arrêté municipal du 27 octobre 2000 sur le ravalement obligatoire.</p>
+
+<h2>Comment la Ville de Paris contrôle les façades</h2>
+<p>La page de la Ville décrit une procédure en plusieurs étapes :</p>
+<ol>
+<li>des agents assermentés inspectent les façades ; si un immeuble a besoin de travaux, le propriétaire ou la copropriété reçoit un courrier l'invitant à les faire rapidement ;</li>
+<li>un contrôle a lieu un an plus tard ; si rien n'a été fait, un <strong>arrêté d'injonction</strong> donne six mois pour commencer les travaux ;</li>
+<li>sans suite, un <strong>arrêté de sommation</strong> donne douze mois pour les terminer ;</li>
+<li>au-delà, des poursuites peuvent être engagées : la Ville indique une amende pouvant atteindre 3 750 € (7 500 € en cas de récidive) et la possibilité de faire réaliser les travaux d'office, aux frais des propriétaires.</li>
+</ol>
+<p>Après une injonction, la copropriété dispose d'un mois pour demander un délai supplémentaire, avec un formulaire et des justificatifs : la Ville précise qu'une demande incomplète n'est pas étudiée.</p>
+
+<h2>En copropriété : qui décide et qui paie ?</h2>
+<p>Le ravalement porte sur les parties communes : c'est donc l'assemblée générale qui le vote, sur la base des devis présentés par le syndic. Selon l'{{lien:ANIL travaux et majorités|ANIL}}, les travaux d'entretien de l'immeuble et ceux rendus obligatoires par la loi ou un arrêté se votent à la majorité de l'article 24 de la loi du 10 juillet 1965 ; des travaux d'économie d'énergie qui vont au-delà de l'entretien, comme une isolation, relèvent de l'article 25.</p>
+<p>Les frais sont répartis entre copropriétaires selon leurs tantièmes, rappelle Service-Public. C'est là que le <a href="/journal/fonds-de-travaux-copropriete-comment-ca-marche.html">fonds de travaux de la copropriété</a> et le plan pluriannuel de travaux prennent tout leur sens : un ravalement prévu de longue date pèse moins lourd qu'un appel de fonds imposé par une injonction. Un éco-PTZ collectif peut aussi financer certains travaux de rénovation énergétique : voir notre article sur l'<a href="/journal/eco-ptz-conditions-travaux-finances.html">éco-PTZ</a>.</p>
+
+<h2>Déclaration préalable : obligatoire à Paris</h2>
+<p>Partout en France, un ravalement à l'identique peut être dispensé de formalité, sauf en secteur protégé ou si la commune a décidé de soumettre les ravalements à autorisation (Service-Public). La page « {{lien:Paris autorisations urbanisme|Les permis de construire, les déclarations préalables}} » de la Ville de Paris (mise à jour le 10 septembre 2026) range le ravalement parmi les travaux qui modifient l'aspect extérieur et demandent une <strong>déclaration préalable</strong>, avec une fiche ravalement à joindre au dossier. L'échafaudage sur le trottoir demande, lui, une autorisation d'occupation de la voie publique. Pour la procédure en détail, lisez notre article sur la <a href="/journal/declaration-prealable-de-travaux-quand-la-deposer.html">déclaration préalable de travaux</a>.</p>
+
+<h2>Ravalement important : l'isolation peut devenir obligatoire</h2>
+<p>Selon la fiche de {{lien:Justice.fr isolation ravalement|Justice.fr / Service-Public}} (mise à jour le 29 juillet 2025), lorsqu'un ravalement touche au moins 50 % d'une paroi hors ouvertures (réfection de l'enduit, remplacement ou ajout d'un parement), il faut en principe isoler cette paroi si elle donne sur l'extérieur, appartient à un local chauffé et se compose majoritairement de terre cuite, béton, ciment ou métal (article L173-1 et articles R173-1 à R173-7 du code de la construction).</p>
+<p>Il existe de nombreuses exceptions : risque pour le bâti, règles d'urbanisme ou de protection du patrimoine, atteinte à l'aspect de la façade, ou disproportion manifeste entre avantages et inconvénients (par exemple des modénatures à reconstituer à l'identique, ou un temps de retour sur investissement supérieur à dix ans après aides). Sur une façade parisienne en pierre de taille ornée, l'isolation par l'extérieur est donc souvent écartée ; l'isolation se fait alors, le cas échéant, côté intérieur, logement par logement : notre guide <a href="/guides/isolation-murs-par-l-interieur-quelle-technique.html">isolation des murs par l'intérieur</a> compare les techniques.</p>
+
+<h2>Ce que le ravalement change pour votre appartement</h2>
+<ul>
+<li><strong>Vous achetez ?</strong> Demandez les derniers procès-verbaux d'AG et le plan pluriannuel : un ravalement voté ou une injonction en cours se répercutera sur vos charges. Voir aussi les <a href="/journal/diagnostics-obligatoires-vente-appartement.html">documents à fournir pour vendre un appartement</a>.</li>
+<li><strong>Vous vendez ?</strong> Un ravalement récent est un argument ; un ravalement à venir doit être signalé et se négocie.</li>
+<li><strong>Vous rénovez ?</strong> Calez vos propres travaux sur le calendrier de l'immeuble : changer ses fenêtres juste avant l'échafaudage, ou refaire ses peintures intérieures pendant que la façade est bâchée, n'a pas toujours de sens. Les fenêtres touchent à l'aspect extérieur : lisez <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a></li>
+</ul>
+<p>Pour l'accompagnement d'un projet collectif, la Ville de Paris oriente vers le dispositif Éco-rénovons Paris+ et la plateforme CoachCopro de l'Agence parisienne du climat ; pour une question juridique, l'{{lien:ANIL|ADIL}} renseigne gratuitement. Et si vous voulez profiter du chantier de l'immeuble pour rénover votre appartement, l'atelier organise vos travaux intérieurs autour de ce calendrier : décrivez votre projet de <a href="/renovation-appartement-paris.html">rénovation</a> dans une <a href="/contact.html">demande de devis</a>.</p>""",
+        "faq": [
+            ("Le ravalement est-il obligatoire tous les 10 ans à Paris ?",
+             "<p>Oui. Selon Service-Public et la Ville de Paris, les façades doivent être remises en bon état au moins tous les dix ans à Paris, en application des articles L126-2 et L126-3 du code de la construction et de l'habitation. La Ville contrôle les façades et peut adresser une injonction aux propriétaires.</p>"),
+            ("Que se passe-t-il si la copropriété ne fait pas le ravalement ?",
+             "<p>Après un courrier puis un contrôle, la Ville peut prendre un arrêté d'injonction (six mois pour commencer), puis de sommation (douze mois pour finir). Ensuite, elle peut engager des poursuites, avec une amende pouvant atteindre 3 750 € selon Service-Public, et faire réaliser les travaux d'office aux frais des propriétaires.</p>"),
+            ("Quelle majorité pour voter un ravalement en copropriété ?",
+             "<p>Selon l'ANIL, les travaux d'entretien et ceux rendus obligatoires par la loi ou un arrêté se votent à la majorité de l'article 24 de la loi du 10 juillet 1965. Des travaux d'isolation qui vont au-delà de l'entretien relèvent de l'article 25.</p>"),
+            ("Faut-il une déclaration préalable pour un ravalement à Paris ?",
+             "<p>Oui : la Ville de Paris classe le ravalement parmi les travaux qui modifient l'aspect extérieur et demandent une déclaration préalable, avec une fiche ravalement à joindre. L'échafaudage sur la voie publique demande une autorisation séparée.</p>"),
+            ("Faut-il isoler la façade lors d'un ravalement ?",
+             "<p>En principe oui, si le ravalement touche au moins la moitié d'une paroi et que celle-ci est en terre cuite, béton, ciment ou métal. Mais les exceptions sont nombreuses (patrimoine, aspect de la façade, disproportion technique ou économique), si bien que beaucoup de façades parisiennes anciennes en sont dispensées.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Ravalement de façade d'un immeuble : à quelle fréquence doit-il être réalisé ? (vérifié le 15 mars 2024)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F640"),
+            ("Ville de Paris — Rénover son logement ou son immeuble (mise à jour le 18 août 2026)", "https://www.paris.fr/pages/renover-son-logement-ou-son-immeuble-121"),
+            ("Ville de Paris — Les permis de construire, les déclarations préalables (mise à jour le 10 septembre 2026)", "https://www.paris.fr/pages/permis-de-construire-declaration-de-travaux-40"),
+            ("Justice.fr / Service-Public — Obligation d'isolation lors de ravalements ou de réfections de toiture (mise à jour le 29 juillet 2025)", "https://www.justice.fr/fiche/obligation-isolation-batiments-ravalements-refections-toiture"),
+            ("ANIL — Travaux en copropriété : à quelle majorité les voter ? (consulté le 16 décembre 2026)", "https://www.anil.org/votre-besoin/gerer-un-bien/copropriete/travaux-et-majorites/"),
+        ],
+    },
+    {
         "slug": "rideaux-isolants-efficaces-contre-le-froid",
         "title": "Rideaux isolants : sont-ils efficaces contre le froid ?",
         "h1": "Rideaux isolants : sont-ils efficaces contre le froid, et comment bien les choisir ?",
