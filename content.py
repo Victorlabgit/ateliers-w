@@ -12,6 +12,101 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "chauffe-eau-electrique-instantane-ou-thermodynamique",
+        "title": "Chauffe-eau : électrique, instantané ou thermodynamique ?",
+        "h1": "Chauffe-eau électrique, instantané ou thermodynamique : lequel choisir pour un appartement ?",
+        "description": "Cumulus vertical ou horizontal, chauffe-eau instantané, thermodynamique sur air ambiant ou sur VMC : atouts et limites de chaque option en appartement.",
+        "date": "2026-12-16",
+        "read": 7,
+        "image": "/img/og/chauffe-eau-electrique-instantane-ou-thermodynamique.jpg",
+        "intro": """<p>Dans un appartement parisien sans gaz, l'eau chaude vient le plus souvent d'un ballon électrique caché dans un placard, une cuisine ou une salle de bains. Quand il fuit, s'entartre ou qu'on refait la pièce, la question se pose : le remplacer à l'identique, passer à un modèle instantané ou à un <strong>chauffe-eau thermodynamique</strong> ? Le bon choix dépend surtout de la place disponible, du nombre d'occupants et de la façon dont on utilise l'eau chaude.</p>
+<p>Nous comparons ci-dessous cinq solutions, d'après la page de l'ADEME {{lien:ADEME eau chaude renouvelable|« Produire de l'eau chaude avec des énergies renouvelables »}} (publiée le 12 décembre 2025), son infographie {{lien:ADEME infographie chauffe-eau|« Chauffe-eau : éviter les surconsommations »}} (juillet 2022) et le guide {{lien:Saint-Gobain chauffe-eau électrique|« Comment choisir son chauffe-eau électrique »}} de La Maison Saint-Gobain (mis à jour le 20 mai 2026), consultés le 16 décembre 2026. Aucun prix ici : le coût dépend de l'appareil, de l'accès et des raccordements.</p>""",
+        "verdict": """<ul>
+<li><strong>Le choix le plus courant pour un appartement familial :</strong> le chauffe-eau électrique à accumulation vertical, bien dimensionné et programmé en heures creuses.</li>
+<li><strong>Si la place manque (sous-pente, faible hauteur) :</strong> le modèle horizontal, en sachant qu'il est moins performant qu'un vertical.</li>
+<li><strong>Pour un studio, une kitchenette ou un point d'eau isolé :</strong> le chauffe-eau électrique instantané, compact et sans stockage.</li>
+<li><strong>Pour consommer le moins d'énergie, si un local d'au moins 20 m² est disponible :</strong> le chauffe-eau thermodynamique sur air ambiant, qui consomme environ trois fois moins d'énergie qu'un modèle classique selon l'ADEME.</li>
+<li><strong>Si le logement a une VMC adaptée :</strong> le thermodynamique sur air extrait, efficace mais plus encombrant.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "accumulation-vertical",
+                "name": "Chauffe-eau électrique à accumulation vertical (cumulus)",
+                "best_for": "Un appartement familial, en remplacement d'un ballon existant",
+                "watch": "Dimensionnement et heures creuses",
+                "body": """<p>Une cuve isolée, chauffée par une résistance, garde l'eau chaude en réserve. La Maison Saint-Gobain cite des capacités de 50 à 500 litres et rappelle qu'il faut compter environ 8 heures pour que l'eau atteigne une bonne température : le volume doit donc couvrir les besoins de la journée. Il peut chauffer uniquement en heures creuses.</p>
+<p>Deux points comptent : la résistance (une résistance stéatite, protégée dans un fourreau, résiste mieux au calcaire que celle plongée dans l'eau) et la taille. L'ADEME signale qu'environ 30 % des chauffe-eau sont surdimensionnés, ce qui fait consommer de l'énergie pour garder chaude une eau qu'on n'utilise pas. Le même guide note que les cumulus classiques sont interdits dans les constructions neuves depuis la RT2012 : en rénovation, il s'agit d'un remplacement.</p>""",
+                "pros": ["Grande quantité d'eau chaude disponible", "Fonctionne en heures creuses", "Pose simple en remplacement"],
+                "cons": ["Encombrant", "Consommation élevée s'il n'est pas programmé", "Résistance sensible au calcaire (sauf stéatite)"],
+            },
+            {
+                "id": "accumulation-horizontal",
+                "name": "Chauffe-eau électrique à accumulation horizontal",
+                "best_for": "Un placard bas, une sous-pente ou un faux plafond",
+                "watch": "Moins performant qu'un vertical",
+                "body": """<p>Même principe que le cumulus vertical, mais la cuve se pose couchée, au mur ou au plafond. C'est souvent la seule option quand la hauteur manque, situation fréquente dans les petites surfaces parisiennes.</p>
+<p>La Maison Saint-Gobain précise qu'un modèle horizontal est moins performant qu'un vertical. À réserver aux cas où la place l'impose, en vérifiant que le support (mur ou plafond) supporte le poids de la cuve pleine.</p>""",
+                "pros": ["Se loge là où un vertical n'entre pas", "Peut aussi chauffer en heures creuses"],
+                "cons": ["Moins performant qu'un modèle vertical", "Fixation à prévoir pour le poids de la cuve pleine"],
+            },
+            {
+                "id": "instantane",
+                "name": "Chauffe-eau électrique instantané",
+                "best_for": "Un studio, une kitchenette, un lavabo éloigné",
+                "watch": "Puissance électrique et distance au robinet",
+                "body": """<p>Sans ballon, il chauffe l'eau au moment où elle passe. La Maison Saint-Gobain le décrit comme souvent mural et compact, avec une production d'eau chaude présentée comme illimitée ; il existe des mini modèles pour un lavabo ou une kitchenette, des modèles monophasés et des modèles triphasés semi-instantanés.</p>
+<p>Ses limites : une température parfois moins homogène, et l'intérêt de le placer près du point de puisage. Un appareil qui chauffe à la demande appelle aussi beaucoup de puissance au moment où l'on ouvre le robinet : faites vérifier par un électricien que l'installation et l'abonnement le permettent, surtout pour une douche.</p>""",
+                "pros": ["Très compact", "Pas d'eau stockée inutilement", "Eau chaude sans attente de chauffe"],
+                "cons": ["Appel de puissance élevé, installation à vérifier", "Température parfois moins stable", "Peu adapté à plusieurs usages simultanés"],
+            },
+            {
+                "id": "thermodynamique-air-ambiant",
+                "name": "Chauffe-eau thermodynamique sur air ambiant",
+                "best_for": "Un logement avec un local technique ou une pièce d'au moins 20 m²",
+                "watch": "Place, bruit du ventilateur, pièce qui se refroidit",
+                "body": """<p>Une petite pompe à chaleur, posée sur le ballon (150 à 300 litres selon l'ADEME), puise les calories de l'air de la pièce pour chauffer l'eau, avec en général un appoint électrique. L'ADEME indique jusqu'à 70 % d'économies d'énergie et une consommation environ trois fois inférieure à celle d'un modèle classique ; elle conseille un réglage autour de 55 °C.</p>
+<p>En appartement, les contraintes sont réelles : l'ADEME demande une pièce d'au moins 20 m², hors local exposé à l'extérieur ; l'appareil refroidit la pièce où il est placé, ce qui peut augmenter le chauffage ; certains ventilateurs sont bruyants ; et les performances baissent quand il fait froid. La version sur air extérieur ajoute une unité dehors, parfois bruyante pour le voisinage, qui touche à la façade : en copropriété, elle demande un accord (voir <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété</a>).</p>""",
+                "pros": ["Environ trois fois moins d'énergie qu'un modèle classique (ADEME)", "Énergie renouvelable puisée dans l'air", "Peut relever de la TVA à 5,5 % et d'aides, sous conditions"],
+                "cons": ["Pièce d'au moins 20 m² nécessaire", "Refroidit la pièce, ventilateur parfois bruyant", "Ballon souvent surdimensionné par les installateurs"],
+            },
+            {
+                "id": "thermodynamique-air-extrait",
+                "name": "Chauffe-eau thermodynamique sur air extrait (VMC)",
+                "best_for": "Un logement rénové équipé d'une VMC compatible",
+                "watch": "Encombrement et réglage de la ventilation",
+                "body": """<p>Raccordé à la VMC, il récupère la chaleur de l'air vicié extrait du logement, un air qui, selon l'ADEME, reste à au moins 20 °C toute l'année. L'ADEME le juge efficace, mais il nécessite une VMC et prend plus de place ; elle met aussi en garde contre la tentation de surventiler le logement pour alimenter l'appareil.</p>
+<p>Dans un appartement ancien sans réseau de gaines, cette option suppose de repenser la ventilation : notre guide <a href="/guides/vmc-simple-flux-hygroreglable-ou-double-flux.html">VMC simple flux, hygroréglable ou double flux</a> détaille les systèmes. Dans un immeuble à VMC collective, on ne se raccorde pas au réseau commun sans l'accord de la copropriété.</p>""",
+                "pros": ["Source de chaleur stable toute l'année", "Pas de pièce refroidie ni d'unité extérieure", "Combine ventilation et eau chaude"],
+                "cons": ["Exige une VMC adaptée", "Plus encombrant", "Ne pas surventiler le logement"],
+            },
+        ],
+        "how_to_choose": """<ol>
+<li><strong>Dimensionnez au plus juste.</strong> L'ADEME rappelle qu'un ballon trop grand consomme pour rien ; selon son infographie, passer de 200 à 50 litres peut économiser 300 à 400 kWh par an quand les besoins sont faibles. Partez du nombre d'occupants et des usages (douches, bains, lave-vaisselle).</li>
+<li><strong>Regardez la place et l'emplacement.</strong> Hauteur disponible, poids du ballon plein, distance aux points d'eau, pièce non exposée au froid : ces contraintes éliminent souvent des options avant même la question du budget.</li>
+<li><strong>Vérifiez l'électricité.</strong> Un instantané demande une puissance importante ; un ballon à accumulation tire parti des heures creuses. Un électricien qualifié valide le tableau et l'abonnement.</li>
+<li><strong>Réglez et entretenez.</strong> L'ADEME conseille un thermostat autour de 50 à 55 °C, de couper l'appareil en cas d'absence de plus de 2 ou 3 jours, de détartrer tous les 2 à 3 ans et de vérifier la soupape ou le groupe de sécurité. Elle recommande de remplacer un appareil de plus de 20 ans par un thermodynamique ou un solaire, et de viser une étiquette énergie A ou B.</li>
+<li><strong>Renseignez-vous sur les aides avant de signer.</strong> L'ADEME renvoie vers le simulateur et les conseillers France Rénov' et vers un professionnel RGE ; les chauffe-eau thermodynamiques font partie des équipements pouvant relever de la <a href="/journal/tva-reduite-travaux-10-ou-5-5.html">TVA à 5,5 %</a>, sous conditions. Demandez un devis détaillé (voir <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">ce qu'il faut vérifier sur un devis</a>).</li>
+</ol>""",
+        "faq": [
+            ("Peut-on installer un chauffe-eau thermodynamique en appartement ?",
+             "<p>C'est possible si vous disposez d'une pièce d'au moins 20 m² non exposée à l'extérieur pour un modèle sur air ambiant, ou d'une VMC compatible pour un modèle sur air extrait, selon l'ADEME. Un modèle sur air extérieur ajoute une unité dehors, qui demande en copropriété l'accord de l'assemblée générale.</p>"),
+            ("Chauffe-eau instantané ou cumulus : que choisir ?",
+             "<p>L'instantané convient aux petits besoins (studio, lavabo, kitchenette) : compact, sans stockage, mais il appelle beaucoup de puissance. Le cumulus à accumulation convient mieux à une famille : il stocke une grande quantité d'eau chaude et peut chauffer en heures creuses.</p>"),
+            ("Quelle taille de ballon d'eau chaude choisir ?",
+             "<p>Celle qui correspond à vos besoins réels, pas plus. L'ADEME estime qu'environ 30 % des chauffe-eau sont surdimensionnés et alerte sur les ballons de chauffe-eau thermodynamiques proposés trop grands. Faites estimer les besoins par l'installateur selon le nombre d'occupants et les usages.</p>"),
+            ("À quelle température régler son chauffe-eau ?",
+             "<p>L'ADEME recommande environ 50 à 55 °C, et 55 °C pour un chauffe-eau thermodynamique. Elle conseille aussi de couper l'appareil en cas d'absence de plus de 2 ou 3 jours.</p>"),
+            ("Un chauffe-eau solaire est-il possible dans un appartement parisien ?",
+             "<p>Rarement pour un logement seul : il faut des capteurs bien orientés (idéalement plein sud, inclinés de 30 à 45° selon l'ADEME) et un ballon proche, ce qui suppose un toit ou une façade et l'accord de la copropriété. L'ADEME précise toutefois que le nord de la France est suffisamment ensoleillé.</p>"),
+        ],
+        "sources": [
+            ("ADEME — Produire de l'eau chaude avec des énergies renouvelables (publié le 12 décembre 2025)", "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/production-eau-chaude-avec-energies-renouvelables"),
+            ("ADEME — Infographie « Chauffe-eau : éviter les surconsommations » (juillet 2022)", "https://librairie.ademe.fr/cadic/7227/infographie-chauffe-eau-eviter-surconsommations.pdf"),
+            ("La Maison Saint-Gobain — Comment choisir son chauffe-eau électrique (mis à jour le 20 mai 2026)", "https://www.lamaisonsaintgobain.fr/guides-travaux/plomberie-sanitaire/choix-chauffe-eau-electrique"),
+        ],
+        "cta": "Vous remplacez un ballon d'eau chaude ou refaites une salle de bains à Paris ? Nous regardons la place, l'installation électrique et vos besoins, puis vous proposons la solution adaptée dans un devis détaillé.",
+    },
+    {
         "slug": "vmc-simple-flux-hygroreglable-ou-double-flux",
         "title": "VMC : simple flux, hygroréglable ou double flux ?",
         "h1": "VMC simple flux, hygroréglable, double flux ou ventilation répartie : que choisir en rénovation ?",
