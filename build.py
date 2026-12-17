@@ -303,7 +303,7 @@ def faq_jsonld(faq):
 
 # ---------------------------------------------------------------- gabarit
 NAV = [("/#expertises", "Services"), ("/#realisations", "Réalisations"), ("/guides/", "Guides"),
-       ("/journal/", "Journal"), ("/notre-methode.html", "Notre méthode")]
+       ("/journal/", "Journal"), ("/estimateurs/", "Prix des travaux"), ("/notre-methode.html", "Notre méthode")]
 
 
 def head(title, description, path, jsonld=(), og_type="website", image="/img/service-renovation.jpg", extra="", robots="index, follow, max-image-preview:large"):
@@ -504,6 +504,7 @@ def build_home():
     <h1>Ateliers W <span class="hero__sous-titre">Rénovation, home staging et design d'intérieur à Paris</span></h1>
     <p class="hero__metiers">Rénovation · Home staging · Design d'intérieur · Communication immobilière</p>
     <a class="btn" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="hero">Demandez un devis</a>
+    <a class="hero__lien" href="/estimateurs/" data-umami-event="simulateur-click" data-umami-event-place="hero">Ou estimez d'abord le prix de vos travaux →</a>
   </div>
 </section>
 
