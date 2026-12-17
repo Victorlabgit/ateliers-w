@@ -857,7 +857,6 @@ def build_estimateurs():
         "types": [{"id": x["id"], "label": x["label"], "prix": x["prix"], "note": x.get("note", "")} for x in t["types"]],
     } for t in TRAVAUX}
     travaux = "".join(f'<option value="{t["id"]}">{esc(t["label"])}</option>' for t in TRAVAUX)
-    zones = "".join(f'<option value="{z}">{esc(l)}</option>' for z, l in ZONES)
     gammes = "".join(
         f'<label class="estim__radio"><input type="radio" name="gamme" value="{g}"{" checked" if g == "standard" else ""}> {l}</label>'
         for g, l in GAMMES)
@@ -874,9 +873,7 @@ def build_estimateurs():
         <select name="type"></select></label>
       <label class="estim__champ"><span id="estim-qlabel">Surface (m²)</span>
         <input type="number" name="surface" min="1" max="2000" step="1" value="20" inputmode="numeric"></label>
-      <label class="estim__champ">Ville
-        <select name="zone">{zones}</select></label>
-      <fieldset class="estim__champ estim__gammes"><legend>Gamme</legend>{gammes}</fieldset>
+      <fieldset class="estim__champ estim__gammes" id="estim-gammes"><legend>Gamme</legend>{gammes}</fieldset>
     </form>
     <section class="estim__resultat" id="estim-resultat" aria-live="polite">
       <p class="estim__chiffre" id="estim-chiffre"></p>
@@ -915,10 +912,11 @@ def build_estimateurs():
     var T=D[f.travaux.value], X=T.types.filter(function(x){{return x.id===f.type.value;}})[0]||T.types[0];
     var g=(f.querySelector('input[name=gamme]:checked')||{{}}).value, s=parseFloat(f.surface.value), c=$('estim-chiffre'), d=$('estim-detail');
     $('estim-zone').textContent=T.zone_note;
+    $('estim-gammes').style.display=(X.prix&&!X.prix.tous)?'':'none';
     var p=X.prix&&(X.prix[g]||X.prix.tous);
     if(!p){{c.textContent='Pas d\\u2019estimation pour ce cas';d.textContent=X.note||'La source ne couvre pas ce cas : nous préférons ne pas donner de chiffre.';return;}}
     if(!(s>0)){{c.textContent='';d.textContent='Indiquez une quantité.';return;}}
-    var u=s>1?T.unites:T.unite, nog=X.prix.tous?' La source ne distingue pas de gamme.':'';
+    var u=s>1?T.unites:T.unite, nog='';
     if(p[0]===p[1]){{c.textContent='Environ '+eur(arr(p[0]*s));d.textContent='Soit environ '+p[0].toLocaleString('fr-FR')+'\\u00a0€ par '+T.unite+', pour '+s+' '+u+'.'+nog;}}
     else{{c.textContent=eur(arr(p[0]*s))+' à '+eur(arr(p[1]*s));d.textContent='Soit '+p[0].toLocaleString('fr-FR')+' à '+p[1].toLocaleString('fr-FR')+'\\u00a0€ par '+T.unite+', pour '+s+' '+u+'.'+nog;}}
   }}

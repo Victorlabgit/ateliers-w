@@ -47,7 +47,7 @@
 </section>
 <main class="section page-texte">
   <article class="wrap texte">
-    <p>Choisissez vos travaux, la surface (ou le nombre de fenêtres), la gamme et votre ville : le simulateur affiche une fourchette de prix tirée de sources publiques et datées, indiquées sous le résultat. Quand une source ne couvre pas un cas, nous ne l'estimons pas.</p>
+    <p>Choisissez vos travaux, la surface (ou le nombre de fenêtres) et, quand la source le permet, la gamme : le simulateur affiche une fourchette de prix tirée de sources publiques et datées, indiquées sous le résultat. Quand une source ne couvre pas un cas, nous ne l'estimons pas.</p>
     <form class="estim" id="estim" onsubmit="return false">
       <label class="estim__champ">Travaux
         <select name="travaux"><option value="salle-de-bain">Salle de bain</option><option value="cuisine">Cuisine</option><option value="peinture">Peinture</option><option value="parquet">Parquet</option><option value="electricite">Électricité (mise aux normes)</option><option value="facade">Ravalement de façade</option><option value="combles">Isolation des combles</option><option value="fenetres">Remplacement de fenêtres</option></select></label>
@@ -55,9 +55,7 @@
         <select name="type"></select></label>
       <label class="estim__champ"><span id="estim-qlabel">Surface (m²)</span>
         <input type="number" name="surface" min="1" max="2000" step="1" value="20" inputmode="numeric"></label>
-      <label class="estim__champ">Ville
-        <select name="zone"><option value="paris">Paris</option><option value="idf">Île-de-France (hors Paris)</option><option value="autre">Autre région</option></select></label>
-      <fieldset class="estim__champ estim__gammes"><legend>Gamme</legend><label class="estim__radio"><input type="radio" name="gamme" value="eco"> Éco</label><label class="estim__radio"><input type="radio" name="gamme" value="standard" checked> Standard</label><label class="estim__radio"><input type="radio" name="gamme" value="haut"> Haut de gamme</label></fieldset>
+      <fieldset class="estim__champ estim__gammes" id="estim-gammes"><legend>Gamme</legend><label class="estim__radio"><input type="radio" name="gamme" value="eco"> Éco</label><label class="estim__radio"><input type="radio" name="gamme" value="standard" checked> Standard</label><label class="estim__radio"><input type="radio" name="gamme" value="haut"> Haut de gamme</label></fieldset>
     </form>
     <section class="estim__resultat" id="estim-resultat" aria-live="polite">
       <p class="estim__chiffre" id="estim-chiffre"></p>
@@ -96,10 +94,11 @@
     var T=D[f.travaux.value], X=T.types.filter(function(x){return x.id===f.type.value;})[0]||T.types[0];
     var g=(f.querySelector('input[name=gamme]:checked')||{}).value, s=parseFloat(f.surface.value), c=$('estim-chiffre'), d=$('estim-detail');
     $('estim-zone').textContent=T.zone_note;
+    $('estim-gammes').style.display=(X.prix&&!X.prix.tous)?'':'none';
     var p=X.prix&&(X.prix[g]||X.prix.tous);
     if(!p){c.textContent='Pas d\u2019estimation pour ce cas';d.textContent=X.note||'La source ne couvre pas ce cas : nous préférons ne pas donner de chiffre.';return;}
     if(!(s>0)){c.textContent='';d.textContent='Indiquez une quantité.';return;}
-    var u=s>1?T.unites:T.unite, nog=X.prix.tous?' La source ne distingue pas de gamme.':'';
+    var u=s>1?T.unites:T.unite, nog='';
     if(p[0]===p[1]){c.textContent='Environ '+eur(arr(p[0]*s));d.textContent='Soit environ '+p[0].toLocaleString('fr-FR')+'\u00a0€ par '+T.unite+', pour '+s+' '+u+'.'+nog;}
     else{c.textContent=eur(arr(p[0]*s))+' à '+eur(arr(p[1]*s));d.textContent='Soit '+p[0].toLocaleString('fr-FR')+' à '+p[1].toLocaleString('fr-FR')+'\u00a0€ par '+T.unite+', pour '+s+' '+u+'.'+nog;}
   }

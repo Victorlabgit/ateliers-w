@@ -5,8 +5,9 @@ guides de prix de fabricants acceptés (La Maison Saint-Gobain) ; un seul simula
 Règles :
 - Chaque fourchette vient d'une source nommée et datée (champ "sources" du travail).
 - Un cas que la source ne couvre pas n'est PAS estimé : prix None + "note".
-- La zone (Paris / IDF / autre) ne change pas le chiffre : aucune source ne donne de prix
-  propre à Paris ; la note de zone (zone_note) le dit sous le résultat.
+- Pas de choix de ville (retiré le 17/12, décision de Victor) : aucune source ne donne de prix
+  propre à Paris ; la note zone_note le dit sous le résultat.
+- Le choix de gamme n'apparaît que si la source distingue des gammes (sinon {"tous": ...}).
 - prix d'un type : {"eco": (min, max), "standard": (...), "haut": (...)} ou {"tous": (min, max)}
   quand la source ne distingue pas de gamme. min == max -> affiché « environ ».
 - Unité : prix par "unite" (m² ou fenêtre), multiplié par la quantité saisie.
@@ -142,7 +143,7 @@ SIMULATEUR = {
     "title": "Prix des travaux au m² : simulateur, Paris et France",
     "description": "Simulez le prix de vos travaux au m² (salle de bain, cuisine, peinture, parquet, électricité, façade, isolation, fenêtres), sources datées affichées.",
     "h1": "Simulateur de prix de travaux au m²",
-    "intro": "<p>Choisissez vos travaux, la surface (ou le nombre de fenêtres), la gamme et votre ville : le simulateur affiche une fourchette de prix tirée de sources publiques et datées, indiquées sous le résultat. Quand une source ne couvre pas un cas, nous ne l'estimons pas.</p>",
+    "intro": "<p>Choisissez vos travaux, la surface (ou le nombre de fenêtres) et, quand la source le permet, la gamme : le simulateur affiche une fourchette de prix tirée de sources publiques et datées, indiquées sous le résultat. Quand une source ne couvre pas un cas, nous ne l'estimons pas.</p>",
     "aides": [("France Rénov' : aides et conseillers publics", "https://france-renov.gouv.fr/"),
               ("ANAH : MaPrimeRénov'", "https://www.anah.gouv.fr/")],
     "faq": [
