@@ -14,6 +14,73 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "reception-des-travaux-comment-emettre-des-reserves",
+        "title": "Réception des travaux : comment émettre des réserves ?",
+        "h1": "Réception des travaux : comment vérifier le chantier et émettre des réserves sur le procès-verbal ?",
+        "description": "Réception des travaux : visite de fin de chantier, procès-verbal, réserves à noter, consignation du solde et garanties qui démarrent. La méthode pas à pas.",
+        "date": "2026-12-17",
+        "category": "Rénovation",
+        "read": 6,
+        "guide": "revetement-de-sol-parquet-stratifie-vinyle-carrelage",
+        "image": "/img/og/reception-des-travaux-comment-emettre-des-reserves.jpg",
+        "answer": """<p>La <strong>réception des travaux</strong> est l'acte par lequel vous acceptez le chantier, avec ou sans réserves, en signant un procès-verbal avec l'entreprise. Tout défaut visible qui n'y est pas noté est considéré comme accepté : faites la visite pièce par pièce, décrivez chaque réserve précisément et fixez par écrit un délai pour la reprendre. La signature fait aussi démarrer les garanties de parfait achèvement (1 an), de bon fonctionnement (2 ans) et décennale (10 ans).</p>""",
+        "body": """<p>Les derniers coups de pinceau sont donnés, les bâches sont pliées : reste une étape que beaucoup de particuliers expédient en dix minutes sur le palier, alors qu'elle conditionne tout ce qui suit. La <strong>réception des travaux</strong> fixe ce que vous acceptez, ce qui reste à reprendre et le point de départ des garanties légales. Nous avons repris la fiche {{lien:Service-Public garanties après réception|« Garanties après la réception des travaux »}} de Service-Public (vérifiée le 25 septembre 2026), la page {{lien:France Rénov' réceptionner travaux|« Bien réceptionner vos travaux »}} de France Rénov' et la page {{lien:ANIL déroulement des travaux|« Déroulement des travaux »}} de l'ANIL, consultées le 17 décembre 2026.</p>
+
+<h2>Qu'est-ce que la réception des travaux ?</h2>
+<p>Service-Public la définit comme l'acte par lequel le maître d'ouvrage, c'est-à-dire vous, accepte les travaux réalisés par les entreprises, avec ou sans réserves. Elle marque officiellement la fin du chantier. France Rénov' précise qu'elle n'est pas obligatoire mais fortement recommandée, et que c'est à ce moment que vous devenez responsable de l'ouvrage réalisé.</p>
+<p>Elle se fait en présence de l'entreprise, et la réception ne peut pas se faire sans vous, insiste l'ANIL. Si plusieurs corps de métier sont intervenus (plombier, électricien, peintre…), vous pouvez organiser une réception unique ou une réception avec chaque entreprise ; l'ANIL note qu'une réception unique facilite la mise en jeu éventuelle des garanties. Si un maître d'œuvre coordonne le chantier, c'est lui qui conduit cette visite.</p>
+
+<h2>Préparer la visite de fin de chantier</h2>
+<p>Avant le rendez-vous, ressortez le devis signé et ses éventuels avenants : la visite consiste d'abord à vérifier que tout ce qui était prévu a été fait, et fait comme prévu. Venez avec de quoi noter et photographier, de la lumière (une lampe révèle les défauts d'une peinture ou d'un enduit), et prévoyez du temps : une visite au pas de course est la meilleure façon d'oublier une réserve. Si vous ne vous sentez pas à l'aise, l'ANIL rappelle que vous pouvez vous faire assister par un professionnel du bâtiment.</p>
+
+<h2>Que vérifier, pièce par pièce ?</h2>
+<p>France Rénov' et l'ANIL recommandent une inspection minutieuse et le test de chaque équipement. Dans un appartement rénové, cela donne par exemple :</p>
+<ul>
+<li><strong>Électricité</strong> : chaque prise, chaque interrupteur, chaque point lumineux, le tableau et ses repérages.</li>
+<li><strong>Plomberie</strong> : faire couler l'eau chaude et froide partout, vérifier l'évacuation, l'absence de fuite sous l'évier et derrière les trappes, les joints de silicone.</li>
+<li><strong>Menuiseries</strong> : ouverture et fermeture des fenêtres et des portes, réglage des quincailleries, état des seuils.</li>
+<li><strong>Chauffage et ventilation</strong> : mise en route, bouches d'extraction en place et dégagées.</li>
+<li><strong>Finitions</strong> : sols (planéité, plinthes, raccords entre revêtements : voir notre <a href="/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html">guide des revêtements de sol</a>), murs et plafonds sous lumière rasante, faïence, angles, joints.</li>
+<li><strong>Propreté</strong> : France Rénov' conseille de vérifier que le logement est débarrassé des déchets du chantier et laissé en bon état.</li>
+</ul>
+<p>Pour tout nouvel appareil (chaudière, chauffe-eau, VMC), demandez qu'on vous en explique le fonctionnement et récupérez les notices.</p>
+
+<h2>Comment rédiger une réserve sur le procès-verbal</h2>
+<p>Le procès-verbal de réception est un écrit daté et signé par vous et par l'entreprise ; chacun en garde un exemplaire. Une réserve utile est <strong>précise</strong> : la pièce, l'endroit, le défaut constaté. « Peinture à reprendre » ne suffit pas ; « chambre 1, mur côté fenêtre : traces de rouleau et manque de couverture sous l'appui » permet à chacun de savoir ce qui est attendu. Joignez des photos datées si possible.</p>
+<p>L'ANIL conseille de fixer par écrit avec l'entreprise le <strong>délai dans lequel les réserves seront levées</strong>. Retenez surtout la règle rappelée par Service-Public : si vous ne signalez pas un désordre visible, il est considéré comme accepté, et vous ne pourrez plus demander sa réparation au titre des garanties. Les défauts qui n'étaient pas visibles le jour de la réception restent, eux, couverts selon leur nature.</p>
+<p>Si le chantier n'est manifestement pas terminé, l'ANIL indique que vous pouvez refuser la réception et la reporter à l'amiable. Si vous devez vous réinstaller avant la réception, prévoyez par écrit que l'entrée dans les lieux ne vaut pas réception.</p>
+
+<h2>Le solde, la retenue de garantie et la levée des réserves</h2>
+<p>Selon l'ANIL, un contrat d'entreprise peut prévoir qu'une part du prix, au plus 5 %, soit consignée jusqu'à la réparation des désordres signalés ; sans clause en ce sens, la consignation du solde suppose l'accord de l'entrepreneur ou une décision du juge. La consignation se fait auprès d'un tiers (Caisse des dépôts, notaire ou autre professionnel présentant une garantie financière). D'après l'{{lien:Légifrance retenue de garantie|article 2 de la loi du 16 juillet 1971}}, les sommes sont libérées un an après la réception, sauf opposition motivée notifiée par lettre recommandée. Notre article sur le <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">devis de travaux</a> explique comment prévoir cette retenue dès la signature.</p>
+<p>Quand les reprises sont faites, constatez-le par écrit (une levée de réserves signée des deux parties), puis réglez le solde et récupérez les factures : France Rénov' rappelle qu'elles servent pour les aides. Si vous aviez déposé une autorisation d'urbanisme, France Rénov' conseille aussi de transmettre une copie du procès-verbal à la mairie.</p>
+
+<h2>Après la réception : les garanties qui démarrent</h2>
+<p>Service-Public détaille trois garanties qui courent à partir de la réception :</p>
+<ol>
+<li>la <strong>garantie de parfait achèvement</strong>, un an : l'entreprise répare tous les désordres notés au procès-verbal et ceux signalés pendant l'année, par lettre recommandée avec avis de réception, en lui fixant un délai ;</li>
+<li>la <strong>garantie de bon fonctionnement</strong>, deux ans : les équipements qu'on peut retirer sans abîmer le bâti, comme un ballon d'eau chaude ;</li>
+<li>la <strong>garantie décennale</strong>, dix ans : les dommages graves qui n'étaient pas décelables à la réception. Voir notre article sur l'<a href="/journal/assurance-decennale-artisan-que-verifier.html">assurance décennale d'un artisan</a>.</li>
+</ol>
+<p>Sans réparation dans le délai fixé, une médiation puis le tribunal judiciaire sont possibles, à condition d'agir avant la fin de la garantie concernée. Rangez ensemble devis, procès-verbal, levée des réserves, factures et attestations : on vous les demandera en cas de sinistre ou lors de la vente.</p>
+<p>À l'atelier, la réception se fait avec vous, pièce par pièce, et chaque réserve est notée puis levée par écrit. Si vous préparez une <a href="/renovation-appartement-paris.html">rénovation d'appartement à Paris</a>, décrivez votre projet dans une <a href="/contact.html">demande de devis</a> : nous vous expliquerons comment se déroulera le chantier, jusqu'à sa réception.</p>""",
+        "faq": [
+            ("La réception des travaux est-elle obligatoire ?",
+             "<p>Non, mais France Rénov' la recommande fortement : c'est l'acte qui marque la fin du chantier, fixe ce que vous acceptez et fait démarrer les garanties légales. Sans procès-verbal écrit, il est plus difficile de prouver la date de réception et les défauts signalés.</p>"),
+            ("Que se passe-t-il si j'oublie une réserve à la réception ?",
+             "<p>Selon Service-Public, un désordre visible non signalé est considéré comme accepté et ne peut plus être réparé au titre des garanties. Un défaut qui n'était pas visible le jour de la réception reste couvert : signalez-le à l'entreprise par lettre recommandée avec avis de réception pendant l'année de parfait achèvement.</p>"),
+            ("Peut-on retenir une partie du paiement en cas de réserves ?",
+             "<p>Oui, si le contrat le prévoit : l'ANIL indique qu'au plus 5 % du montant des travaux peuvent être consignés jusqu'à la levée des réserves, auprès d'un tiers. Sans clause, il faut l'accord de l'entreprise ou une décision du juge.</p>"),
+            ("Peut-on refuser la réception des travaux ?",
+             "<p>Oui, si les travaux prévus au devis ne sont pas exécutés ou si les défauts sont tels que le chantier peut être considéré comme inachevé, selon l'ANIL. La réception est alors reportée à l'amiable, ou le juge peut être saisi pour obtenir l'achèvement.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Garanties après la réception des travaux (vérifié le 25 septembre 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2958"),
+            ("France Rénov' — Bien réceptionner vos travaux (consulté le 17 décembre 2026)", "https://france-renov.gouv.fr/receptionner-travaux"),
+            ("ANIL — Déroulement des travaux (consulté le 17 décembre 2026)", "https://www.anil.org/votre-projet/vous-achetez-vous-construisez/deroulement-des-travaux/"),
+            ("Légifrance — Loi n° 71-584 du 16 juillet 1971, article 2 (retenues de garantie)", "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006474230"),
+        ],
+    },
+    {
         "slug": "ravalement-facade-obligatoire-paris",
         "title": "Ravalement de façade à Paris : est-il obligatoire ?",
         "h1": "Ravalement de façade à Paris : est-il obligatoire, et comment se déroule-t-il en copropriété ?",

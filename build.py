@@ -160,6 +160,9 @@ LINKS = {
     "ADEME eau chaude renouvelable": {"url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/production-eau-chaude-avec-energies-renouvelables", "aff": False},
     "ADEME infographie chauffe-eau": {"url": "https://librairie.ademe.fr/cadic/7227/infographie-chauffe-eau-eviter-surconsommations.pdf", "aff": False},
     "Saint-Gobain chauffe-eau électrique": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/plomberie-sanitaire/choix-chauffe-eau-electrique", "aff": False},
+    "France Rénov' réceptionner travaux": {"url": "https://france-renov.gouv.fr/receptionner-travaux", "aff": False},
+    "ANIL déroulement des travaux": {"url": "https://www.anil.org/votre-projet/vous-achetez-vous-construisez/deroulement-des-travaux/", "aff": False},
+    "Légifrance retenue de garantie": {"url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006474230", "aff": False},
 }
 
 TODAY = date.today().isoformat()
