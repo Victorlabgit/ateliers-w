@@ -395,3 +395,17 @@ select{width:100%;font:inherit;padding:.75rem;border:1px solid #999;background:#
 .devis-flottant:hover{opacity:.9}
 @media (max-width:640px){.devis-flottant{left:1rem;right:1rem;text-align:center}body{padding-bottom:4.5rem}}
 @media print{.devis-flottant{display:none}}
+
+/* estimateurs */
+.estim{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.5rem;margin:2rem 0;padding:1.5rem;background:var(--sable);border:1px solid var(--trait)}
+.estim__champ{display:flex;flex-direction:column;gap:.4rem;font-weight:600;font-size:.95rem;border:0;padding:0;margin:0}
+.estim__champ select,.estim__champ input[type=number]{font:inherit;font-weight:400;padding:.6rem .7rem;border:1px solid #bdb8ad;background:#fff}
+.estim__champ legend{padding:0;margin-bottom:.4rem}
+.estim__radio{font-weight:400;margin-right:1rem;white-space:nowrap}
+.estim__resultat{padding:1.5rem;border:2px solid #222521;margin-bottom:2.5rem}
+.estim__resultat p.estim__chiffre{color:#222521;line-height:1.2;font-family:var(--serif);font-size:2rem;margin:0 0 .3rem}
+.estim__detail{color:var(--gris);margin:0 0 1rem}
+.estim__avertissement{background:var(--sable);padding:.7rem .9rem;margin:0 0 1.2rem}
+.estim__sources{margin-top:1.5rem;font-size:.88rem;color:var(--gris)}
+.estim__sources ul{padding-left:1.2rem}
+@media (max-width:640px){.estim{grid-template-columns:1fr}}
