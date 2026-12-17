@@ -409,3 +409,5 @@ select{width:100%;font:inherit;padding:.75rem;border:1px solid #999;background:#
 .estim__sources{margin-top:1.5rem;font-size:.88rem;color:var(--gris)}
 .estim__sources ul{padding-left:1.2rem}
 @media (max-width:640px){.estim{grid-template-columns:1fr}}
+.estim__gammes{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:center}
+.estim__gammes legend{width:100%}

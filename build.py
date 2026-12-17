@@ -24,7 +24,7 @@ from urllib.parse import quote_plus
 from content import GUIDES
 from blog import POSTS
 from services import SERVICES
-from estimateurs import ESTIMATEURS
+from estimateurs import TRAVAUX, SIMULATEUR, ANCIENNES
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "docs")
@@ -791,8 +791,8 @@ def build_guides():
         related = [p for p in POSTS if p.get("guide") == g["slug"]]
         rel = ("<section class='lies'><h2>À lire aussi</h2><ul>" + "".join(
             f'<li><a href="/journal/{p["slug"]}.html">{esc(p["h1"])}</a></li>' for p in related) + "</ul></section>") if related else ""
-        estims = [e for e in ESTIMATEURS if g["slug"] in e.get("guides", [])]
-        rel = "".join(f'<aside class="encart-guide"><span>Estimateur de prix</span><a href="/estimateurs/{e["slug"]}.html">{esc(e["h1"])} →</a></aside>' for e in estims) + rel
+        estims = [t for t in TRAVAUX if g["slug"] in t.get("guides", [])]
+        rel = "".join(f'<aside class="encart-guide"><span>Simulateur de prix</span><a href="/estimateurs/?t={t["id"]}">Estimer le prix : {esc(t["label"].lower())} →</a></aside>' for t in estims) + rel
         body = f"""
 {bandeau(esc(g['h1']), [("Accueil", "/"), ("Guides", "/guides/")], g.get("image", "/img/service-renovation.jpg"), "Guide comparatif", f"Mis à jour le {fr_date(g.get('updated', g['date']))} · {g['read']} min de lecture")}
 <main class="section page-texte">
@@ -846,85 +846,98 @@ GAMMES = [("eco", "Éco"), ("standard", "Standard"), ("haut", "Haut de gamme")]
 
 
 def build_estimateurs():
-    for e in ESTIMATEURS:
-        path = f"/estimateurs/{e['slug']}.html"
-        data = {"unite": e["unite"], "unites": e.get("unite_pluriel", e["unite"]), "zone_notes": e.get("zone_notes", {}), "type_notes": e.get("type_notes", {}),
-                "types": {t["id"]: t["prix"] for t in e["types"]}}
-        types = "".join(f'<option value="{t["id"]}">{esc(t["label"])}</option>' for t in e["types"])
-        zones = "".join(f'<option value="{z}">{esc(l)}</option>' for z, l in ZONES)
-        gammes = "".join(
-            f'<label class="estim__radio"><input type="radio" name="gamme" value="{g}"{" checked" if g == "standard" else ""}> {l}</label>'
-            for g, l in GAMMES)
-        src = "".join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(t)}</a></li>' for t, u in e["sources"])
-        aides = " · ".join(f'<a href="{esc(u)}" rel="noopener" target="_blank">{esc(t)}</a>' for t, u in e["aides"])
-        guides = [g for g in GUIDES if g["slug"] in e.get("guides", [])]
-        lies = ("<section class='lies'><h2>Pour choisir avant de chiffrer</h2><ul>" + "".join(
-            f'<li><a href="/guides/{g["slug"]}.html">{esc(g["h1"])}</a></li>' for g in guides) + "</ul></section>") if guides else ""
-        body = f"""
-{bandeau(esc(e['h1']), [("Accueil", "/"), ("Estimateurs", "/estimateurs/")], "/img/service-renovation.jpg", e.get("kicker", "Estimateur"), f"Chiffres mis à jour le {fr_date(e['maj'])}")}
+    S = SIMULATEUR
+    path = S["path"]
+    data = {t["id"]: {
+        "unite": t["unite"], "unites": t.get("unites", t["unite"]), "quantite": t["quantite"], "defaut": t["defaut"],
+        "zone_note": t["zone_note"], "methode": t["methode"],
+        "sources": [[a, u] for a, u in t["sources"]],
+        "guides": [[g["slug"], g["h1"]] for g in GUIDES if g["slug"] in t.get("guides", [])],
+        "types": [{"id": x["id"], "label": x["label"], "prix": x["prix"], "note": x.get("note", "")} for x in t["types"]],
+    } for t in TRAVAUX}
+    travaux = "".join(f'<option value="{t["id"]}">{esc(t["label"])}</option>' for t in TRAVAUX)
+    zones = "".join(f'<option value="{z}">{esc(l)}</option>' for z, l in ZONES)
+    gammes = "".join(
+        f'<label class="estim__radio"><input type="radio" name="gamme" value="{g}"{" checked" if g == "standard" else ""}> {l}</label>'
+        for g, l in GAMMES)
+    aides = " · ".join(f'<a href="{esc(u)}" rel="noopener" target="_blank">{esc(t)}</a>' for t, u in S["aides"])
+    body = f"""
+{bandeau(esc(S['h1']), [("Accueil", "/"), ("Simulateur de prix", "")], "/img/service-renovation.jpg", "Avant de demander un devis", f"Chiffres mis à jour le {fr_date(S['maj'])}")}
 <main class="section page-texte">
   <article class="wrap texte">
-    {e['intro']}
+    {S['intro']}
     <form class="estim" id="estim" onsubmit="return false">
-      <label class="estim__champ">Type de travaux
-        <select name="type">{types}</select></label>
-      <label class="estim__champ">{esc(e['surface_label'])}
-        <input type="number" name="surface" min="1" max="2000" step="1" value="{e['surface_defaut']}" inputmode="numeric"></label>
-      <fieldset class="estim__champ"><legend>Gamme</legend>{gammes}</fieldset>
+      <label class="estim__champ">Travaux
+        <select name="travaux">{travaux}</select></label>
+      <label class="estim__champ">Précision
+        <select name="type"></select></label>
+      <label class="estim__champ"><span id="estim-qlabel">Surface (m²)</span>
+        <input type="number" name="surface" min="1" max="2000" step="1" value="20" inputmode="numeric"></label>
       <label class="estim__champ">Ville
         <select name="zone">{zones}</select></label>
+      <fieldset class="estim__champ estim__gammes"><legend>Gamme</legend>{gammes}</fieldset>
     </form>
     <section class="estim__resultat" id="estim-resultat" aria-live="polite">
       <p class="estim__chiffre" id="estim-chiffre"></p>
       <p class="estim__detail" id="estim-detail"></p>
+      <p class="estim__detail" id="estim-zone"></p>
       <p class="estim__avertissement"><strong>Estimation indicative.</strong> Seul un devis établi après visite du chantier fait foi.</p>
       <a class="btn" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="estimateur">Demandez un devis précis</a>
       <div class="estim__sources">
-        <p><strong>Comment c'est calculé.</strong> {e['methode']}</p>
-        <p><strong>Sources</strong> (chiffres mis à jour le {fr_date(e['maj'])}) :</p>
-        <ul>{src}</ul>
+        <p><strong>Comment c'est calculé.</strong> <span id="estim-methode"></span></p>
+        <p><strong>Sources</strong> (consultées le {fr_date(S['maj'])}) :</p>
+        <ul id="estim-sources"></ul>
         <p><strong>Aides publiques :</strong> {aides}</p>
+        <p id="estim-guides"></p>
       </div>
     </section>
-    {faq_html(e['faq'])}
-    {lies}
+    {faq_html(S['faq'])}
   </article>
 </main>
 <script>
 (function(){{
   var D={json.dumps(data, ensure_ascii=False)};
-  var f=document.getElementById('estim'), c=document.getElementById('estim-chiffre'), d=document.getElementById('estim-detail');
-  var eur=function(n){{return Math.round(n).toLocaleString('fr-FR')+'\u00a0€';}};
+  var f=document.getElementById('estim'), $=function(i){{return document.getElementById(i);}};
+  var eur=function(n){{return Math.round(n).toLocaleString('fr-FR')+'\\u00a0€';}};
   var arr=function(n){{return n<1000?Math.round(n/10)*10:Math.round(n/100)*100;}};
-  function maj(){{
-    var t=f.type.value, z=f.zone.value, g=(f.querySelector('input[name=gamme]:checked')||{{}}).value, s=parseFloat(f.surface.value);
-    var pz=D.types[t][z];
-    if(!pz||!pz[g]){{c.textContent='Pas d\u2019estimation pour ce cas';d.textContent=(pz?null:D.type_notes[t])||D.zone_notes[z]||'La source publique ne couvre pas ce cas : nous préférons ne pas donner de chiffre.';return;}}
-    var p=pz[g];
-    if(!(s>0)){{c.textContent='';d.textContent='Indiquez une quantité.';return;}}
-    c.textContent=eur(arr(p[0]*s))+' à '+eur(arr(p[1]*s))+' TTC';
-    d.textContent='Soit '+p[0].toLocaleString('fr-FR')+' à '+p[1].toLocaleString('fr-FR')+'\\u00a0€ TTC par '+D.unite+', pour '+s+' '+(s>1?D.unites:D.unite)+', fourniture et pose, avant aides.';
+  var esc=function(x){{var e=document.createElement('span');e.textContent=x;return e.innerHTML;}};
+  function travaux(keepQ){{
+    var T=D[f.travaux.value];
+    f.type.innerHTML=T.types.map(function(x){{return '<option value="'+x.id+'">'+esc(x.label)+'</option>';}}).join('');
+    $('estim-qlabel').textContent=T.quantite;
+    if(!keepQ) f.surface.value=T.defaut;
+    $('estim-methode').innerHTML=T.methode;
+    $('estim-sources').innerHTML=T.sources.map(function(s){{return '<li><a href="'+s[1]+'" rel="noopener" target="_blank">'+esc(s[0])+'</a></li>';}}).join('');
+    $('estim-guides').innerHTML=T.guides.length?'<strong>Pour bien choisir :</strong> '+T.guides.map(function(g){{return '<a href="/guides/'+g[0]+'.html">'+esc(g[1])+'</a>';}}).join(' · '):'';
   }}
-  f.addEventListener('input',maj); f.addEventListener('change',maj); maj();
+  function maj(){{
+    var T=D[f.travaux.value], X=T.types.filter(function(x){{return x.id===f.type.value;}})[0]||T.types[0];
+    var g=(f.querySelector('input[name=gamme]:checked')||{{}}).value, s=parseFloat(f.surface.value), c=$('estim-chiffre'), d=$('estim-detail');
+    $('estim-zone').textContent=T.zone_note;
+    var p=X.prix&&(X.prix[g]||X.prix.tous);
+    if(!p){{c.textContent='Pas d\\u2019estimation pour ce cas';d.textContent=X.note||'La source ne couvre pas ce cas : nous préférons ne pas donner de chiffre.';return;}}
+    if(!(s>0)){{c.textContent='';d.textContent='Indiquez une quantité.';return;}}
+    var u=s>1?T.unites:T.unite, nog=X.prix.tous?' La source ne distingue pas de gamme.':'';
+    if(p[0]===p[1]){{c.textContent='Environ '+eur(arr(p[0]*s));d.textContent='Soit environ '+p[0].toLocaleString('fr-FR')+'\\u00a0€ par '+T.unite+', pour '+s+' '+u+'.'+nog;}}
+    else{{c.textContent=eur(arr(p[0]*s))+' à '+eur(arr(p[1]*s));d.textContent='Soit '+p[0].toLocaleString('fr-FR')+' à '+p[1].toLocaleString('fr-FR')+'\\u00a0€ par '+T.unite+', pour '+s+' '+u+'.'+nog;}}
+  }}
+  var q=new URLSearchParams(location.search).get('t'); if(q&&D[q]) f.travaux.value=q;
+  travaux(false); maj();
+  f.travaux.addEventListener('change',function(){{travaux(false);maj();}});
+  f.addEventListener('input',maj); f.addEventListener('change',maj);
 }})();
 </script>"""
-        ld = [breadcrumb([("Accueil", "/"), ("Estimateurs", "/estimateurs/"), (e["h1"], path)]), faq_jsonld(e["faq"])]
-        page(path, e["title"], e["description"], body, ld, lastmod=e["maj"], priority="0.7", hero=True)
-
-    cartes = "".join(
-        f'<a class="carte" href="/estimateurs/{e["slug"]}.html"><span class="carte__cat">{esc(e.get("kicker", "Estimateur"))}</span>'
-        f'<h2>{esc(e["h1"])}</h2><p>{esc(e["description"])}</p></a>' for e in ESTIMATEURS)
-    body = f"""
-{bandeau("Estimateurs de prix de travaux", [("Accueil", "/"), ("Estimateurs", "")], "/img/service-renovation.jpg", "Avant de demander un devis")}
-<main class="section page-texte">
-  <div class="wrap">
-    <p class="chapeau">Des fourchettes de prix calculées uniquement à partir de sources publiques et datées, affichées sous chaque résultat. Quand une source ne couvre pas un cas, nous ne l'estimons pas. Estimations indicatives : seul un devis après visite fait foi.</p>
-    <div class="cartes">{cartes}</div>
-  </div>
-</main>"""
-    page("/estimateurs/", f"Estimateurs de prix de travaux | {BRAND}",
-         "Estimez le prix de vos travaux (isolation des combles, fenêtres, isolation par l'extérieur) à partir de sources publiques datées. Estimations indicatives.",
-         body, [breadcrumb([("Accueil", "/"), ("Estimateurs", "/estimateurs/")])], priority="0.6", hero=True)
+    ld = [breadcrumb([("Accueil", "/"), ("Simulateur de prix", path)]), faq_jsonld(S["faq"])]
+    page(path, S["title"], S["description"], body, ld, lastmod=S["maj"], priority="0.8", hero=True)
+    # anciennes pages séparées : redirection vers le simulateur, travaux présélectionné (hors sitemap)
+    for slug, tid in ANCIENNES.items():
+        cible = f"/estimateurs/?t={tid}"
+        write(f"/estimateurs/{slug}.html", f"""<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Simulateur de prix de travaux | {BRAND}</title>
+<meta name="robots" content="noindex, follow"><link rel="canonical" href="{SITE}/estimateurs/">
+<meta http-equiv="refresh" content="0; url={cible}"></head>
+<body><p><a href="{cible}">Le simulateur de prix de travaux</a></p></body></html>
+""")
 
 
 # ---------------------------------------------------------------- journal
@@ -1002,7 +1015,7 @@ def build_404():
 
 
 def main():
-    slugs = [e["slug"] for e in ESTIMATEURS] + [g["slug"] for g in GUIDES] + [p["slug"] for p in POSTS] + [s["slug"] for s in SERVICES]
+    slugs = [g["slug"] for g in GUIDES] + [p["slug"] for p in POSTS] + [s["slug"] for s in SERVICES]
     assert len(slugs) == len(set(slugs)), "slug en double"
     for p in POSTS:
         assert not p.get("guide") or p["guide"] in {g["slug"] for g in GUIDES}, f"guide inconnu : {p['guide']}"
