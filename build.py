@@ -168,6 +168,8 @@ LINKS = {
     "Paris signaler nuisances sonores": {"url": "https://www.paris.fr/pages/nuisances-sonores-qui-faut-il-alerter-8198", "aff": False},
     "Service-Public bruits de voisinage": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F612", "aff": False},
     "Service-Public bruits de chantier": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31117", "aff": False},
+    "Saint-Gobain cloisons intérieures": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/amenagement-interieur/cloisons-interieures-de-distribution-comment-faire-le-bon-choix", "aff": False},
+    "Amazon chevilles plaque de plâtre": {"amazon": "chevilles métalliques à expansion plaque de plâtre"},
 }
 
 TODAY = date.today().isoformat()

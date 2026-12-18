@@ -12,6 +12,102 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "cloison-interieure-plaque-de-platre-carreau-brique-ou-verriere",
+        "title": "Cloison : plaque de plâtre, carreau, brique ou verrière ?",
+        "h1": "Cloison intérieure : plaque de plâtre, carreau de plâtre, béton cellulaire, brique ou verrière ?",
+        "description": "Cloison intérieure en plaque de plâtre, carreau de plâtre, béton cellulaire, brique ou verrière : atouts, limites et bon usage dans un appartement parisien.",
+        "date": "2026-12-18",
+        "read": 7,
+        "image": "/img/og/cloison-interieure-plaque-de-platre-carreau-brique-ou-verriere.jpg",
+        "intro": """<p>Créer une chambre dans un grand séjour, fermer une cuisine, isoler un bureau, dessiner une salle d'eau : presque toute rénovation d'appartement passe par une <strong>cloison intérieure</strong>. Elle ne porte pas l'immeuble, mais elle engage le confort pour longtemps : le bruit entre les pièces, la lumière, ce qu'on pourra y accrocher, et le poids qu'elle ajoute sur un plancher ancien.</p>
+<p>Nous comparons ci-dessous cinq solutions, d'après le guide {{lien:Saint-Gobain cloisons intérieures|« Cloisons intérieures de distribution : comment faire le bon choix »}} de La Maison Saint-Gobain (mis à jour le 7 mai 2025) et la page de l'ADEME {{lien:ADEME bruit|« Isolation phonique : réduire les nuisances sonores »}} (publiée le 20 novembre 2025), consultés le 18 décembre 2026. La Maison Saint-Gobain est un fabricant, qui met en avant ses propres produits : nous n'en retenons que les caractéristiques générales des matériaux. Aucun prix ici : le coût dépend de la surface, de la hauteur, des portes et des réseaux à passer. Pour un ordre de grandeur de vos travaux, voir notre <a href="/estimateurs/">simulateur de prix</a>.</p>""",
+        "verdict": """<ul>
+<li><strong>Le choix le plus polyvalent en appartement :</strong> la cloison en plaques de plâtre sur ossature métallique, légère, rapide à poser et déclinable (hydrofuge, acoustique, haute dureté).</li>
+<li><strong>Pour une cloison massive et résistante, si le plancher le permet :</strong> le carreau de plâtre, à éviter en version pleine sur un plancher bois d'étage.</li>
+<li><strong>Pour une pièce humide, quand on trouve l'artisan :</strong> le béton cellulaire, léger et naturellement hydrofuge.</li>
+<li><strong>Pour la robustesse avant tout :</strong> la brique de terre cuite, lourde et peu isolante au bruit.</li>
+<li><strong>Pour séparer sans perdre la lumière :</strong> la verrière, à réserver aux pièces où le calme n'est pas la priorité.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "plaque-de-platre",
+                "name": "Plaques de plâtre sur ossature métallique",
+                "best_for": "La plupart des cloisons d'un appartement, y compris sur plancher ancien",
+                "watch": "Qualité de la pose et fixation des charges lourdes",
+                "body": """<p>C'est la cloison dite « sèche » : une ossature métallique, sur laquelle on visse des plaques de plâtre, avec une laine minérale entre les deux parements. La Maison Saint-Gobain la décrit comme plus simple et plus rapide à mettre en place qu'une cloison maçonnée, et moins salissante pour le chantier ; la plaque de plâtre est le matériau le plus utilisé pour ce type de cloison.</p>
+<p>Son atout est de s'adapter au besoin par le choix de la plaque : hydrofuge pour une salle d'eau (parement vert), acoustique, haute dureté contre les chocs, résistante au feu. Côté bruit, le fabricant parle d'une isolation acoustique correcte « à condition que la pose soit parfaite » et conseille un sandwich plaque rigide, isolant souple, plaque rigide, idéalement avec deux plaques d'épaisseurs différentes. C'est le principe masse-ressort-masse que décrit l'ADEME pour les parois doubles : deux parements séparés par un isolant souple (laine minérale, laine de bois, laine de chanvre).</p>
+<p>Sa légèreté en fait la solution naturelle sur les planchers bois des immeubles anciens. En contrepartie, une plaque standard ne porte pas n'importe quoi : meubles hauts de cuisine, écran ou bibliothèque demandent des plaques très haute dureté, que le fabricant présente comme la solution la plus performante pour les charges lourdes, ou des renforts prévus dans l'ossature avant la fermeture de la cloison.</p>""",
+                "pros": ["Légère, adaptée aux planchers anciens", "Pose rapide et chantier propre", "Plaques spécialisées : hydrofuge, acoustique, haute dureté", "Passage facile des gaines dans l'ossature"],
+                "cons": ["Performance acoustique très dépendante de la pose", "Charges lourdes à anticiper (plaque adaptée ou renforts)", "Sonne creux si elle est montée sans isolant"],
+            },
+            {
+                "id": "carreau-de-platre",
+                "name": "Carreaux de plâtre",
+                "best_for": "Une cloison massive et résistante aux chocs, sur un support solide",
+                "watch": "Poids, surtout en carreau plein",
+                "body": """<p>Matériau traditionnel des cloisons maçonnées, le carreau de plâtre se monte à la colle. La Maison Saint-Gobain lui reconnaît une pose facile, une bonne résistance au feu et aux chocs, et la possibilité de monter des cloisons de grande hauteur : un atout sous les plafonds hauts des immeubles anciens, où une cloison en plaques demande une ossature et des parements renforcés au-delà de trois mètres. Il existe en trois épaisseurs (5, 7 et 10 cm), en version hydrofuge et haute dureté.</p>
+<p>Deux familles : le carreau <strong>plein</strong>, le plus résistant et le plus isolant au bruit, mais le plus lourd, que le fabricant déconseille sur un plancher bois d'étage ; le carreau <strong>alvéolaire</strong>, plus léger, moins résistant mécaniquement. Les performances acoustiques restent « moyennes » selon le même guide, qui considère les cloisons maçonnées comme une base correcte à partir de 7 cm d'épaisseur. Dans un immeuble parisien à planchers bois, la question du poids doit être tranchée avant tout le reste.</p>""",
+                "pros": ["Résistant aux chocs et au feu", "Permet les grandes hauteurs", "Supporte les charges lourdes, surtout en carreau plein", "Existe en hydrofuge"],
+                "cons": ["Lourd : sol suffisamment solide indispensable", "Carreau plein déconseillé sur plancher bois d'étage", "Acoustique moyenne", "Chantier plus long et plus salissant qu'une cloison sèche"],
+            },
+            {
+                "id": "beton-cellulaire",
+                "name": "Carreaux de béton cellulaire",
+                "best_for": "Une salle d'eau ou une cuisine, quand un artisan maîtrise le matériau",
+                "watch": "Peu d'artisans le posent",
+                "body": """<p>Le carreau de béton cellulaire est décrit par La Maison Saint-Gobain comme léger et solide, naturellement hydrofuge, ininflammable et performant sur le plan acoustique. Il existe en 7 et 10 cm d'épaisseur pour les cloisons et convient aux pièces sèches comme aux pièces humides.</p>
+<p>Sur le papier, c'est un excellent compromis entre la légèreté d'une cloison sèche et la solidité d'une cloison maçonnée. Sa limite est pratique : le même guide note que le matériau reste peu répandu en France, avec peu d'artisans pour le mettre en œuvre, et que son prix freine encore son usage. Comme toute cloison maçonnée, sa pose est plus longue que celle d'une cloison en plaques.</p>""",
+                "pros": ["Léger pour une cloison maçonnée", "Naturellement hydrofuge et ininflammable", "Bon comportement acoustique selon le fabricant"],
+                "cons": ["Matériau peu répandu, peu d'artisans formés", "Pose plus longue qu'une cloison sèche", "Prix cité comme un frein par le même guide"],
+            },
+            {
+                "id": "brique-terre-cuite",
+                "name": "Briques de terre cuite",
+                "best_for": "Une cloison robuste, dans une pièce humide, sur un plancher qui supporte le poids",
+                "watch": "Poids et faible isolation au bruit",
+                "body": """<p>La cloison en briques creuses de terre cuite est la plus traditionnelle : on en trouve dans beaucoup d'immeubles anciens. La Maison Saint-Gobain la décrit comme assez lourde, difficile à installer, ce qui pèse sur la main-d'œuvre, et peu performante en isolation phonique. Son principal avantage est la robustesse.</p>
+<p>Le guide lui reconnaît aussi deux qualités : elle régule l'humidité ambiante et elle est naturellement hydrofuge, ce qui la rend adaptée aux pièces humides. Épaisseurs de 5 à 10 cm. En rénovation d'appartement, elle se justifie surtout pour prolonger ou réparer une cloison existante du même type ; pour une cloison neuve, une solution plus légère offre en général un meilleur confort acoustique.</p>""",
+                "pros": ["Très robuste", "Naturellement hydrofuge, régule l'humidité", "Cohérente avec les cloisons d'origine d'un immeuble ancien"],
+                "cons": ["Lourde", "Pose difficile et longue", "Peu performante contre le bruit"],
+            },
+            {
+                "id": "verriere",
+                "name": "Verrière et cloisons en verre",
+                "best_for": "Séparer une cuisine, une entrée ou un bureau sans assombrir",
+                "watch": "Bruit, intimité, entretien",
+                "body": """<p>Une structure en acier ou en aluminium, des panneaux de verre : la verrière sépare deux espaces sans arrêter la lumière. La Maison Saint-Gobain la situe surtout dans les pièces à vivre, par exemple entre un salon et une cuisine. Fermée par une porte, elle retient aussi une partie des odeurs de cuisson. Dans un appartement traversant ou une pièce en second jour, elle évite ce que le guide appelle le risque d'une cloison mal placée : assombrir le logement et casser le volume.</p>
+<p>Elle se pose souvent sur une allège, un muret bas réalisé avec l'un des matériaux précédents. Le verre peut être transparent, dépoli, texturé ou teinté selon l'intimité voulue. Le guide cite aussi le pavé de verre, hydrofuge, utilisable en salle de bains, et le claustra en bois, ajouré, qui laisse passer la lumière sans fermer la pièce.</p>
+<p>Ses limites : l'ADEME rappelle que l'isolation d'une paroi simple dépend de sa masse et de son étanchéité à l'air ; une verrière légère, avec une porte ou un ouvrant, n'est donc pas la solution pour isoler une chambre du bruit du séjour.</p>""",
+                "pros": ["Laisse passer la lumière", "Agrandit visuellement l'espace", "Limite les odeurs de cuisson quand elle est fermée"],
+                "cons": ["Faible protection contre le bruit", "Intimité réduite (sauf verre dépoli ou texturé)", "Fabrication sur mesure, vitrages à entretenir"],
+            },
+        ],
+        "how_to_choose": """<p>Trois questions, dans cet ordre, permettent de trancher.</p>
+<ol>
+<li><strong>Que supporte le plancher ?</strong> Dans un immeuble ancien à planchers bois, les solutions lourdes (carreau de plâtre plein, brique) sont à écarter ou à faire valider ; la cloison en plaques de plâtre est le choix prudent. Vérifiez aussi que le mur à déplacer ou à ouvrir n'est pas porteur : la cloison ne fait pas partie de la structure, un mur porteur si, et y toucher demande une étude et l'accord de la copropriété (voir <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">Travaux en copropriété : faut-il une autorisation ?</a>).</li>
+<li><strong>Quelles pièces sépare-t-elle ?</strong> Entre une chambre et un séjour, la priorité est le bruit : cloison en plaques avec isolant, plaques acoustiques, et une porte à la hauteur, car l'ADEME rappelle que l'étanchéité à l'air d'une paroi compte autant que sa masse. Pour une salle d'eau, des matériaux hydrofuges. Entre une cuisine et un séjour, la lumière et les odeurs : la verrière.</li>
+<li><strong>Qu'allez-vous y fixer ?</strong> Meubles hauts, lavabo suspendu, écran : dites-le avant la pose, pour choisir une plaque haute dureté, une cloison maçonnée ou des renforts. Après coup, il reste les {{lien:Amazon chevilles plaque de plâtre|chevilles métalliques à expansion pour plaque de plâtre}}, adaptées aux charges courantes.</li>
+</ol>
+<p>Pensez enfin aux réseaux (électricité, eau, ventilation) qui passent dans la cloison, et à la finition : une cloison neuve se peint ou se carrelle comme un mur, voir notre <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">guide des finitions de peinture</a>. Si la nouvelle pièce n'a pas de fenêtre, la ventilation doit être revue : voir notre <a href="/guides/vmc-simple-flux-hygroreglable-ou-double-flux.html">guide des VMC</a>.</p>""",
+        "faq": [
+            ("Quelle cloison choisir pour bien isoler du bruit entre deux pièces ?",
+             "<p>Une cloison double sur le principe masse-ressort-masse décrit par l'ADEME : deux parements séparés par un isolant souple. En pratique, des plaques de plâtre sur ossature avec une laine minérale, idéalement des plaques acoustiques ou d'épaisseurs différentes selon La Maison Saint-Gobain. La porte et les jonctions comptent autant que la cloison.</p>"),
+            ("Peut-on monter une cloison en carreaux de plâtre sur un plancher bois ?",
+             "<p>Le carreau de plâtre est lourd et demande un sol suffisamment solide. La Maison Saint-Gobain déconseille le carreau plein sur un plancher bois d'étage. Dans un immeuble ancien, une cloison légère en plaques de plâtre sur ossature est le choix le plus sûr ; en cas de doute, faites vérifier le plancher.</p>"),
+            ("Quelle cloison pour une salle de bains ?",
+             "<p>Des matériaux hydrofuges : plaque de plâtre hydrofuge (parement vert), carreau de plâtre hydrofuge, ou matériaux naturellement résistants à l'eau comme le béton cellulaire et la terre cuite, plus longs à mettre en œuvre selon La Maison Saint-Gobain. Voir aussi notre <a href='/guides/douche-italienne-ou-receveur-extra-plat.html'>guide douche à l'italienne ou receveur</a>.</p>"),
+            ("Faut-il une autorisation pour créer ou supprimer une cloison ?",
+             "<p>Une cloison ne fait pas partie de la structure de l'immeuble : la déplacer relève en principe de vos parties privatives. Il en va autrement si le mur est porteur ou si les travaux touchent aux parties communes (canalisations, conduits, planchers) : l'accord de la copropriété est alors nécessaire. Vérifiez le règlement de copropriété avant de commencer.</p>"),
+            ("Une verrière isole-t-elle du bruit et des odeurs ?",
+             "<p>Fermée par une porte, elle limite les odeurs de cuisson. Contre le bruit, sa protection reste faible : l'isolation d'une paroi simple dépend de sa masse et de son étanchéité à l'air, rappelle l'ADEME. Pour une chambre ou un bureau où le calme compte, préférez une cloison pleine avec isolant.</p>"),
+        ],
+        "sources": [
+            ("La Maison Saint-Gobain — Cloisons intérieures de distribution : comment faire le bon choix (mis à jour le 7 mai 2025)", "https://www.lamaisonsaintgobain.fr/guides-travaux/amenagement-interieur/cloisons-interieures-de-distribution-comment-faire-le-bon-choix"),
+            ("ADEME — Isolation phonique : réduire les nuisances sonores (20 novembre 2025)", "https://agirpourlatransition.ademe.fr/particuliers/proteger-sante/proteger-bruit/isolation-phonique-reduire-nuisances-sonores"),
+        ],
+        "cta": "Vous voulez créer une pièce, ouvrir ou fermer une cuisine dans un appartement à Paris ? Nous regardons le plancher, les réseaux et la lumière, puis vous proposons la cloison adaptée dans un devis détaillé.",
+    },
+    {
         "slug": "chauffe-eau-electrique-instantane-ou-thermodynamique",
         "title": "Chauffe-eau : électrique, instantané ou thermodynamique ?",
         "h1": "Chauffe-eau électrique, instantané ou thermodynamique : lequel choisir pour un appartement ?",
