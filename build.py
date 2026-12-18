@@ -164,6 +164,10 @@ LINKS = {
     "France Rénov' réceptionner travaux": {"url": "https://france-renov.gouv.fr/receptionner-travaux", "aff": False},
     "ANIL déroulement des travaux": {"url": "https://www.anil.org/votre-projet/vous-achetez-vous-construisez/deroulement-des-travaux/", "aff": False},
     "Légifrance retenue de garantie": {"url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006474230", "aff": False},
+    "Paris arrêté bruits de voisinage 2017": {"url": "https://cdn.paris.fr/paris/2020/01/31/5ff5e7e00454eae2e5174aa15b0dcde5.pdf", "aff": False},
+    "Paris signaler nuisances sonores": {"url": "https://www.paris.fr/pages/nuisances-sonores-qui-faut-il-alerter-8198", "aff": False},
+    "Service-Public bruits de voisinage": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F612", "aff": False},
+    "Service-Public bruits de chantier": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31117", "aff": False},
 }
 
 TODAY = date.today().isoformat()

@@ -14,6 +14,70 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "travaux-bruyants-paris-quels-horaires",
+        "title": "Travaux bruyants à Paris : quels horaires respecter ?",
+        "h1": "Travaux bruyants à Paris : quels horaires respecter dans un appartement ?",
+        "description": "Travaux bruyants à Paris : horaires autorisés en semaine et le samedi, dimanches et jours fériés interdits, règlement de copropriété, recours et sanctions.",
+        "date": "2026-12-18",
+        "category": "Aides & règles",
+        "read": 5,
+        "guide": None,
+        "image": "/img/og/travaux-bruyants-paris-quels-horaires.jpg",
+        "answer": """<p>À Paris, les <strong>travaux bruyants</strong> qui gênent le voisinage sont interdits avant 7 h et après 22 h en semaine, avant 8 h et après 20 h le samedi, et toute la journée les dimanches et jours fériés, à l'intérieur des immeubles comme sur la voie publique (arrêté municipal du 12 juillet 2017). Le règlement de copropriété peut prévoir des plages plus courtes, et même aux heures permises un bruit excessif par sa durée, sa répétition ou son intensité reste sanctionnable.</p>""",
+        "body": """<p>Perceuse, ponceuse à parquet, démolition d'une cloison : dans un immeuble parisien, tout le monde entend le chantier du voisin. Avant de lancer des <strong>travaux bruyants à Paris</strong>, mieux vaut connaître les horaires à respecter, pour vous comme pour l'entreprise qui intervient chez vous. Nous avons repris l'{{lien:Paris arrêté bruits de voisinage 2017|arrêté municipal du 12 juillet 2017}} relatif aux bruits de voisinage (Bulletin municipal officiel du 18 juillet 2017), la page {{lien:Paris signaler nuisances sonores|« Comment signaler les nuisances sonores ? »}} de la Ville de Paris (mise à jour le 29 avril 2025) et les fiches Service-Public sur les {{lien:Service-Public bruits de voisinage|bruits de voisinage}} (vérifiée le 24 octobre 2025) et les {{lien:Service-Public bruits de chantier|bruits de chantier}} (vérifiée le 26 mai 2026), consultés le 18 décembre 2026.</p>
+
+<h2>Les horaires fixés par l'arrêté parisien</h2>
+<p>Service-Public le rappelle : au niveau national, il n'existe pas de plages horaires précises pour le bruit, en dehors du tapage nocturne entre 22 h et 7 h. Ce sont les arrêtés du maire ou du préfet qui fixent les horaires, commune par commune. À Paris, l'article 2 de l'arrêté du 12 juillet 2017 interdit les travaux bruyants et gênant le voisinage, « en tous lieux, à l'intérieur des immeubles comme sur le domaine public » :</p>
+<ul>
+<li><strong>en semaine</strong> : avant 7 h et après 22 h ;</li>
+<li><strong>le samedi</strong> : avant 8 h et après 20 h ;</li>
+<li><strong>les dimanches et jours fériés</strong> : toute la journée.</li>
+</ul>
+<p>La Ville de Paris reprend ces mêmes horaires pour les chantiers sur sa page consacrée aux nuisances sonores. La règle vaut pour un chantier confié à une entreprise comme pour le bricolage du samedi : le texte vise les travaux, sans distinguer qui les réalise. Ces horaires sont propres à Paris : dans les autres communes d'Île-de-France, c'est l'arrêté municipal ou préfectoral local qui s'applique, et il peut être différent. Renseignez-vous auprès de la mairie.</p>
+
+<h2>Respecter les horaires ne suffit pas toujours</h2>
+<p>Une plage qui va de 7 h à 22 h ne donne pas le droit de poncer quinze heures d'affilée. L'article 1 du même arrêté interdit, de jour comme de nuit, d'émettre « sans nécessité ou par défaut de précautions » des bruits qui portent atteinte à la tranquillité du voisinage par leur durée, leur répétition ou leur intensité. Service-Public retient les mêmes critères pour apprécier un trouble anormal de voisinage, en tenant compte du contexte local.</p>
+<p>Pour les chantiers, Service-Public observe d'ailleurs qu'en pratique les travaux sont généralement réalisés les jours ouvrables de 8 h à 20 h (ou de 7 h 30 à 19 h 30), et que l'entreprise doit éviter tout bruit excessif ou évitable. Autre point de l'arrêté parisien, souvent ignoré : les travaux réalisés dans un bâtiment ne doivent pas diminuer sensiblement l'isolement acoustique des parois (article 8). C'est à garder en tête quand on remplace une moquette par un sol dur : voir notre <a href="/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html">guide des revêtements de sol</a>.</p>
+
+<h2>Le règlement de copropriété peut être plus strict</h2>
+<p>L'arrêté fixe un cadre général ; votre immeuble peut en avoir un plus serré. Selon Service-Public, le règlement de copropriété peut interdire de troubler la tranquillité des occupants par tout bruit, et ses clauses s'imposent aux propriétaires comme aux locataires ; c'est le syndic qui en est le garant. Un règlement peut ainsi prévoir pour les travaux des plages plus courtes que celles de l'arrêté.</p>
+<p>Relisez donc le règlement avant de fixer le planning, et transmettez-le à l'entreprise. Si les travaux touchent aux parties communes ou à l'aspect extérieur de l'immeuble, une autorisation de l'assemblée générale s'ajoute : voir notre article <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">Travaux en copropriété : faut-il une autorisation ?</a></p>
+
+<h2>Peut-on travailler le soir, le dimanche ou un jour férié ?</h2>
+<p>Pour des travaux bruyants, non : le dimanche et les jours fériés sont interdits toute la journée. L'arrêté prévoit seulement que des dérogations peuvent être accordées aux entreprises, sur demande expresse, quand la nécessité de poursuivre les travaux est avérée. D'après la Ville de Paris, l'entreprise doit adresser sa demande au Bureau d'actions contre les nuisances professionnelles au plus tard 8 jours avant la date prévue.</p>
+<p>Rien n'empêche en revanche de garder pour ces créneaux les tâches silencieuses : peinture, joints, montage de meubles, nettoyage.</p>
+
+<h2>Que risque-t-on en cas de non-respect ?</h2>
+<p>Pour les bruits de voisinage, dont ceux des outils de bricolage, la Ville de Paris précise que le constat ne nécessite aucune mesure acoustique. Le voisin gêné peut s'adresser au syndic ou au bailleur, puis au commissariat de son arrondissement : les agents peuvent adresser une mise en garde ou verbaliser. Service-Public indique, en cas de plainte, une amende pouvant aller jusqu'à 450 €, et pour le tapage une amende forfaitaire de 68 € (180 € au-delà de 45 jours).</p>
+<p>Pour un chantier, Service-Public mentionne une amende pouvant atteindre 1 500 € (3 000 € en cas de récidive), l'interruption du chantier après injonction du maire si les prescriptions de l'arrêté ne sont pas respectées, et des dommages et intérêts si le juge reconnaît un trouble anormal. Mieux vaut un planning bien pensé qu'un chantier arrêté.</p>
+
+<h2>Organiser un chantier qui ménage les voisins</h2>
+<ul>
+<li><strong>Prévenir</strong> : un mot dans le hall ou dans les boîtes aux lettres, avec les dates, la nature des travaux et un contact. Service-Public le conseille aussi, pour que les voisins tolèrent le bruit occasionné.</li>
+<li><strong>Regrouper les phases bruyantes</strong> (démolition, saignées, ponçage) sur quelques jours annoncés, en journée et en semaine.</li>
+<li><strong>Éviter les heures sensibles</strong> : tôt le matin, l'heure du déjeuner, la fin de journée.</li>
+<li><strong>Protéger les parties communes</strong> et organiser l'évacuation des gravats, souvent aussi bruyante que les travaux.</li>
+<li><strong>Demander le planning à l'entreprise</strong> dès le devis : voir <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">que vérifier avant de signer un devis de travaux</a>.</li>
+</ul>
+<p>Vous préparez une <a href="/renovation-appartement-paris.html">rénovation d'appartement à Paris</a> ? Décrivez votre projet dans une <a href="/contact.html">demande de devis</a> : nous verrons avec vous le règlement de l'immeuble et l'organisation du chantier, phases bruyantes comprises.</p>""",
+        "faq": [
+            ("Jusqu'à quelle heure peut-on faire des travaux bruyants à Paris ?",
+             "<p>Selon l'arrêté municipal du 12 juillet 2017, jusqu'à 22 h en semaine et jusqu'à 20 h le samedi, à partir de 7 h en semaine et de 8 h le samedi. Le règlement de copropriété peut imposer des horaires plus courts, et un bruit excessif par sa durée, sa répétition ou son intensité reste sanctionnable à toute heure.</p>"),
+            ("Peut-on faire des travaux le dimanche à Paris ?",
+             "<p>Pas de travaux bruyants : l'arrêté parisien les interdit toute la journée les dimanches et jours fériés. Seules les entreprises peuvent obtenir une dérogation, sur demande expresse et si la nécessité de poursuivre les travaux est avérée. Les tâches silencieuses restent possibles.</p>"),
+            ("Ces horaires s'appliquent-ils aussi au bricolage d'un particulier ?",
+             "<p>Oui : l'arrêté vise les travaux bruyants et gênant le voisinage « en tous lieux, à l'intérieur des immeubles comme sur le domaine public », sans distinguer le particulier de l'entreprise. La Ville de Paris range les outils de bricolage parmi les bruits de voisinage, constatés sans mesure acoustique.</p>"),
+            ("Que faire si un voisin fait des travaux en dehors des horaires ?",
+             "<p>Service-Public conseille d'abord d'aller voir l'occupant, puis de lui écrire, et en copropriété d'avertir le syndic. Sans arrangement, la Ville de Paris indique de contacter le commissariat de l'arrondissement au 34 30 ; une tentative de règlement amiable (conciliateur, médiateur) est obligatoire avant de saisir le tribunal.</p>"),
+        ],
+        "sources": [
+            ("Ville de Paris — Arrêté du 12 juillet 2017, réglementation relative aux bruits de voisinage (Bulletin municipal officiel du 18 juillet 2017)", "https://cdn.paris.fr/paris/2020/01/31/5ff5e7e00454eae2e5174aa15b0dcde5.pdf"),
+            ("Ville de Paris — Comment signaler les nuisances sonores ? (mise à jour le 29 avril 2025)", "https://www.paris.fr/pages/nuisances-sonores-qui-faut-il-alerter-8198"),
+            ("Service-Public — Troubles de voisinage : bruits créés par des comportements anormaux (vérifié le 24 octobre 2025)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F612"),
+            ("Service-Public — Troubles de voisinage : bruits d'activité professionnelle, chantier (vérifié le 26 mai 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F31117"),
+        ],
+    },
+    {
         "slug": "reception-des-travaux-comment-emettre-des-reserves",
         "title": "Réception des travaux : comment émettre des réserves ?",
         "h1": "Réception des travaux : comment vérifier le chantier et émettre des réserves sur le procès-verbal ?",
