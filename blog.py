@@ -14,6 +14,69 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "logement-classe-g-peut-on-encore-le-louer",
+        "title": "Logement classé G : peut-on encore le louer en 2027 ?",
+        "h1": "Logement classé G au DPE : peut-on encore le louer en 2027 ?",
+        "description": "Logement classé G : interdiction de louer selon la date du bail, reconduction tacite, recours du locataire, nouveau calcul du DPE en 2027 et travaux.",
+        "date": "2026-12-20",
+        "category": "Vendre / louer",
+        "read": 5,
+        "guide": "isolation-murs-par-l-interieur-quelle-technique",
+        "image": "/img/og/logement-classe-g-peut-on-encore-le-louer.jpg",
+        "answer": """<p>En France métropolitaine, un <strong>logement classé G</strong> au DPE n'est plus considéré comme décent pour tout bail signé, renouvelé ou reconduit tacitement depuis le 1er janvier 2025 : il ne peut donc plus être proposé à la location en l'état. Un bail plus ancien se poursuit, mais la règle le rattrape à sa prochaine reconduction. Avant d'engager des travaux, vérifiez l'étiquette : le calcul du DPE change au 1er janvier 2027 pour les logements chauffés à l'électricité.</p>""",
+        "body": """<p>Studio sous les toits, deux-pièces chauffé par de vieux convecteurs : à Paris, l'étiquette énergie pèse sur beaucoup de locations. Que devient un <strong>logement classé G</strong> quand il est loué, ou quand on veut le louer ? Nous avons repris la fiche Service-Public {{lien:Service-Public logement décent|« Logement à louer décent »}} (vérifiée le 21 mars 2025), les actualités Service-Public {{lien:Service-Public interdiction location G|sur l'interdiction de louer les logements G}} (3 janvier 2025) et {{lien:Service-Public nouveau calcul DPE 2027|sur le nouveau calcul du DPE}} (1er septembre 2026), ainsi que deux pages de l'ANIL, {{lien:ANIL obligations étiquette G|« Nouvelles obligations pour les logements avec une étiquette G »}} (31 janvier 2026) et {{lien:ANIL loyer logements énergivores|sur le loyer des logements énergivores}} (à jour au 20 septembre 2022), consultées le 20 décembre 2026.</p>
+
+<h2>Ce que dit la règle : un logement G n'est plus « décent »</h2>
+<p>Un bailleur doit louer un logement décent, et la performance énergétique fait partie des critères. La loi « climat et résilience » du 22 août 2021 a fixé un calendrier progressif, que Service-Public résume ainsi pour la métropole, selon la date à laquelle le bail est signé, renouvelé ou reconduit tacitement :</p>
+<ul>
+<li><strong>de 2025 à 2027</strong> : le logement doit être classé entre A et F ; la classe G est donc exclue ;</li>
+<li><strong>de 2028 à 2033</strong> : entre A et E ; la classe F sort à son tour au 1er janvier 2028 ;</li>
+<li><strong>à partir de 2034</strong> : entre A et D ; la classe E est concernée au 1er janvier 2034.</li>
+</ul>
+<p>L'étiquette est celle du diagnostic de performance énergétique, l'un des <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires</a> à fournir pour vendre comme pour louer.</p>
+
+<h2>Bail en cours : la règle s'applique à la reconduction</h2>
+<p>L'interdiction ne met pas fin aux locations en cours. Selon Service-Public, elle vise les contrats signés, renouvelés ou tacitement reconduits à partir du 1er janvier 2025 : un bail signé avant cette date n'est pas concerné tout de suite, il le devient à son renouvellement ou à sa reconduction tacite.</p>
+<p>L'ANIL donne un exemple d'actualité : pour un bail signé le 1er janvier 2024 pour trois ans, le propriétaire doit avoir réalisé les travaux avant le 1er janvier 2027, date de reconduction du bail; à défaut, le logement est non décent à cette date. Le locataire, lui, n'a pas à partir : la législation ne lui interdit pas de continuer à y vivre, précise l'ANIL.</p>
+<p>Premier réflexe du bailleur : noter la date de la prochaine reconduction du bail. Un logement G vacant, ou acheté pour être loué, ne peut pas être mis en location en l'état : les travaux passent avant le nouveau bail.</p>
+
+<h2>Que peut faire le locataire d'un logement classé G ?</h2>
+<p>Une fois le bail concerné, le locataire peut demander la mise en conformité. Service-Public décrit les étapes : signaler par écrit au bailleur les signes de non-décence, de préférence par lettre recommandée avec accusé de réception ; le mettre en demeure de réaliser les travaux s'il conteste ; puis, après deux mois sans réponse ou si le désaccord persiste, saisir le juge des contentieux de la protection. Une conciliation préalable, gratuite, est possible sans être obligatoire.</p>
+<p>Le juge peut fixer les travaux à réaliser et leur délai, réduire le loyer, ou suspendre son paiement et la durée du bail jusqu'à l'exécution des travaux. En revanche, le locataire ne doit en aucun cas cesser de lui-même de payer tout ou partie du loyer.</p>
+<p>La fiche prévoit aussi des cas où le juge ne peut pas ordonner les travaux, par exemple lorsqu'ils risquent d'abîmer le bâti (ce qu'atteste une note d'architecte) ou lorsqu'ils ont été refusés par l'autorité chargée de l'urbanisme ou du patrimoine parce qu'ils modifient l'extérieur ou le décor de l'immeuble. C'est au propriétaire d'en apporter la preuve ; pour les immeubles en copropriété, reportez-vous à la fiche Service-Public, les règles dépendant de la date du bail.</p>
+
+<h2>Peut-on augmenter le loyer d'un logement G ?</h2>
+<p>Non. D'après l'ANIL, depuis le 24 août 2022, le loyer d'un logement classé F ou G ne peut plus être augmenté : ni lors d'une remise en location, où le nouveau loyer ne peut pas dépasser celui du locataire précédent, ni par la révision en cours de bail, ni au renouvellement. La mesure vaut pour les contrats conclus depuis cette date et, progressivement, pour les baux plus anciens à leur reconduction. Un logement F reste donc louable jusqu'en 2028, mais son loyer est déjà gelé.</p>
+
+<h2>Janvier 2027 : vérifiez d'abord votre étiquette</h2>
+<p>Avant de chiffrer des travaux, regardez si l'étiquette est toujours la bonne. Service-Public annonce qu'à partir du 1er janvier 2027, le facteur de conversion de l'électricité utilisé dans le DPE passe de 1,9 à 1,7 (arrêté du 19 août 2026). Pour les logements qui utilisent l'électricité pour le chauffage ou l'eau chaude, l'étiquette peut gagner une classe, plus rarement deux pour de petits logements ; certains sortiront ainsi des classes F ou G. L'amélioration n'est pas systématique, mais aucun logement ne sera moins bien classé.</p>
+<p>Les DPE déjà réalisés restent valables dix ans. Si le nouveau calcul améliore votre classement, la mise à jour est gratuite et sans nouvelle visite du diagnostiqueur, sur le site de l'{{lien:Observatoire DPE ADEME|Observatoire DPE-Audit de l'ADEME}}.</p>
+
+<h2>Quels travaux pour sortir de la classe G ?</h2>
+<p>Le DPE propose des scénarios de travaux, mais l'ANIL rappelle que seul un professionnel peut déterminer précisément ce qui est nécessaire. En appartement, les leviers sont connus : l'isolation des murs donnant sur l'extérieur (voir notre <a href="/guides/isolation-murs-par-l-interieur-quelle-technique.html">guide de l'isolation par l'intérieur</a>), le remplacement des <a href="/guides/fenetres-pvc-bois-aluminium-ou-mixte.html">fenêtres</a>, des <a href="/guides/radiateur-electrique-convecteur-rayonnant-ou-inertie.html">radiateurs</a> et du <a href="/guides/chauffe-eau-electrique-instantane-ou-thermodynamique.html">chauffe-eau</a>, et une ventilation qui fonctionne. Ceux qui touchent aux parties communes ou à la façade demandent l'accord de la copropriété.</p>
+<p>Côté financement, l'ANIL cite MaPrimeRénov', l'<a href="/journal/eco-ptz-conditions-travaux-finances.html">éco-prêt à taux zéro</a> et les aides locales, et renvoie vers l'ADIL et France Rénov' pour un conseil gratuit. Si le logement est occupé, les travaux s'organisent avec le locataire : voir <a href="/journal/travaux-logement-loue-droits-bailleur.html">Travaux dans un logement loué : droits du bailleur</a>.</p>
+<p>Vous êtes bailleur à Paris ou en Île-de-France et votre bien est classé F ou G ? Décrivez-le dans une <a href="/contact.html">demande de devis</a> : nous regardons avec vous quels travaux de <a href="/renovation-appartement-paris.html">rénovation</a> sont réalisables dans l'appartement et dans quel ordre les mener.</p>""",
+        "faq": [
+            ("Un logement classé G peut-il encore être loué ?",
+             "<p>En métropole, plus pour un bail signé, renouvelé ou reconduit tacitement depuis le 1er janvier 2025 : selon Service-Public, le logement doit alors être classé entre A et F pour être décent. Un bail signé avant 2025 se poursuit jusqu'à sa prochaine reconduction ou son renouvellement, date à laquelle la règle s'applique.</p>"),
+            ("Mon locataire doit-il quitter un logement classé G ?",
+             "<p>Non. L'ANIL précise que la législation n'interdit pas au locataire de continuer à vivre dans le logement. Une fois le bail reconduit, il peut en revanche demander au propriétaire de réaliser les travaux, puis saisir le juge des contentieux de la protection si rien n'est fait.</p>"),
+            ("Quand les logements classés F et E seront-ils concernés ?",
+             "<p>Selon le calendrier repris par Service-Public pour la métropole, les logements classés F ne seront plus décents à partir du 1er janvier 2028 et les logements classés E à partir du 1er janvier 2034, toujours selon la date de signature, de renouvellement ou de reconduction du bail.</p>"),
+            ("Le nouveau calcul du DPE de 2027 peut-il faire sortir mon logement de la classe G ?",
+             "<p>C'est possible si le logement utilise l'électricité pour le chauffage ou l'eau chaude : Service-Public indique que l'étiquette peut gagner une classe, parfois deux pour de petits logements, sans que ce soit systématique. La mise à jour se fait gratuitement sur le site de l'Observatoire DPE-Audit de l'ADEME, sans nouvelle visite.</p>"),
+            ("Le locataire peut-il arrêter de payer son loyer si le logement est classé G ?",
+             "<p>Non. Service-Public indique que le locataire ne doit en aucun cas cesser de payer tout ou partie de son loyer de sa propre initiative. Seul le juge peut réduire le loyer ou en suspendre le paiement jusqu'à la réalisation des travaux.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Logement à louer décent (vérifié le 21 mars 2025)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2042"),
+            ("Service-Public — Les passoires thermiques les moins bien isolées ne peuvent plus être mises en location (3 janvier 2025)", "https://www.service-public.gouv.fr/particuliers/actualites/A17975"),
+            ("Service-Public — Nouveau calcul du DPE : votre logement est-il concerné ? (1er septembre 2026)", "https://www.service-public.gouv.fr/particuliers/actualites/A18446"),
+            ("ANIL — Nouvelles obligations pour les logements avec une étiquette G (31 janvier 2026)", "https://www.anil.org/parole-expert-logement-renovation-energetique/nouvelles-obligations-logements-etiquette-g/"),
+            ("ANIL — Bailleur : est-il possible d'augmenter le loyer des logements énergivores ? (à jour au 20 septembre 2022)", "https://www.anil.org/parole-expert-logement-energivore-location-loyer/"),
+        ],
+    },
+    {
         "slug": "travaux-bruyants-paris-quels-horaires",
         "title": "Travaux bruyants à Paris : quels horaires respecter ?",
         "h1": "Travaux bruyants à Paris : quels horaires respecter dans un appartement ?",

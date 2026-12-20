@@ -170,6 +170,11 @@ LINKS = {
     "Service-Public bruits de chantier": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31117", "aff": False},
     "Saint-Gobain cloisons intérieures": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/amenagement-interieur/cloisons-interieures-de-distribution-comment-faire-le-bon-choix", "aff": False},
     "Amazon chevilles plaque de plâtre": {"amazon": "chevilles métalliques à expansion plaque de plâtre"},
+    "Service-Public logement décent": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2042", "aff": False},
+    "Service-Public interdiction location G": {"url": "https://www.service-public.gouv.fr/particuliers/actualites/A17975", "aff": False},
+    "Service-Public nouveau calcul DPE 2027": {"url": "https://www.service-public.gouv.fr/particuliers/actualites/A18446", "aff": False},
+    "ANIL obligations étiquette G": {"url": "https://www.anil.org/parole-expert-logement-renovation-energetique/nouvelles-obligations-logements-etiquette-g/", "aff": False},
+    "ANIL loyer logements énergivores": {"url": "https://www.anil.org/parole-expert-logement-energivore-location-loyer/", "aff": False},
 }
 
 TODAY = date.today().isoformat()
