@@ -175,6 +175,9 @@ LINKS = {
     "Service-Public nouveau calcul DPE 2027": {"url": "https://www.service-public.gouv.fr/particuliers/actualites/A18446", "aff": False},
     "ANIL obligations étiquette G": {"url": "https://www.anil.org/parole-expert-logement-renovation-energetique/nouvelles-obligations-logements-etiquette-g/", "aff": False},
     "ANIL loyer logements énergivores": {"url": "https://www.anil.org/parole-expert-logement-energivore-location-loyer/", "aff": False},
+    "Saint-Gobain porte intérieure": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/amenagement-interieur/porte-interieure-comment-faire-le-bon-choix", "aff": False},
+    "Saint-Gobain porte de chambre": {"url": "https://www.lamaisonsaintgobain.fr/chambres/conseils/amenagement-de-la-chambre-coucher/bien-choisir-sa-porte-interieure", "aff": False},
+    "Amazon butée de porte": {"amazon": "butée de porte"},
 }
 
 TODAY = date.today().isoformat()

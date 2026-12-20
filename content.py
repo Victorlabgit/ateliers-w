@@ -12,6 +12,106 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "porte-interieure-battante-coulissante-ou-galandage",
+        "title": "Porte intérieure : battante, coulissante ou à galandage ?",
+        "h1": "Porte intérieure : battante, coulissante en applique, à galandage, pliante ou pivotante ?",
+        "description": "Porte intérieure battante, coulissante en applique, à galandage, pliante ou pivotante : place gagnée, bruit, travaux à prévoir dans un appartement parisien.",
+        "date": "2026-12-20",
+        "read": 7,
+        "image": "/img/og/porte-interieure-battante-coulissante-ou-galandage.jpg",
+        "intro": """<p>Dans un appartement parisien, une porte qui s'ouvre, c'est un coin de pièce qu'on ne peut pas meubler. Le choix d'une <strong>porte intérieure</strong> se joue donc autant sur son mode d'ouverture que sur son allure : la place qu'elle prend, le bruit qu'elle arrête, et les travaux qu'elle impose à la cloison.</p>
+<p>Nous comparons ci-dessous cinq types d'ouverture, d'après deux guides de La Maison Saint-Gobain, {{lien:Saint-Gobain porte intérieure|« Porte intérieure : comment faire le bon choix ? »}} (mis à jour le 12 novembre 2026) et {{lien:Saint-Gobain porte de chambre|« Bien choisir sa porte intérieure »}} (mis à jour le 22 juillet 2026), et deux pages de l'ADEME, {{lien:ADEME bruit|« Isolation phonique : comment réduire les nuisances sonores ? »}} (publiée le 20 novembre 2025) et {{lien:ADEME choisir ventilation|« Quel système de ventilation choisir pour assainir l'air ? »}} (publiée le 3 novembre 2025), consultés le 20 décembre 2026. La Maison Saint-Gobain appartient à un groupe de fabricants et de distributeurs de matériaux, qui met en avant ses produits : nous n'en retenons que les caractéristiques générales. Aucun prix ici : le coût dépend de la porte, du système et surtout des travaux de cloison. Pour un ordre de grandeur de vos travaux, voir notre <a href="/estimateurs/">simulateur de prix</a>.</p>""",
+        "verdict": """<ul>
+<li><strong>Pour une chambre ou un bureau où le calme compte :</strong> la porte battante, pleine et bien posée, quand on a la place de son débattement.</li>
+<li><strong>Pour gagner de la place quand on refait la cloison :</strong> la porte à galandage, la moins encombrante, à prévoir dès le début du chantier.</li>
+<li><strong>Pour gagner de la place sans gros travaux :</strong> la coulissante en applique, posée sur une cloison existante, si un pan de mur peut rester libre.</li>
+<li><strong>Quand rien d'autre ne passe :</strong> la porte pliante, économique et simple à poser, moins bonne contre le bruit.</li>
+<li><strong>Pour un grand volume et un effet d'architecture :</strong> la porte pivotante, qui demande de l'espace.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "battante",
+                "name": "Porte battante",
+                "best_for": "Les chambres et les bureaux, quand la pièce laisse la place d'ouvrir",
+                "watch": "Débattement : la surface balayée par la porte reste inutilisable",
+                "body": """<p>C'est l'ouverture la plus courante : la porte tourne sur ses paumelles et se rabat contre le mur. La Maison Saint-Gobain la décrit comme la plus répandue, mais aussi la plus encombrante en raison de son débattement ; il faut vérifier qu'elle ne butera pas sur un meuble et ne masquera pas un interrupteur une fois ouverte.</p>
+<p>Son avantage est acoustique : un vantail rigide qui vient s'appuyer sur un cadre ferme mieux qu'un panneau qui glisse. Le fabricant recommande, pour une bonne isolation phonique, une porte pleine en bois massif, posée avec soin pour éviter les ponts phoniques, et note que les portes thermoformées, très courantes, restent limitées sur ce point. L'âme de la porte fait la différence : pleine, elle est plus lourde, plus résistante et plus isolante ; creuse, elle est alvéolaire (la moins chère, fragile aux chocs) ou tubulaire, plus résistante et meilleure contre le bruit.</p>
+<p>En rénovation, c'est aussi la solution la plus simple : selon le même guide, un bloc-porte « rénovation » se pose sur l'ancienne huisserie, ce qui évite des travaux lourds et poussiéreux. Dans un immeuble ancien, on peut ainsi garder les bâtis d'origine. Le sens d'ouverture (poignée à gauche ou à droite) se choisit en fonction de l'aménagement.</p>""",
+                "pros": ["Meilleure fermeture contre le bruit, surtout en porte pleine", "Pose simple, y compris sur une huisserie existante", "Le plus grand choix de modèles et de finitions", "Aucune intervention sur la cloison"],
+                "cons": ["Débattement qui condamne une partie de la pièce", "Peut gêner un meuble, un radiateur ou un interrupteur", "Peu adaptée aux très petites pièces et aux couloirs étroits"],
+            },
+            {
+                "id": "galandage",
+                "name": "Porte coulissante à galandage",
+                "best_for": "Une petite pièce ou une salle d'eau, quand la cloison est créée ou refaite",
+                "watch": "Travaux de cloison, réseaux à déplacer",
+                "body": """<p>La porte à galandage coulisse à l'intérieur de la cloison et disparaît quand elle est ouverte. Sans débattement, elle est la moins encombrante de toutes : La Maison Saint-Gobain évoque de l'ordre d'un mètre carré libéré par porte, que l'on récupère pour le mobilier, et note qu'elle tend à remplacer la porte battante dans la construction neuve.</p>
+<p>La contrainte est dans le mur. Selon le fabricant, elle ne se pose que dans une cloison en plaques de plâtre sur ossature métallique ; en rénovation, il faut donc remplacer ou modifier une partie de la cloison, et disposer d'une largeur de mur suffisante pour loger le vantail. La partie de cloison qui reçoit le châssis n'accueille en général plus de gaines : prises, interrupteurs et canalisations sont à prévoir ailleurs. C'est une décision de début de chantier, à prendre en même temps que le choix de la <a href="/guides/cloison-interieure-plaque-de-platre-carreau-brique-ou-verriere.html">cloison</a>.</p>
+<p>Certains systèmes sont livrés complets, d'autres acceptent presque n'importe quelle porte jusqu'à 40 mm d'épaisseur, y compris vitrée. Côté bruit, le fabricant indique qu'elle isole comme une porte classique, sauf en version verre, à condition d'éviter les jours importants en partie basse. La cloison doit être parfaitement verticale, sans quoi les frottements rayent la porte.</p>""",
+                "pros": ["Aucun débattement : la place gagnée est maximale", "Les deux côtés du mur restent utilisables", "Invisible une fois ouverte", "Isolation au bruit comparable à une porte classique selon le fabricant (hors verre)"],
+                "cons": ["Cloison à créer ou à refaire en partie", "Uniquement dans une cloison en plaques de plâtre sur ossature", "Pas de prise, d'interrupteur ni de tuyau dans la zone du châssis", "Mécanisme peu accessible une fois la cloison fermée"],
+            },
+            {
+                "id": "applique",
+                "name": "Porte coulissante en applique",
+                "best_for": "Gagner de la place sur une cloison existante, sans la démolir",
+                "watch": "Pan de mur à laisser libre, fermeture moins étanche",
+                "body": """<p>Ici, la porte glisse le long du mur, suspendue à un rail fixé sur la cloison ou au plafond. La Maison Saint-Gobain la présente comme plus simple et moins coûteuse à installer qu'un galandage, en particulier sur une cloison déjà en place : on ne touche pas à l'épaisseur du mur. Le rail reste apparent, même si les fabricants en proposent de plus en plus discrets.</p>
+<p>Elle supprime le débattement, mais pas l'encombrement : ouverte, elle occupe un pan de mur, où l'on ne peut placer ni meuble, ni prise, ni interrupteur. Des modèles à roulettes au sol existent pour les portes lourdes ; le fabricant prévient qu'ils usent les parquets, les stratifiés et les sols souples.</p>
+<p>Reste le bruit. La porte passe devant l'ouverture sans s'y encastrer : il subsiste un jeu entre le vantail et le mur. Or l'ADEME rappelle qu'une bonne isolation acoustique suppose une bonne étanchéité à l'air. Nous la réservons donc aux pièces où le calme n'est pas la priorité : cuisine, dressing, buanderie, séparation entre une entrée et un séjour.</p>""",
+                "pros": ["Pas de débattement", "Se pose sur une cloison existante, sans gros travaux", "Rail apparent qui peut devenir un élément de décor", "Compatible avec beaucoup de portes, y compris vitrées"],
+                "cons": ["Mur condamné sur la largeur de la porte ouverte", "Fermeture moins étanche au bruit et aux odeurs", "Rail visible", "Roulettes au sol à éviter sur parquet et sols souples"],
+            },
+            {
+                "id": "pliante",
+                "name": "Porte pliante (accordéon)",
+                "best_for": "Un placard, un cellier ou un recoin où aucune autre porte ne passe",
+                "watch": "Bruit et tenue dans le temps",
+                "body": """<p>La porte pliante est faite de panneaux articulés suspendus à un rail haut, qui se replient sur le côté de l'ouverture. La Maison Saint-Gobain la décrit comme économique, simple à poser et efficace pour gagner de la place : elle remplace souvent une ancienne porte battante, sans intervention sur la cloison, et son mécanisme demande peu de réglages. Elle est en plastique (souvent en PVC) ou en bois, et se ferme par un loquet ou un aimant.</p>
+<p>Le même guide est clair sur ses limites : ses qualités acoustiques et esthétiques sont inférieures à celles des portes rigides, et on y recourt souvent quand aucune autre solution ne convient. Repliée, elle garde par ailleurs une certaine épaisseur dans le passage. Nous la conseillons pour fermer un rangement ou une pièce de service, rarement pour une chambre.</p>""",
+                "pros": ["Très faible encombrement", "Pose simple à la place d'une porte battante", "Solution économique selon le fabricant", "Convient aussi pour fermer un placard"],
+                "cons": ["Isolation au bruit faible", "Aspect moins soigné qu'une porte rigide", "Réduit un peu le passage une fois repliée"],
+            },
+            {
+                "id": "pivotante",
+                "name": "Porte pivotante",
+                "best_for": "Un grand séjour ou une suite, pour l'effet d'architecture",
+                "watch": "Espace nécessaire des deux côtés, sécurité des enfants",
+                "body": """<p>La porte pivotante tourne autour d'un axe vertical, placé au centre ou décalé vers un bord, au lieu de paumelles fixées sur le côté. C'est un choix esthétique : La Maison Saint-Gobain souligne qu'elle demande un grand débattement et convient aux grands espaces. Une partie du vantail passe de chaque côté de l'ouverture, ce qui réduit le passage utile.</p>
+<p>Le fabricant recommande fortement une version automatisée ou anti-pince-doigts quand il y a des enfants. Dans un appartement parisien, elle a sa place entre une entrée et un grand séjour, ou en grande hauteur sous des plafonds anciens ; pour une chambre ou une petite pièce, les autres solutions sont plus rationnelles.</p>""",
+                "pros": ["Effet architectural fort", "Permet de grands vantaux", "Pas de rail apparent"],
+                "cons": ["Grand débattement, des deux côtés", "Passage utile réduit par l'axe", "Risque de pincement : dispositif de sécurité conseillé avec des enfants", "Fermeture en général moins étanche qu'une porte battante sur cadre"],
+            },
+        ],
+        "how_to_choose": """<p>Quatre questions permettent de trancher, pièce par pièce.</p>
+<ol>
+<li><strong>Refaites-vous la cloison ?</strong> Si oui, le galandage devient possible et mérite d'être étudié pour chaque petite pièce. Si la cloison reste en place, le choix se fait entre la porte battante, la coulissante en applique et la pliante.</li>
+<li><strong>Quelle pièce ferme-t-elle ?</strong> Pour une chambre ou un bureau, la priorité est le bruit : porte battante à âme pleine, ou galandage soigné. Pour une salle d'eau ou des toilettes, l'intimité compte autant : évitez la coulissante en applique. Pour une cuisine, un dressing ou un cellier, toutes les solutions sont ouvertes. Pour une pièce sans fenêtre, La Maison Saint-Gobain suggère une porte vitrée, en verre dépoli si l'on veut préserver l'intimité.</li>
+<li><strong>Quelle largeur de passage ?</strong> Le fabricant donne comme repères une hauteur standard de 2,04 m et des largeurs de 63 à 93 cm : 63 cm pour des toilettes, 73 cm pour une pièce de vie, 80 cm au minimum pour faire passer du mobilier encombrant ou un fauteuil roulant. Dans un immeuble ancien, les ouvertures sont rarement standard : les portes dites de rénovation peuvent être recoupées, et le sur-mesure reste fréquent.</li>
+<li><strong>Que se passe-t-il autour ?</strong> Repérez les interrupteurs, les prises, les radiateurs et les meubles avant de choisir le sens d'ouverture ou le côté de coulissement. Une simple {{lien:Amazon butée de porte|butée de porte}} protège le mur ou le meuble voisin d'une porte battante.</li>
+</ol>
+<p>Dernier point, souvent oublié : la ventilation. Pour que l'air circule dans tout le logement, l'ADEME rappelle qu'il faut laisser un espace sous les portes intérieures, de 1 cm en général et jusqu'à 2 cm sous celles des pièces à fort débit comme la cuisine. Ce jour ne doit pas être supprimé au nom du bruit ou des courants d'air : voir notre <a href="/guides/vmc-simple-flux-hygroreglable-ou-double-flux.html">guide des VMC</a>. Et une porte neuve se peint ou se vernit comme une boiserie : voir notre <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">guide des finitions de peinture</a>.</p>""",
+        "faq": [
+            ("Quelle porte intérieure choisir pour gagner de la place ?",
+             "<p>La porte à galandage est la moins encombrante : elle disparaît dans la cloison et libère les deux côtés du mur. Elle impose de créer ou de refaire une partie de la cloison. Sans travaux, la coulissante en applique supprime le débattement, mais occupe un pan de mur quand elle est ouverte ; la porte pliante dépanne dans les recoins.</p>"),
+            ("Peut-on poser une porte à galandage dans une cloison existante ?",
+             "<p>Pas telle quelle. Selon La Maison Saint-Gobain, la porte à galandage ne se pose que dans une cloison en plaques de plâtre sur ossature métallique : en rénovation, il faut remplacer ou modifier une partie de la cloison et disposer d'une largeur suffisante pour le vantail. Les prises et les tuyaux présents dans cette zone doivent être déplacés.</p>"),
+            ("Une porte coulissante isole-t-elle du bruit ?",
+             "<p>Cela dépend du système. Le fabricant indique qu'une porte à galandage isole comme une porte classique, sauf en verre. Une coulissante en applique laisse un jeu entre le vantail et le mur ; or l'ADEME rappelle qu'une bonne isolation acoustique suppose une bonne étanchéité à l'air. Pour une chambre, préférez une porte battante à âme pleine.</p>"),
+            ("Faut-il laisser un jour sous les portes intérieures ?",
+             "<p>Oui. L'ADEME indique qu'il faut laisser un espace sous les portes intérieures, de 1 cm en général et jusqu'à 2 cm pour les pièces à fort débit comme la cuisine, afin que l'air circule entre les pièces et que la ventilation fonctionne. Ne le bouchez pas après la pose d'un nouveau sol : faites recouper la porte si nécessaire.</p>"),
+            ("Peut-on changer une porte sans changer le cadre ?",
+             "<p>Souvent oui. La Maison Saint-Gobain cite les blocs-portes « rénovation », qui se posent sur l'ancienne huisserie et évitent des travaux lourds, ainsi que les portes de rénovation, qui peuvent être recoupées pour des dimensions hors standard. Dans un immeuble ancien, cela permet de conserver les bâtis d'origine.</p>"),
+        ],
+        "sources": [
+            ("La Maison Saint-Gobain — Porte intérieure : comment faire le bon choix ? (mis à jour le 12 novembre 2026)", "https://www.lamaisonsaintgobain.fr/guides-travaux/amenagement-interieur/porte-interieure-comment-faire-le-bon-choix"),
+            ("La Maison Saint-Gobain — Bien choisir sa porte intérieure (mis à jour le 22 juillet 2026)", "https://www.lamaisonsaintgobain.fr/chambres/conseils/amenagement-de-la-chambre-coucher/bien-choisir-sa-porte-interieure"),
+            ("ADEME — Isolation phonique : comment réduire les nuisances sonores ? (20 novembre 2025)", "https://agirpourlatransition.ademe.fr/particuliers/proteger-sante/proteger-bruit/isolation-phonique-reduire-nuisances-sonores"),
+            ("ADEME — Quel système de ventilation choisir pour assainir l'air ? (3 novembre 2025)", "https://agirpourlatransition.ademe.fr/particuliers/maison/travaux/systeme-ventilation-choisir"),
+        ],
+        "cta": "Vous refaites les cloisons ou les portes d'un appartement à Paris ? Nous regardons les passages, les réseaux et le mobilier prévu, puis vous proposons pour chaque pièce l'ouverture adaptée dans un devis détaillé.",
+    },
+    {
         "slug": "cloison-interieure-plaque-de-platre-carreau-brique-ou-verriere",
         "title": "Cloison : plaque de plâtre, carreau, brique ou verrière ?",
         "h1": "Cloison intérieure : plaque de plâtre, carreau de plâtre, béton cellulaire, brique ou verrière ?",
