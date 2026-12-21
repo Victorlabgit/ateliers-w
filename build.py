@@ -178,6 +178,9 @@ LINKS = {
     "Saint-Gobain porte intérieure": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/amenagement-interieur/porte-interieure-comment-faire-le-bon-choix", "aff": False},
     "Saint-Gobain porte de chambre": {"url": "https://www.lamaisonsaintgobain.fr/chambres/conseils/amenagement-de-la-chambre-coucher/bien-choisir-sa-porte-interieure", "aff": False},
     "Amazon butée de porte": {"amazon": "butée de porte"},
+    "Légifrance distinction des biens": {"url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006117894/", "aff": False},
+    "Légifrance Code civil 525": {"url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006428682", "aff": False},
+    "BOFiP vente meubles et immeubles": {"url": "https://bofip.impots.gouv.fr/bofip/7337-PGP.html/identifiant=BOI-ENR-DMTOI-10-120-20120912", "aff": False},
 }
 
 TODAY = date.today().isoformat()

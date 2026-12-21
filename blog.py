@@ -14,6 +14,67 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "vente-immobiliere-que-doit-on-laisser-dans-le-logement",
+        "title": "Vente immobilière : que doit-on laisser dans le logement ?",
+        "h1": "Vente immobilière : que doit-on laisser dans le logement, que peut-on emporter ?",
+        "description": "Vente immobilière : que doit-on laisser dans le logement ? Éléments scellés, miroirs, cuisine, luminaires, meubles vendus à part : les règles du Code civil.",
+        "date": "2026-12-21",
+        "category": "Home staging",
+        "read": 5,
+        "guide": None,
+        "image": "/img/og/vente-immobiliere-que-doit-on-laisser-dans-le-logement.jpg",
+        "answer": """<p>Lors d'une <strong>vente immobilière</strong>, ce que l'on doit laisser dans le logement dépend d'une distinction du Code civil : les meubles, qui se déplacent, repartent avec le vendeur, tandis que les éléments qu'il a attachés au logement « à perpétuelle demeure » (scellés, ou impossibles à retirer sans dégât) sont vendus avec lui. Pour tout ce qui se discute, cuisine, luminaires, miroirs, rangements, la seule réponse sûre est une liste écrite dans l'avant-contrat.</p>""",
+        "body": """<p>Le miroir au-dessus de la cheminée, la cuisine posée il y a trois ans, les appliques du couloir, la bibliothèque faite sur mesure : au moment d'une <strong>vente immobilière</strong>, que doit-on laisser dans le logement et que peut-on emporter ? La question arrive souvent trop tard, le jour de la remise des clés. La réponse se trouve dans les articles 517 à 535 du Code civil, que nous avons relus sur Légifrance ({{lien:Légifrance distinction des biens|titre « De la distinction des biens »}}, version en vigueur en décembre 2026, et {{lien:Légifrance Code civil 525|article 525}}), et, pour les meubles vendus avec le logement, dans la {{lien:BOFiP vente meubles et immeubles|doctrine fiscale publiée au BOFiP}} (en vigueur depuis le 12 septembre 2012).</p>
+
+<h2>Meubles ou immeubles : la distinction qui décide de tout</h2>
+<p>Le Code civil classe les biens en deux familles. Sont meubles par nature ceux qui peuvent se transporter d'un lieu à un autre (article 528). Les immeubles, eux, le sont par leur nature, comme le bâtiment lui-même, ou « par destination » (article 517).</p>
+<p>Cette seconde catégorie est celle qui crée les malentendus. Selon l'article 524, les objets mobiliers que le propriétaire a attachés à son bien « à perpétuelle demeure » deviennent des immeubles par destination. Juridiquement, ils font alors partie de l'appartement ou de la maison : ils sont compris dans ce que vous vendez, sauf si l'avant-contrat prévoit expressément le contraire.</p>
+
+<h2>Ce qui reste : les éléments attachés « à perpétuelle demeure »</h2>
+<p>L'article 525 précise quand le propriétaire est censé avoir attaché un objet à perpétuelle demeure :</p>
+<ul>
+<li>lorsqu'il est <strong>scellé</strong> en plâtre, à chaux ou à ciment ;</li>
+<li>lorsqu'il <strong>ne peut pas être détaché sans être fracturé ou détérioré</strong>, ou sans abîmer la partie du logement à laquelle il est fixé ;</li>
+<li>pour les <strong>glaces, tableaux et autres ornements</strong>, lorsque le panneau sur lequel ils sont fixés fait corps avec la boiserie ;</li>
+<li>pour les <strong>statues</strong>, lorsqu'elles sont placées dans une niche faite exprès pour les recevoir, même si elles peuvent être enlevées sans dégât.</li>
+</ul>
+<p>Dans un appartement parisien ancien, ces critères désignent par exemple un miroir pris dans la boiserie au-dessus d'une cheminée ou des éléments de décor scellés dans le mur. Ce n'est donc pas la valeur de l'objet ni son ancienneté qui compte, mais la manière dont il est attaché au logement.</p>
+
+<h2>Ce que le vendeur peut emporter</h2>
+<p>À l'inverse, tout ce qui se déplace sans dégât reste un meuble. L'article 534 appelle « meubles meublants » ceux qui servent à l'usage et à l'ornement des pièces : sièges, tables, lits, glaces et pendules posées, tableaux accrochés qui font partie du mobilier. Ils ne sont pas compris dans la vente d'un logement, sauf accord entre vendeur et acheteur.</p>
+<p>Et si le bien est vendu « meublé » ? L'article 535 répond que la vente d'une maison meublée ne comprend que les meubles meublants. Autant dire que le mot ne suffit pas : mieux vaut une liste qu'une formule.</p>
+
+<h2>Cuisine, luminaires, rangements : les cas à écrire noir sur blanc</h2>
+<p>Entre le canapé, que personne ne s'attend à trouver, et le miroir scellé, qui reste, il y a une zone grise : cuisine équipée, électroménager encastré, luminaires, tringles, étagères fixées, dressing ou bibliothèque sur mesure. Le Code civil ne dresse pas de liste pour ces équipements ; les critères de l'article 525 s'appliquent au cas par cas, selon la façon dont chaque élément est fixé, et deux personnes de bonne foi peuvent les lire différemment.</p>
+<p>Notre conseil est donc pratique : avant de signer la promesse ou le compromis, faites le tour du logement pièce par pièce et notez ce qui reste et ce qui part. Faites figurer cette liste dans l'avant-contrat ou en annexe, et demandez à votre notaire de la relire : c'est lui qui tranchera les cas douteux. Une liste claire évite la plupart des désaccords le jour de la signature.</p>
+
+<h2>Home staging : ce que l'acheteur voit n'est pas toujours ce qu'il achète</h2>
+<p>La question se pose davantage encore quand le bien a été mis en scène. Après un <a href="/home-staging-paris.html">home staging</a>, une partie des meubles, des luminaires et des accessoires visibles sur les photos et pendant les visites peut avoir été installée pour la vente : elle repartira. D'autres éléments, posés pendant la remise en état, sont fixés et resteront.</p>
+<p>Pour éviter toute déception, dites-le dès les visites et gardez la même cohérence dans l'<a href="/journal/annonce-immobiliere-mentions-obligatoires-photos.html">annonce et les photos</a>. Avant la mise en vente, c'est aussi le moment de <a href="/journal/desencombrer-avant-de-vendre-que-faire-des-meubles.html">désencombrer</a> : ce que vous ne comptez ni laisser ni emporter n'a pas besoin d'être montré. Et si vous déposez un élément fixé avant les visites, une remise en état propre du mur ou du plafond évite que l'acheteur ne découvre une trace à la place de ce qu'il avait vu.</p>
+
+<h2>Vendre des meubles avec le logement : la liste chiffrée</h2>
+<p>Vendeur et acheteur peuvent aussi s'entendre pour que des meubles restent, contre un prix. Le point a une conséquence fiscale, décrite par l'administration au BOFiP : lorsqu'un même acte porte sur des meubles et un immeuble, les droits d'enregistrement sont calculés sur la totalité du prix au tarif des immeubles, sauf si deux conditions sont réunies. Il faut un prix particulier pour les meubles, et il faut que ces meubles soient désignés et estimés article par article, dans l'acte ou dans un état annexé.</p>
+<p>L'administration précise que ces conditions doivent être rigoureusement remplies, et rappelle que les parties ont intérêt à majorer la part des meubles : l'estimation doit donc correspondre à la valeur réelle de chaque objet. Les éléments qui sont devenus immeubles par destination, eux, font partie de l'immeuble. La rédaction de cette liste se prépare avec le notaire ; côté vendeur, voir aussi notre article sur la <a href="/journal/plus-value-immobiliere-travaux-deductibles.html">plus-value immobilière</a>.</p>
+<p>Vous préparez la vente d'un appartement à Paris ou en Île-de-France ? Décrivez-le dans une <a href="/contact.html">demande de devis</a> : nous voyons avec vous ce qui mérite d'être rafraîchi, déposé ou mis en valeur avant les photos et les visites.</p>""",
+        "faq": [
+            ("Le vendeur peut-il emporter la cuisine équipée ?",
+             "<p>Le Code civil ne cite pas la cuisine. Tout dépend de la manière dont elle est fixée : d'après l'article 525, un élément scellé ou qui ne peut pas être retiré sans dégât est attaché au logement à perpétuelle demeure et vendu avec lui. Comme l'appréciation se fait au cas par cas, précisez dans l'avant-contrat ce qui reste (meubles, plan de travail, électroménager) et demandez l'avis du notaire.</p>"),
+            ("Les luminaires et les tringles à rideaux restent-ils dans le logement ?",
+             "<p>Aucun texte ne les vise expressément. Un élément qui se démonte sans abîmer le logement est en principe un meuble que le vendeur peut emporter, mais l'acheteur qui l'a vu en visite peut s'attendre à le trouver. Le plus simple est de l'écrire : une ligne dans la liste annexée à l'avant-contrat suffit.</p>"),
+            ("Un miroir fixé au-dessus de la cheminée fait-il partie de la vente ?",
+             "<p>Oui s'il répond aux critères de l'article 525 du Code civil : les glaces d'un appartement sont censées être attachées à perpétuelle demeure lorsque le panneau sur lequel elles sont fixées fait corps avec la boiserie, ou lorsqu'elles sont scellées. Un miroir simplement posé ou accroché reste un meuble.</p>"),
+            ("Que comprend la vente d'un logement « meublé » ?",
+             "<p>Selon l'article 535 du Code civil, la vente d'une maison meublée ne comprend que les meubles meublants, c'est-à-dire ceux qui servent à l'usage et à l'ornement des pièces (article 534). Pour éviter toute discussion, mieux vaut annexer à l'acte une liste détaillée des meubles laissés.</p>"),
+            ("Pourquoi lister et estimer les meubles vendus avec le logement ?",
+             "<p>D'après la doctrine fiscale publiée au BOFiP, lorsque l'acte porte à la fois sur des meubles et sur un immeuble, les droits sont calculés sur la totalité du prix au tarif des immeubles, sauf si un prix particulier est stipulé pour les meubles et s'ils sont désignés et estimés article par article. L'estimation doit correspondre à leur valeur réelle.</p>"),
+        ],
+        "sources": [
+            ("Légifrance — Code civil, « De la distinction des biens », articles 516 à 543 (version en vigueur en décembre 2026)", "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006117894/"),
+            ("Légifrance — Code civil, article 525 (en vigueur depuis le 21 mars 1804)", "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006428682"),
+            ("BOFiP — BOI-ENR-DMTOI-10-120, vente simultanée de meubles et d'immeubles (en vigueur depuis le 12 septembre 2012)", "https://bofip.impots.gouv.fr/bofip/7337-PGP.html/identifiant=BOI-ENR-DMTOI-10-120-20120912"),
+        ],
+    },
+    {
         "slug": "logement-classe-g-peut-on-encore-le-louer",
         "title": "Logement classé G : peut-on encore le louer en 2027 ?",
         "h1": "Logement classé G au DPE : peut-on encore le louer en 2027 ?",
