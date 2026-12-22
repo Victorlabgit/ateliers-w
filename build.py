@@ -46,7 +46,8 @@ UMAMI_ID = "90b2eca8-3694-41f1-ac79-abb402a58dac"
 UMAMI_SRC = "https://cloud.umami.is/script.js"
 
 # Newsletter (formulaire Brevo). Vide = bloc masqué.
-NEWSLETTER_ACTION = "https://420c6271.sibforms.com/serve/MUIFAKdmcePLf1-TXQVnmpCM2PZaWEdDRT-pQUy4f6dOIXBe6K1G9RZBwxonZzcDVnehRVbGAR75vKgOdYhWsKv-EqZDzv5V75oo6yzDdvQWWr7l66nlIf0RGDQovjPSErkSxczoIQ7MVo-ROdhYVSTWiiGMeyZnbrPEiZlOPFUtxbDepf5PDpiSSk5OXsBimD7Kwyv3LYzA1JvqDA=="
+NEWSLETTER_ACTION = ""  # désactivée. Pour la remettre : reprendre NEWSLETTER_FORMULAIRE.
+NEWSLETTER_FORMULAIRE = "https://420c6271.sibforms.com/serve/MUIFAKdmcePLf1-TXQVnmpCM2PZaWEdDRT-pQUy4f6dOIXBe6K1G9RZBwxonZzcDVnehRVbGAR75vKgOdYhWsKv-EqZDzv5V75oo6yzDdvQWWr7l66nlIf0RGDQovjPSErkSxczoIQ7MVo-ROdhYVSTWiiGMeyZnbrPEiZlOPFUtxbDepf5PDpiSSk5OXsBimD7Kwyv3LYzA1JvqDA=="
 
 # Réseaux sociaux de la marque (vide = icône masquée).
 SOCIAL = {
@@ -201,6 +202,11 @@ def css_version():
         return hashlib.md5(f.read()).hexdigest()[:8]
 
 
+def js_version():
+    with open(os.path.join(OUT, "js", "main.js"), "rb") as f:
+        return hashlib.md5(f.read()).hexdigest()[:8]
+
+
 def is_amazon(l):
     return "amazon" in l or "asin" in l
 
@@ -324,8 +330,8 @@ def faq_jsonld(faq):
 
 
 # ---------------------------------------------------------------- gabarit
-NAV = [("/#expertises", "Services"), ("/#realisations", "Réalisations"), ("/guides/", "Guides"),
-       ("/journal/", "Journal"), ("/estimateurs/", "Prix des travaux"), ("/notre-methode.html", "Notre méthode")]
+NAV = [("/#expertises", "Services"), ("/realisations.html", "Réalisations"), ("/estimateurs/", "Prix des travaux"),
+       ("/notre-methode.html", "Notre méthode"), ("/guides/", "Guides"), ("/journal/", "Journal")]
 
 
 def head(title, description, path, jsonld=(), og_type="website", image="/img/service-renovation.jpg", extra="", robots="index, follow, max-image-preview:large"):
@@ -344,7 +350,7 @@ def head(title, description, path, jsonld=(), og_type="website", image="/img/ser
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#f7f6f2">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
@@ -353,27 +359,34 @@ def head(title, description, path, jsonld=(), og_type="website", image="/img/ser
 <meta property="og:url" content="{SITE}{path}">
 <meta property="og:image" content="{SITE}{image}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/radio-canada-big.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/style.css?v={v}">{lds}{umami}
-<script defer src="/js/consent-ga.js" data-ga="G-1BV7QL477K" data-lang="fr" data-bg="#ffffff" data-fg="#1a1a1a" data-border="#e4e1d8" data-shadow="0 8px 28px rgba(0,0,0,.08)" data-radius="0" data-font="&quot;Helvetica Neue&quot;,Helvetica,Arial,sans-serif" data-btn-radius="0" data-btn-case="uppercase" data-btn-spacing=".08em" data-btn-weight="500" data-yes-bg="#1a1a1a" data-yes-fg="#ffffff" data-no-fg="#1a1a1a" data-no-border="#1a1a1a" data-privacy="/confidentialite.html"></script>{extra}
+<script defer src="/js/consent-ga.js" data-ga="G-1BV7QL477K" data-lang="fr" data-bg="#ffffff" data-fg="#222521" data-border="#d6d8d2" data-shadow="0 8px 28px rgba(10,59,72,.14)" data-radius="4px" data-size="15px" data-font="&quot;Radio Canada Big&quot;,&quot;Helvetica Neue&quot;,Helvetica,Arial,sans-serif" data-btn-radius="4px" data-yes-bg="#0f5162" data-yes-fg="#ffffff" data-no-fg="#0f5162" data-no-border="#0f5162" data-privacy="/confidentialite.html"></script>{extra}
 </head>
 """
 
 
-def header(hero=False):
-    cls = "entete" if hero else "entete entete--plein"
-    links = "".join(f'<a href="{u}">{t}</a>' for u, t in NAV)
+def header(path=""):
+    def lien(u, t, cls=""):
+        ici = ' aria-current="page"' if u == path or (u in ("/guides/", "/journal/") and path.startswith(u)) else ""
+        return f'<a{cls} href="{u}"{ici}>{t}</a>'
+    links = "".join(lien(u, t) for u, t in NAV)
+    mobiles = "".join(lien(u, t, ' class="menu-mobile__lien"') for u, t in NAV + [("/professionnels.html", "Professionnels")])
     return f"""<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
 <div class="bandeau-ok" role="status" hidden>Merci ! Votre inscription est confirmée. À bientôt dans votre boîte mail.</div>
-<header class="{cls}">
+<header class="entete">
   <div class="wrap">
     <a class="logo" href="/">{BRAND}</a>
     <nav class="nav-haut" aria-label="Navigation principale">{links}</nav>
-    <div class="entete__droite">{social_icons("reseaux-icones")}<a class="btn btn--petit" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="header">Devis</a></div>
+    <div class="entete__droite"><a class="btn btn--petit" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="header"><span class="long">Demander un devis</span><span class="court">Devis</span></a></div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-mobile"><span>Menu</span><i aria-hidden="true"></i></button>
   </div>
 </header>
+<nav class="menu-mobile" id="menu-mobile" aria-label="Menu">{mobiles}
+  <div class="menu-mobile__bas"><a class="btn" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="menu">Demander un devis</a>{social_icons("reseaux-icones")}</div>
+</nav>
+<div id="contenu"></div>
 """
 
 
@@ -402,56 +415,87 @@ def newsletter_block(place):
 </section>"""
 
 
+# Pages sans grand appel final ni barre mobile (la demande de devis y est déjà).
+SANS_APPEL = ("/contact.html",)
+LEGALES = ("/mentions-legales.html", "/confidentialite.html", "/liens-affilies.html", "/accessibilite.html", "/conditions.html", "/404.html")
+
+
 def footer(path=""):
-    expl = "".join(f'<a href="{u}">{t}</a>' for u, t in NAV + [("/contact.html", "Contact")])
-    return f"""
-<footer class="pied">
-  <div class="wrap footer-container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="/" class="footer-logo">{BRAND}</a>
-        <p>Rénover. Imaginer. Valoriser.</p>
-        {social_icons("reseaux-icones reseaux-icones--pied")}
-      </div>
-      <span class="footer-location">PARIS, FRANCE</span>
+    pro = path == "/professionnels.html"
+    appel = "" if path in SANS_APPEL + LEGALES else f"""
+<section class="appel">
+  <div class="wrap">
+    <h2>{"Parlez-nous de votre bien." if pro else "Parlez-nous de votre appartement."}</h2>
+    <div>
+      <p>L'arrondissement, la surface, {"l'état du bien" if pro else "ce que vous voulez changer"} : quelques lignes suffisent. Nous vous répondons pour organiser la visite, puis vous recevez un devis détaillé poste par poste.</p>
+      <a class="btn btn--clair" href="/contact.html{"?objectif=Professionnel" if pro else ""}" data-umami-event="devis-click" data-umami-event-place="appel-final">Demander un devis</a>
     </div>
-    <div class="footer-middle">
-      <div class="footer-column">
-        <h3>Explorer</h3>
+  </div>
+</section>"""
+    if path in SANS_APPEL:
+        barre = ""
+    else:
+        devis = '<a class="btn" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="flottant">{}</a>'
+        if path == "/estimateurs/":  # la barre suit le résultat du simulateur
+            barre = f'<div class="barre-mobile barre-mobile--prix" data-toujours><p id="barre-prix"></p>{devis.format("Devis précis")}</div>'
+        else:
+            barre = ('<div class="barre-mobile"><a class="btn btn--trait" href="/estimateurs/" data-umami-event="simulateur-click" data-umami-event-place="barre">Estimer</a>'
+                     f'{devis.format("Demander un devis")}</div>')
+    expl = "".join(f'<a href="{u}">{t}</a>' for u, t in NAV[1:])
+    return f"""{appel}
+<footer class="pied">
+  <div class="wrap">
+    <div class="pied__cols">
+      <div>
+        <a href="/" class="logo">{BRAND}</a>
+        <p>Artisans à Paris. Rénovation, home staging, design d'intérieur et photos immobilières.</p>
+        {social_icons("reseaux-icones")}
+      </div>
+      <div>
+        <h3>Services</h3>
+        {"".join(f'<a href="/{s["slug"]}.html">{esc(s["name"])}</a>' for s in SERVICES)}
+        <a href="/professionnels.html">Professionnels de l'immobilier</a>
+      </div>
+      <div>
+        <h3>L'atelier</h3>
         {expl}
       </div>
-      <div class="footer-column">
-        <h3>Services</h3>
-        {"".join(f'<a href="/{s["slug"]}.html">{esc(s["h1"])}</a>' for s in SERVICES)}
-      </div>
-      <div class="footer-column">
+      <div>
         <h3>Contact</h3>
-        <a href="/contact.html" data-umami-event="devis-click" data-umami-event-place="footer">Demandez un devis</a>
+        <a href="/contact.html" data-umami-event="devis-click" data-umami-event-place="footer">Demander un devis</a>
         <a href="mailto:{EMAIL}">{EMAIL}</a>
-        <p>Paris, France</p>
       </div>
     </div>
-    <div class="footer-bottom">
-      <div class="footer-legal">
-        <a href="/mentions-legales.html">Mentions légales</a>
-        <a href="/confidentialite.html">Confidentialité</a>
-        <a href="#" data-cookie-settings>Cookies</a>
-        <a href="/liens-affilies.html">Liens affiliés</a>
-        <a href="/accessibilite.html">Accessibilité</a>
-        <a href="/conditions.html">Conditions d'utilisation</a>
-      </div>
-      <p>© {date.today().year} {BRAND} — Tous droits réservés</p>
+    <div class="pied__bas">
+      <a href="/mentions-legales.html">Mentions légales</a>
+      <a href="/confidentialite.html">Confidentialité</a>
+      <a href="#" data-cookie-settings>Cookies</a>
+      <a href="/liens-affilies.html">Liens affiliés</a>
+      <a href="/accessibilite.html">Accessibilité</a>
+      <a href="/conditions.html">Conditions d'utilisation</a>
+      <p>© {date.today().year} {BRAND}</p>
     </div>
   </div>
 </footer>
-{'' if path in ('/contact.html', '/merci.html') else '<a class="devis-flottant" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="flottant">Demandez un devis</a>'}
-<script src="/js/main.js?v={css_version()}"></script>
+{barre}
+<script src="/js/main.js?v={js_version()}"></script>
 </body>
 </html>
 """
 
 
+def insecables(page_html):
+    """Typographie française : espace insécable avant ? ! : ; » € et après «, dans le texte seulement (ni balises, ni scripts)."""
+    i = page_html.find("<body")
+    morceaux = re.split(r"(<script.*?</script>|<[^>]+>)", page_html[i:], flags=re.S)
+    for k in range(0, len(morceaux), 2):
+        morceaux[k] = re.sub(r"« ", "«\u00a0", re.sub(r" (?=[?!:;»€])", "\u00a0", morceaux[k]))
+    return page_html[:i] + "".join(morceaux)
+
+
 def write(path, content):
+    if content.startswith("<!DOCTYPE") and "<body" in content:
+        content = insecables(content)
     full = os.path.join(OUT, path.lstrip("/"))
     if full.endswith("/"):
         full += "index.html"
@@ -463,9 +507,9 @@ def write(path, content):
 PAGES = []  # (path, lastmod, priority)
 
 
-def page(path, title, description, body, jsonld=(), hero=False, lastmod=TODAY, priority="0.6", **kw):
+def page(path, title, description, body, jsonld=(), lastmod=TODAY, priority="0.6", **kw):
     write(path if not path.endswith("/") else path + "index.html",
-          head(title, description, path, jsonld, **kw) + header(hero) + body + footer(path))
+          head(title, description, path, jsonld, **kw) + header(path) + body + footer(path))
     PAGES.append((path, lastmod, priority))
 
 
@@ -473,7 +517,7 @@ def cta_devis(place, texte="Un projet de rénovation, de home staging ou de déc
     return f"""
 <aside class="cta-devis">
   <p>{texte}</p>
-  <a class="btn" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="{place}">Demandez un devis</a>
+  <a class="btn btn--clair" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="{place}">Demander un devis</a>
 </aside>"""
 
 
@@ -484,141 +528,393 @@ def aff_notice(texts):
     return f'<p class="mention-aff">Contient des liens affiliés.{amz} <a href="/liens-affilies.html">En savoir plus</a></p>'
 
 
-# ---------------------------------------------------------------- accueil
-def wix(u, w=1000):
-    """Image Wix servie redimensionnée par le CDN Wix (les originaux pèsent jusqu'à 2,8 Mo)."""
-    return f"{u}/v1/fit/w_{w},h_{w},q_80/img.jpg" if "wixstatic.com" in u else u
+# ---------------------------------------------------------------- briques de page
+def fil(crumbs):
+    return ('<nav class="fil" aria-label="Fil d\'Ariane">' + '<i aria-hidden="true">/</i>'.join(
+        f'<a href="{u}">{esc(t)}</a>' if u else f"<span>{esc(t)}</span>" for t, u in crumbs) + "</nav>")
 
 
-GALERIE = [
-    "https://static.wixstatic.com/media/990b2f_b3f0397ceaa146f08fc655c63d8d6603~mv2.jpg",
-    "/img/realisation-5.jpg",
-    "https://static.wixstatic.com/media/990b2f_ea37cf52fc39498bb3cf0bdcae50b721~mv2.jpg",
-    "/img/realisation-4.jpg",
-    "/img/realisation-1.jpg",
-    "/img/realisation-6.jpg",
-    "https://static.wixstatic.com/media/990b2f_31e0ada49a0147ae87de59a973983700~mv2.jpg",
-    "https://static.wixstatic.com/media/990b2f_23b0f11b4dc5460e9c68d32c4ffc8220~mv2.jpg",
-    "/img/realisation-7.jpg",
-    "https://static.wixstatic.com/media/990b2f_0b2b945fd7ca47ee9049ea4e5103f7b1~mv2.jpg",
-    "https://static.wixstatic.com/media/990b2f_7c2c22f2d1694f1fa17cb2c14c24a5f0~mv2.jpg",
-    "https://static.wixstatic.com/media/990b2f_98778ebacb434d918b8e889cfd9cf00b~mv2.jpg",
+def tete(h1, crumbs, chapeau="", meta="", article=False, fine=False):
+    """Tête de page (texte seul)."""
+    c = f'<p class="tete__chapeau">{chapeau}</p>' if chapeau else ""
+    m = f'<p class="tete__meta">{meta}</p>' if meta else ""
+    return f"""
+<section class="tete{' tete--article' if article else ''}{' tete--fine' if fine else ''}">
+  <div class="wrap">{fil(crumbs)}<h1>{h1}</h1>{c}{m}</div>
+</section>"""
+
+
+def tete_image(h1, crumbs, texte, actions, img):
+    src, w, h, alt = img
+    return f"""
+<section class="tete tete--image">
+  <div class="wrap">{fil(crumbs)}
+    <div class="tete__texte"><h1>{h1}</h1>{texte}<div class="actions">{actions}</div></div>
+    <img src="{src}" width="{w}" height="{h}" alt="{esc(alt)}" fetchpriority="high">
+  </div>
+</section>"""
+
+
+def bouton_devis(place, texte="Demander un devis", params="", cls="btn"):
+    return f'<a class="{cls}" href="/contact.html{params}" data-umami-event="devis-click" data-umami-event-place="{place}">{texte}</a>'
+
+
+def bouton_prix(place, texte="Estimer mes travaux", tid="", cls="btn btn--trait"):
+    return f'<a class="{cls}" href="/estimateurs/{"?t=" + tid if tid else ""}" data-umami-event="simulateur-click" data-umami-event-place="{place}">{texte}</a>'
+
+
+def avec_sommaire(corps):
+    """Ajoute une ancre aux h2 du corps et renvoie (corps, sommaire)."""
+    items = []
+
+    def rep(m):
+        n = len(items) + 1
+        t = re.sub(r"<[^>]+>", "", m.group(2))
+        ident = re.search(r'id="([^"]+)"', m.group(1))
+        cid = ident.group(1) if ident else f"p{n}"
+        items.append((cid, t))
+        return m.group(0) if ident else f'<h2 id="{cid}"{m.group(1)}>{m.group(2)}</h2>'
+    corps = re.sub(r"<h2([^>]*)>(.*?)</h2>", rep, corps, flags=re.S)
+    if len(items) < 3:
+        return corps, ""
+    li = "".join(f'<li><a href="#{c}">{t}</a></li>' for c, t in items)
+    return corps, f'<nav class="sommaire" aria-label="Sommaire"><h2>Dans cette page</h2><ol>{li}</ol></nav>'
+
+
+def colonne(sommaire="", place="cote", titre="Un projet à Paris ?", texte="Décrivez-le en quelques lignes. Après la visite, vous recevez un devis détaillé poste par poste.", params="", tid=""):
+    return f"""<aside class="cote">{sommaire}
+    <div class="cote__devis"><h2>{titre}</h2><p>{texte}</p>{bouton_devis(place, params=params, cls="btn btn--clair")}{bouton_prix(place, "Estimer le prix d'abord", tid, "")}</div>
+  </aside>"""
+
+
+def compare(projet, avant, apres, noms, legende, w, h, ouverture=False):
+    """Curseur avant / après. avant, apres : (src, alt) ; images recadrées à l'identique."""
+    prio = ' fetchpriority="high"' if ouverture else ' loading="lazy" decoding="async"'
+    return f"""<figure class="compare"{" data-ouverture" if ouverture else ""} data-projet="{esc(projet)}">
+  <div class="compare__cadre" style="aspect-ratio:{w}/{h}">
+    <img src="{apres[0]}" width="{w}" height="{h}" alt="{esc(apres[1])}"{prio}>
+    <div class="compare__dessus"><img src="{avant[0]}" width="{w}" height="{h}" alt="{esc(avant[1])}"{prio}></div>
+    <span class="compare__nom compare__nom--g">{noms[0]}</span><span class="compare__nom compare__nom--d">{noms[1]}</span>
+    <div class="compare__poignee"></div>
+    <input type="range" min="0" max="100" value="50" aria-label="Comparer : {esc(noms[0].lower())} à gauche, {esc(noms[1].lower())} à droite">
+  </div>
+  <figcaption>{legende}</figcaption>
+</figure>"""
+
+
+I = "/img/projets/"
+# Images des services : (fichier, largeur, hauteur, description). Indépendantes de SERVICES["image"] (partage réseaux).
+VISUELS = {
+    "renovation-appartement-paris": (I + "murat-chantier.webp", 1050, 1400, "Chambre haussmannienne en fin de chantier : murs repeints, parquet mis à nu, rouleau et pot de peinture"),
+    "home-staging-paris": (I + "murat-salon.webp", 1300, 866, "Salon haussmannien clair, meublé et prêt à être photographié"),
+    "design-interieur-paris": (I + "decor-chambre.webp", 1000, 1282, "Proposition de décor pour une chambre haussmannienne : lin, vert olive et bois"),
+    "photos-immobilieres-paris": (I + "facade-paris.webp", 1200, 947, "Façade haussmannienne à Paris, balcons filants et toits en zinc"),
+}
+
+MURAT = compare(
+    "murat", (I + "murat-plan.webp", "Vue 3D de la cuisine : façades blanches, crédence et table effet marbre"),
+    (I + "murat-pose.webp", "La même cuisine une fois posée : façades blanches, crédence et plan effet marbre, éclairage intégré"),
+    ("Le plan", "La pose"), "Projet Murat, Paris : la cuisine dessinée en 3D, puis posée. Faites glisser.", 1300, 868, ouverture=True)
+
+FILM = [
+    (I + "murat-avant.webp", 820, 826, "Fenêtre et murs abîmés, parquet usé, avant les travaux", "Avant", "Murs fatigués, fenêtres écaillées, parquet usé."),
+    (I + "murat-plan-seul.webp", 609, 560, "Vue 3D de la future cuisine", "Le plan", "La cuisine se décide en 3D, avant le premier coup de marteau."),
+    (I + "murat-chantier.webp", 1050, 1400, "Pièce en travaux, murs clairs et parquet mis à nu", "Le chantier", "Murs et boiseries repris, parquet remis à nu."),
+    (I + "murat-pose.webp", 1300, 868, "Cuisine blanche posée, crédence effet marbre et éclairage intégré", "La pose", "Façades lisses, plan et crédence assortis, lumière intégrée."),
+    (I + "murat-salon.webp", 1300, 866, "Salon haussmannien rénové, cheminée noire et miroir doré", "La vie dedans", "Le même séjour, une fois meublé et habité."),
+]
+
+HOME_FAQ = [
+    ("Combien coûte la rénovation d'un appartement à Paris ?",
+     "<p>Tout dépend de la surface, de l'état du logement, des pièces et des matériaux. Le <a href=\"/estimateurs/\">simulateur</a> vous donne un premier ordre de grandeur, tiré de sources publiées et datées. Le prix de votre projet, lui, figure dans un devis détaillé, établi après visite.</p>"),
+    ("Faites-vous les travaux vous-mêmes ?",
+     "<p>Oui. Ateliers W est une entreprise d'artisans : nous réalisons les travaux, du gros œuvre aux finitions, sans intermédiaire. Vous gardez le même interlocuteur du plan à la réception.</p>"),
+    ("Pouvez-vous rénover une seule pièce ?",
+     "<p>Oui : une cuisine, une salle de bains ou des sols seuls, aussi bien qu'un appartement entier.</p>"),
+    ("Faut-il l'accord de la copropriété ?",
+     "<p>Pas pour des travaux purement privatifs. Oui dès que l'on touche aux parties communes ou à l'aspect extérieur : mur porteur, colonnes, fenêtres. Nous repérons ces points dès la visite. Pour en savoir plus : <a href=\"/journal/travaux-copropriete-faut-il-une-autorisation.html\">travaux en copropriété, faut-il une autorisation ?</a></p>"),
+    ("Je veux vendre : faut-il tout refaire ?",
+     "<p>Pas toujours. Quelques travaux ciblés, une <a href=\"/home-staging-paris.html\">mise en scène</a> et de <a href=\"/photos-immobilieres-paris.html\">bonnes photos</a> suffisent souvent à présenter un bien sous son meilleur jour. Nous vous le disons franchement après avoir vu l'appartement.</p>"),
 ]
 
 
+# ---------------------------------------------------------------- accueil
+def pellicule(place):
+    li = "".join(
+        f'<li><img src="{s}" width="{w}" height="{h}" alt="{esc(a)}" loading="lazy" decoding="async"><div><b>{t}</b><span>{d}</span></div></li>'
+        for s, w, h, a, t, d in FILM)
+    chev = lambda d: f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{d}"/></svg>'
+    return f"""<ol class="film" tabindex="0" aria-label="Les étapes du projet Murat, à faire défiler">{li}</ol>
+  <div class="wrap film-commandes">
+    <div class="film-fleches"><button class="film-btn" type="button" aria-label="Étape précédente">{chev("M15 5l-7 7 7 7")}</button><button class="film-btn" type="button" aria-label="Étape suivante">{chev("M9 5l7 7-7 7")}</button></div>
+    {place}
+  </div>"""
+
+
 def build_home():
-    recents = POSTS[:3]
-    cartes = "".join(
-        f'<a class="carte" href="/journal/{p["slug"]}.html"><span class="carte__cat">{esc(p["category"])}</span>'
-        f'<h3>{esc(p["h1"])}</h3><p>{esc(p["description"])}</p><span class="carte__date">{fr_date(p["date"])}</span></a>'
-        for p in recents)
-    guides = "".join(
-        f'<a class="carte" href="/guides/{g["slug"]}.html"><span class="carte__cat">Guide</span>'
-        f'<h3>{esc(g["h1"])}</h3><p>{esc(g["description"])}</p></a>'
-        for g in GUIDES[:3])
-    gal = "".join(
-        f'<img{" class=\"nouvelle-ligne\"" if i % 3 == 0 and i else ""} src="{wix(u)}" alt="Réalisation {BRAND} à Paris : rénovation et aménagement intérieur ({i + 1})" loading="lazy" decoding="async">'
-        for i, u in enumerate(GALERIE))
+    envies = [
+        ("renovation-appartement-paris", "le rénover", "Rénovation", "Cuisine, salle de bains, sols, murs, cloisons. Du gros œuvre aux finitions.", "service-renovation"),
+        ("home-staging-paris", "le vendre", "Home staging", "Petits travaux et mise en scène, pour que les visiteurs se projettent dès l'entrée.", "service-home-staging"),
+        ("design-interieur-paris", "le repenser", "Design d'intérieur", "Plan, couleurs, matières, lumière, rangements sur mesure. Puis nos artisans réalisent.", "service-design"),
+        ("photos-immobilieres-paris", "le montrer", "Photos immobilières", "Préparation du bien, photos d'annonce, visuels avant / après, pour vendre ou louer.", "service-communication"),
+    ]
+    lignes = "".join(
+        f'<a class="envie{" est-actif" if i == 0 else ""}" href="/{s}.html" data-umami-event="service-click" data-umami-event-place="{ev}">'
+        f'<strong>{verbe}</strong><img src="{VISUELS[s][0]}" width="{VISUELS[s][1]}" height="{VISUELS[s][2]}" alt="" loading="lazy" decoding="async"><span><b>{nom}</b><span>{txt}</span></span></a>'
+        for i, (s, verbe, nom, txt, ev) in enumerate(envies))
+    images = "".join(
+        f'<img{" class=\"est-actif\"" if i == 0 else ""} src="{VISUELS[s][0]}" width="{VISUELS[s][1]}" height="{VISUELS[s][2]}" alt="{esc(VISUELS[s][3])}" loading="lazy" decoding="async">'
+        for i, (s, *_) in enumerate(envies))
+    puces = "".join(
+        f'<a href="/estimateurs/?t={t["id"]}" data-umami-event="simulateur-click" data-umami-event-place="accueil-{t["id"]}">{esc(t["label"].split(" (")[0])}</a>' for t in TRAVAUX)
+    faq = "".join(f"<details><summary>{esc(q)}</summary><div>{a}</div></details>" for q, a in HOME_FAQ)
+    guides = "".join(f'<li><a href="/guides/{g["slug"]}.html">{esc(g["h1"])}</a></li>' for g in GUIDES[:4])
+    posts = "".join(f'<li><a href="/journal/{p["slug"]}.html">{esc(p["h1"])}</a></li>' for p in POSTS[:4])
     body = f"""
-<section class="hero">
-  <div class="hero__contenu">
-    <p>De la conception à la pose, sans intermédiaire</p>
-    <h1>Ateliers W <span class="hero__sous-titre">Rénovation, home staging et design d'intérieur à Paris</span></h1>
-    <p class="hero__metiers">Rénovation · Home staging · Design d'intérieur · Communication immobilière</p>
-    <a class="btn" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="hero">Demandez un devis</a>
-    <a class="hero__lien" href="/estimateurs/" data-umami-event="simulateur-click" data-umami-event-place="hero">Ou estimez d'abord le prix de vos travaux →</a>
-  </div>
-</section>
-
-<section class="intro">
+<main>
+<section class="ouverture">
   <div class="wrap">
-    <p class="intro__citation">« Rénover, mettre en scène, valoriser : un seul atelier, du chantier jusqu'à l'annonce. »</p>
-    <p class="intro__texte">{BRAND} vous accompagne dans vos projets de valorisation immobilière : rénover un bien, le mettre en scène pour la vente, repenser son décor ou aider les acheteurs à s'y projeter grâce à de belles images.</p>
-  </div>
-</section>
-
-<section class="section expertises" id="expertises">
-  <div class="wrap">
-    <h2>Nos services</h2>
-    <div class="expertises__grille">
-      <a class="tuile" href="/renovation-appartement-paris.html" data-umami-event="service-click" data-umami-event-place="service-renovation">
-        <img src="/img/service-renovation.jpg" alt="Cuisine rénovée avec îlot" loading="lazy">
-        <h3>Rénovation</h3><p>Du gros œuvre aux finitions, intérieur et extérieur</p></a>
-      <a class="tuile" href="/home-staging-paris.html" data-umami-event="service-click" data-umami-event-place="service-home-staging">
-        <img src="/img/service-home-staging.jpg" alt="Salon mis en scène pour une vente" loading="lazy">
-        <h3>Home staging<br>&amp; mise en scène</h3><p>Valoriser un bien pour le vendre vite et bien</p></a>
-      <a class="tuile" href="/design-interieur-paris.html" data-umami-event="service-click" data-umami-event-place="service-design">
-        <img src="/img/service-design-interieur.jpg" alt="Chambre au décor soigné" loading="lazy">
-        <h3>Design<br>d'intérieur</h3><p>Couleurs, matières, plan et ambiance</p></a>
-      <a class="tuile" href="/photos-immobilieres-paris.html" data-umami-event="service-click" data-umami-event-place="service-communication">
-        <img src="/img/service-communication-immobiliere.jpg" alt="Séjour et cuisine ouverte photographiés pour une annonce" loading="lazy">
-        <h3>Communication<br>immobilière</h3><p>Photos, annonce et visuels avant / après</p></a>
-    </div>
-  </div>
-</section>
-
-<section class="section entreprise" id="entreprise">
-  <div class="wrap">
-    <h2>Notre entreprise</h2>
-    <div class="entreprise__grille">
-      <img src="{wix("https://static.wixstatic.com/media/990b2f_128f53b0d23041e7aa7f744d688919c4~mv2.jpg", 1200)}" alt="{BRAND}, la rencontre des idées et du savoir-faire" loading="lazy">
-      <div>
-        <h3>La rencontre des idées et du savoir-faire</h3>
-        <p>Entreprise française d'artisans, nous sommes spécialisés dans la construction, la rénovation et la transformation d'espaces intérieurs et extérieurs.<br>
-        Nos services sur mesure s'adaptent à vos envies et donnent vie à vos idées, du plan à la réalisation.</p>
-        <p class="entreprise__plus">Rénovation, home staging, design d'intérieur et communication immobilière : tout est réuni sous un même toit.</p>
-        <a class="btn" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="entreprise">Demandez un devis</a>
-        <a class="lien-fleche" href="/notre-methode.html">Notre méthode →</a>
+    <h1><span>Votre appartement à&nbsp;Paris, </span><span>rénové du plan à la pose.</span></h1>
+    <div class="ouverture__grille">
+      <div class="ouverture__texte">
+        <p>Rénovation, home staging et design d'intérieur. Un seul interlocuteur conçoit le projet avec vous, puis nos artisans le réalisent.</p>
+        <div class="actions">{bouton_devis("hero")}{bouton_prix("hero")}</div>
+        <p class="petit">Une visite, puis un devis détaillé poste par poste.</p>
       </div>
+      {MURAT}
     </div>
   </div>
 </section>
 
-<section class="section" id="realisations">
+<section class="section" id="expertises">
   <div class="wrap">
-    <h2>Nos réalisations</h2>
-    <div class="galerie">{gal}</div>
+    <h2 class="t2">Votre appartement, vous voulez…</h2>
+    <div class="envies__grille">
+      <div>{lignes}
+        <p class="envies__pro">Agence, marchand de biens, promoteur ? <a class="lien" href="/professionnels.html">Ce que nous faisons pour vous</a></p>
+      </div>
+      <div class="envies__images">{images}</div>
+    </div>
   </div>
 </section>
 
-<section class="section conseils">
+<section class="section chantier" id="realisations">
+  <div class="wrap chantier__tete">
+    <h2 class="t2">Projet Murat, un appartement haussmannien repris pièce par pièce.</h2>
+    <p>Un seul atelier du premier jour au dernier : c'est la même équipe qui a dessiné la cuisine et qui l'a posée.</p>
+  </div>
+  {pellicule('<a class="lien" href="/realisations.html">Voir nos autres projets</a>')}
+</section>
+
+<section class="section prix">
   <div class="wrap">
-    <h2>Conseils &amp; guides</h2>
-    <div class="cartes">{guides}{cartes}</div>
-    <p class="centre"><a class="lien-fleche" href="/journal/">Tout le Journal →</a> <a class="lien-fleche" href="/guides/">Tous les guides →</a></p>
+    <div>
+      <h2 class="t2">Combien coûtent vos travaux ?</h2>
+      <p>Choisissez un poste, indiquez la surface : le simulateur affiche une fourchette de prix tirée de sources publiées et datées. Sans laisser vos coordonnées.</p>
+    </div>
+    <div class="prix__choix">{puces}</div>
   </div>
 </section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="t2">Comment ça se passe</h2>
+    <div class="deroule">
+      <ol>
+        <li><div><h3>On vient voir</h3><p>Le logement, vos habitudes, votre objectif : y vivre, louer ou vendre. On repère tout de suite ce qui demande l'accord de la copropriété.</p></div></li>
+        <li><div><h3>On dessine</h3><p>Plan, matériaux, couleurs, rangements. Vous voyez le projet avant de vous engager dans les travaux.</p></div></li>
+        <li><div><h3>On chiffre, poste par poste</h3><p>Vous savez ce que coûte chaque partie du chantier, et vous arbitrez.</p></div></li>
+        <li><div><h3>Nos artisans réalisent</h3><p>Pas d'intermédiaire. Vous suivez l'avancement et nous faisons le tour du chantier ensemble avant de le clore.</p></div></li>
+      </ol>
+      <aside class="feuille">
+        <h3>Dans votre devis, chaque poste a sa ligne</h3>
+        <ul>
+          <li>Dépose et évacuation<span>on le fait</span></li><li>Électricité<span>on le fait</span></li><li>Plomberie<span>on le fait</span></li>
+          <li>Cloisons et enduits<span>on le fait</span></li><li>Sols<span>plus tard</span></li><li>Pose de la cuisine<span>on le fait</span></li><li>Peinture<span>vous vous en chargez</span></li>
+        </ul>
+        <p>Un exemple d'arbitrage. Vous gardez, vous retirez, vous reportez : c'est vous qui décidez.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap questions">
+    <h2 class="t2">Avant de nous écrire</h2>
+    <div>{faq}</div>
+  </div>
+</section>
+
+<section class="section lectures">
+  <div class="wrap">
+    <h2 class="t2">Bien choisir, sans se tromper</h2>
+    <div class="lectures__grille">
+      <div><h3>Comparer les matériaux</h3><ul>{guides}</ul><a class="lien" href="/guides/">Tous les guides</a></div>
+      <div><h3>Comprendre les règles</h3><ul>{posts}</ul><a class="lien" href="/journal/">Tout le Journal</a></div>
+    </div>
+  </div>
+</section>
+</main>
 {newsletter_block("accueil")}
 """
-    ld = [org_jsonld()]
     page("/", f"Rénovation & home staging à Paris | {BRAND}",
          f"{BRAND}, entreprise de rénovation, home staging, design d'intérieur et communication immobilière à Paris. De la conception à la pose, sans intermédiaire.",
-         body, ld, hero=True, priority="1.0")
+         body, [org_jsonld(), faq_jsonld(HOME_FAQ)], priority="1.0")
+
+
+# ---------------------------------------------------------------- réalisations
+def build_realisations():
+    def fig(f, w, h, alt, leg, cls=""):
+        return f'<figure class="{cls}"><img src="{I}{f}" width="{w}" height="{h}" alt="{esc(alt)}" loading="lazy" decoding="async"><figcaption>{leg}</figcaption></figure>'
+    canal = compare(
+        "canal-saint-martin", (I + "canal-avant.webp", "La cuisine d'origine, démontée : étagères vides, évier sur pieds"),
+        (I + "canal-projet.webp", "Visuel du projet : façades blanches à cadre, plan noir, évier blanc et robinet noir"),
+        ("L'existant", "Le projet"), "La même pièce, la même fenêtre : à gauche l'existant, à droite le visuel du projet. Faites glisser.", 1024, 715)
+    body = f"""
+{tete("Nos réalisations à Paris", [("Accueil", "/"), ("Réalisations", "")], "Des appartements et des cuisines, du premier relevé à la pose. Nous précisons toujours ce qui est une photo et ce qui est une vue 3D.")}
+<main>
+<section class="projet">
+  <div class="wrap">
+    <div class="projet__tete"><h2 class="t2">Projet Murat</h2>
+      <div><p>Au départ, un appartement haussmannien fatigué : murs jaunis, fenêtres écaillées, parquet usé. Nous avons gardé les moulures, les cheminées et le parquet, et installé une cuisine ouverte sur le séjour, avec un îlot.</p></div></div>
+    {MURAT.replace(" data-ouverture", "").replace(' fetchpriority="high"', "")}
+    <div class="mosaique">
+      {fig("murat-avant.webp", 820, 826, "Fenêtre écaillée, murs jaunis et parquet usé", "<b>Avant.</b> Murs jaunis, menuiseries écaillées.", "m5")}
+      {fig("murat-salon.webp", 1300, 866, "Séjour rénové : murs blancs, moulures, cheminée noire", "<b>Après.</b> Le séjour, boiseries et parquet conservés.", "m7")}
+      {fig("murat-chantier.webp", 1050, 1400, "La chambre en travaux, cheminée d'angle et parquet à nu", "<b>Pendant.</b> La chambre en cours de peinture.", "m5")}
+      {fig("murat-chambre.webp", 1300, 866, "La même chambre terminée et meublée", "<b>Après.</b> La même chambre, la même cheminée d'angle.", "m7")}
+      {fig("murat-sejour.webp", 1300, 866, "Séjour ouvert sur la cuisine avec îlot", "Le séjour, ouvert sur la cuisine.", "")}
+      {fig("murat-cuisine.webp", 1300, 866, "Cuisine blanche avec îlot rainuré, crédence effet marbre", "L'îlot rainuré et la crédence assortie au plan.", "")}
+    </div>
+  </div>
+</section>
+<section class="projet">
+  <div class="wrap">
+    <div class="projet__tete"><h2 class="t2">Projet Canal Saint-Martin</h2>
+      <div><p>Une petite cuisine d'angle, repensée sur mesure : façades à cadre, plan sombre, et des rangements en hauteur sans masquer la fenêtre.</p></div></div>
+    {canal}
+  </div>
+</section>
+<section class="projet">
+  <div class="wrap">
+    <div class="projet__tete"><h2 class="t2">Projet Dali</h2>
+      <div><p>Une cuisine ouverte bleu pétrole, avec un îlot qui sert de table et de séparation. Le mur du salon reprend la même couleur pour lier les deux pièces.</p></div></div>
+    <div class="mosaique" style="margin-top:0">
+      {fig("dali-plan.webp", 1400, 436, "Vue 3D de l'ensemble de la pièce, cuisine bleu pétrole et bibliothèque", "<b>Vue 3D.</b> L'implantation dans la pièce entière.", "m12")}
+      {fig("dali-projet.webp", 1400, 921, "Visuel du projet : cuisine bleu pétrole, plan blanc, tabourets blancs", "<b>Visuel du projet.</b> Couleurs, matières et lumière.", "m12")}
+    </div>
+  </div>
+</section>
+<section class="projet">
+  <div class="wrap">
+    <div class="projet__tete"><h2 class="t2">Un salon-bibliothèque</h2>
+      <div><p>Un mur bleu nuit pour faire ressortir le bois des meubles et des livres, sans assombrir la pièce : les trois autres murs restent clairs.</p></div></div>
+    <div class="mosaique" style="margin-top:0">{fig("salon-bleu.webp", 1400, 788, "Salon au mur bleu nuit, bibliothèques en bois et parquet", "Le salon, en lumière naturelle.", "m12")}</div>
+  </div>
+</section>
+</main>"""
+    path = "/realisations.html"
+    page(path, f"Réalisations : rénovation d'appartements à Paris | {BRAND}",
+         "Rénovation d'appartement haussmannien, cuisines sur mesure, salon : les projets d'Ateliers W à Paris, du plan 3D à la pose, avant et après.",
+         body, [breadcrumb([("Accueil", "/"), ("Réalisations", path)])], priority="0.8")
+
+
+# ---------------------------------------------------------------- professionnels de l'immobilier
+def build_professionnels():
+    p = "?objectif=Professionnel"
+    body = f"""
+{tete_image("Agences, marchands de biens, promoteurs", [("Accueil", "/"), ("Professionnels", "")],
+  "<p>Travaux, mise en scène et photos : un seul atelier prépare vos biens à Paris, du premier état des lieux à l'annonce.</p>",
+  bouton_devis("pro-haut", "Nous confier un bien", p) + '<a class="btn btn--trait" href="/realisations.html">Voir nos réalisations</a>', VISUELS["photos-immobilieres-paris"])}
+<main class="section" style="padding-top:clamp(5rem,9vw,8rem)">
+  <div class="wrap">
+    <div class="metiers">
+      <section class="metier"><h2>Agences immobilières</h2><div>
+        <p>Un bien à rafraîchir avant sa commercialisation ? Nous intervenons pour vos vendeurs : petits travaux, <a class="lien" href="/home-staging-paris.html">home staging</a>, puis <a class="lien" href="/photos-immobilieres-paris.html">photos pour l'annonce</a>.</p>
+        <p>Après une visite sur place, vous recevez un devis détaillé poste par poste, que vous pouvez transmettre à votre client.</p></div></section>
+      <section class="metier"><h2>Marchands de biens</h2><div>
+        <p>Achat, rénovation, revente : nous prenons en charge la <a class="lien" href="/renovation-appartement-paris.html">rénovation des lots</a> avec un seul interlocuteur, puis nous préparons et photographions les biens pour la revente.</p>
+        <p>Chaque poste est chiffré séparément, pour que vous puissiez arbitrer lot par lot.</p></div></section>
+      <section class="metier"><h2>Promoteurs</h2><div>
+        <p>Réhabilitations et petits programmes : finitions, aménagement intérieur, <a class="lien" href="/design-interieur-paris.html">design d'intérieur</a>.</p>
+        <p>Nous mettons aussi en scène un logement témoin et réalisons les visuels de commercialisation.</p></div></section>
+    </div>
+    <div class="deroule" style="margin-top:clamp(3rem,7vw,6rem)">
+      <div><h2 class="t2" style="margin-bottom:clamp(1.75rem,3.5vw,3rem)">Vous nous confiez un bien</h2>
+      <ol>
+        <li><div><h3>Vous nous écrivez</h3><p>L'adresse, l'état du bien, ce que vous attendez : une remise en état, une mise en scène, des photos, ou les trois.</p></div></li>
+        <li><div><h3>Nous passons le voir</h3><p>Avec vous ou avec votre client.</p></div></li>
+        <li><div><h3>Vous recevez le devis</h3><p>Détaillé poste par poste, prêt à être transmis.</p></div></li>
+        <li><div><h3>Nous réalisons, puis nous photographions</h3><p>Le bien est prêt à être publié.</p></div></li>
+      </ol></div>
+      <aside class="feuille"><h3>Pour aller plus vite, joignez</h3>
+        <ul><li>L'adresse ou l'arrondissement</li><li>La surface</li><li>Un plan, si vous l'avez</li><li>La date de mise en vente souhaitée</li></ul>
+        <p style="margin-bottom:1.25rem">Vous pouvez aussi nous écrire à <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>{bouton_devis("pro-bas", "Nous confier un bien", p)}</aside>
+    </div>
+  </div>
+</main>"""
+    path = "/professionnels.html"
+    ld = {"@context": "https://schema.org", "@type": "Service", "name": "Rénovation, home staging et photos pour les professionnels de l'immobilier",
+          "serviceType": "Préparation de biens immobiliers", "url": SITE + path, "areaServed": {"@type": "City", "name": "Paris"},
+          "audience": {"@type": "BusinessAudience", "audienceType": "Agences immobilières, marchands de biens, promoteurs"},
+          "provider": {"@id": SITE + "/#org", "@type": "HomeAndConstructionBusiness", "name": BRAND, "url": SITE + "/"}}
+    page(path, f"Agences, marchands de biens, promoteurs à Paris | {BRAND}",
+         "Travaux, home staging et photos pour les agences immobilières, marchands de biens et promoteurs à Paris : un seul atelier, un devis poste par poste.",
+         body, [ld, breadcrumb([("Accueil", "/"), ("Professionnels", path)])], priority="0.8", image="/img/service-communication-immobiliere.jpg")
 
 
 # ---------------------------------------------------------------- contact
 def build_contact():
+    def puces(nom, valeurs):
+        return "".join(f'<label class="puce"><input type="radio" name="{nom}" value="{esc(v)}"><span>{t}</span></label>' for v, t in valeurs)
+    services = puces("service", [("Rénovation", "Rénovation"), ("Home staging", "Home staging"), ("Design d'intérieur", "Design d'intérieur"),
+                                 ("Communication immobilière", "Photos et annonce"), ("Autre / plusieurs", "Plusieurs, ou je ne sais pas")])
+    objectifs = puces("objectif", [("Y vivre", "Y vivre"), ("Vendre", "Vendre"), ("Louer", "Louer"), ("Professionnel", "Je suis un professionnel")])
     body = f"""
-<main class="section contact contact-page">
+<main class="contact">
   <div class="wrap">
-    <h1 class="titre-page titre-page--clair">Demandez un devis</h1>
-    <p class="contact__intro">Rénovation, home staging, design d'intérieur ou photos pour une annonce : décrivez votre projet (adresse ou arrondissement, surface, délais). Nous revenons vers vous rapidement.</p>
-    <form action="https://formspree.io/f/xljglkry" method="POST" class="form-devis">
-      <div><label for="nom">Nom</label><input id="nom" name="nom" type="text" required autocomplete="name"></div>
-      <div><label for="email">E-mail*</label><input id="email" name="email" type="email" required autocomplete="email"></div>
-      <div><label for="tel">Téléphone</label><input id="tel" name="telephone" type="tel" autocomplete="tel"></div>
-      <div><label for="service">Service</label>
-        <select id="service" name="service">
-          <option>Rénovation</option><option>Home staging</option><option>Design d'intérieur</option>
-          <option>Communication immobilière</option><option>Autre / plusieurs</option>
-        </select></div>
-      <div><label for="message">Votre projet</label><textarea id="message" name="message" required></textarea></div>
-      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <p class="contact__rgpd">Vos informations servent uniquement à répondre à votre demande. <a href="/confidentialite.html">Confidentialité</a></p>
-      <div><button class="btn" type="submit">Envoyer</button></div>
-      <p class="retour" role="status" aria-live="polite"></p>
-    </form>
-    <p class="contact__mail">Vous préférez l'e-mail ? <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+    {fil([("Accueil", "/"), ("Devis", "")])}
+    <div class="contact__grille">
+      <div class="contact__gauche">
+        <div>
+          <h1>Demander un devis</h1>
+          <p class="contact__intro">Quelques lignes suffisent. Nous vous répondons pour comprendre le projet et organiser la visite.</p>
+        </div>
+        <div class="contact__suite">
+          <h2>Ce qui se passe ensuite</h2>
+          <ol class="etapes">
+            <li><strong>Nous vous répondons</strong> par e-mail ou par téléphone, comme vous préférez.</li>
+            <li><strong>Nous venons voir</strong> le logement et parler de votre objectif.</li>
+            <li><strong>Vous recevez un devis</strong> détaillé poste par poste, à garder, ajuster ou refuser.</li>
+          </ol>
+          <p class="contact__mail">Vous préférez l'e-mail ? <a class="lien" href="mailto:{EMAIL}">{EMAIL}</a></p>
+        </div>
+      </div>
+      <div>
+      <form action="https://formspree.io/f/xljglkry" method="POST" class="form-devis">
+        <div class="estimation-jointe" hidden><p><strong>Votre estimation est jointe.</strong><br><span></span></p><button type="button">Retirer</button></div>
+        <input type="hidden" name="estimation" value="">
+        <fieldset><legend>De quoi avez-vous besoin ?</legend><div class="puces">{services}</div></fieldset>
+        <fieldset><legend>Ce logement, c'est pour… <small>(facultatif)</small></legend><div class="puces">{objectifs}</div></fieldset>
+        <div class="champ"><label for="message">Votre projet</label>
+          <textarea id="message" name="message" required placeholder="Exemple : appartement de deux pièces dans le 11e. Refaire la cuisine et ouvrir sur le séjour."></textarea><span class="erreur" role="alert" hidden></span></div>
+        <div class="champs2">
+          <div class="champ"><label for="nom">Nom</label><input id="nom" name="nom" type="text" required autocomplete="name"><span class="erreur" role="alert" hidden></span></div>
+          <div class="champ"><label for="tel">Téléphone <small>(facultatif)</small></label><input id="tel" name="telephone" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="champ"><label for="email">E-mail</label><input id="email" name="email" type="email" required autocomplete="email" inputmode="email"><span class="erreur" role="alert" hidden></span></div>
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn" type="submit">Envoyer ma demande</button>
+        <p class="retour" role="alert"></p>
+        <p class="contact__rgpd">Vos informations servent uniquement à répondre à votre demande. <a href="/confidentialite.html">Confidentialité</a></p>
+      </form>
+      <div class="form-devis envoye" tabindex="-1" hidden>
+        <h2>Votre demande est envoyée.</h2>
+        <p>Nous vous répondons à <strong></strong>. Si vous ne voyez rien arriver, pensez à regarder dans vos indésirables.</p>
+        <div class="actions"><a class="btn" href="/realisations.html">Voir nos réalisations</a><a class="btn btn--trait" href="/guides/">Lire nos guides</a></div>
+      </div>
+      </div>
+    </div>
   </div>
 </main>"""
     page("/contact.html", f"Demandez un devis | {BRAND}",
@@ -626,45 +922,20 @@ def build_contact():
          body, [breadcrumb([("Accueil", "/"), ("Devis", "/contact.html")])], priority="0.8")
 
 
-
-PHOTOS_BANDEAU = ["/img/realisation-4.jpg", "/img/realisation-5.jpg", "/img/realisation-1.jpg",
-                  "/img/realisation-6.jpg", "/img/service-renovation.jpg", "/img/service-design-interieur.jpg"]
-
-
-def bandeau(h1, crumbs, image="/img/realisation-4.jpg", kicker="", meta=""):
-    """Bandeau photo en tête des pages de contenu (même esprit que l'accueil).
-    Les images /img/og/ contiennent déjà du texte : on les remplace par une vraie photo."""
-    if not image or image.startswith("/img/og/"):
-        image = PHOTOS_BANDEAU[sum(map(ord, h1)) % len(PHOTOS_BANDEAU)]
-    fil = " › ".join(f'<a href="{u}">{esc(t)}</a>' if u else esc(t) for t, u in crumbs)
-    k = f'<p class="bandeau-page__kicker">{esc(kicker)}</p>' if kicker else ""
-    m = f'<p class="bandeau-page__meta">{meta}</p>' if meta else ""
-    return f"""
-<section class="bandeau-page" style="background-image:url('{image}')">
-  <div class="wrap bandeau-page__contenu">
-    <nav class="fil fil--clair" aria-label="Fil d'Ariane">{fil}</nav>
-    {k}<h1>{h1}</h1>{m}
-  </div>
-</section>"""
-
-
 # ---------------------------------------------------------------- pages simples
 def simple(path, title, description, h1, content, crumb, priority="0.3"):
     body = f"""
-{bandeau(h1, [("Accueil", "/"), (crumb, "")])}
-<main class="section page-texte">
-  <div class="wrap texte">
+{tete(h1, [("Accueil", "/"), (crumb, "")])}
+<main class="wrap corps corps--seul">
+  <div class="texte">
     {content}
   </div>
 </main>"""
-    page(path, title, description, body, [breadcrumb([("Accueil", "/"), (crumb, path)])], priority=priority, hero=True)
+    page(path, title, description, body, [breadcrumb([("Accueil", "/"), (crumb, path)])], priority=priority)
 
 
 def build_static_pages():
-    simple("/notre-methode.html", f"Notre méthode | {BRAND}",
-           "Comment Ateliers W mène un projet : visite, conception, chantier sans intermédiaire, mise en scène et images. Et comment nous écrivons nos guides.",
-           "Notre méthode", f"""
-<p class="chapeau">{BRAND} est une entreprise française d'artisans basée à Paris. Nous réunissons sous un même toit la rénovation, le home staging, le design d'intérieur et la communication immobilière.</p>
+    corps, som = avec_sommaire(f"""
 <h2>Un seul interlocuteur, du plan à la pose</h2>
 <ol class="etapes">
   <li><strong>Écoute et visite.</strong> Nous comprenons votre objectif : habiter mieux, louer, ou vendre vite et bien.</li>
@@ -672,15 +943,24 @@ def build_static_pages():
   <li><strong>Réalisation sans intermédiaire.</strong> Nos artisans réalisent les travaux, du gros œuvre aux finitions.</li>
   <li><strong>Mise en scène et images.</strong> Pour une vente ou une location : home staging, photos et visuels avant / après.</li>
 </ol>
+<h2>Le plan d'abord, pour éviter les surprises</h2>
+<p>Avant de poser quoi que ce soit, nous dessinons. Vous validez l'implantation, les matériaux et les couleurs sur une vue de la pièce, pas sur une promesse.</p>
+{MURAT.replace(" data-ouverture", "").replace(' fetchpriority="high"', "")}
 <h2>Comment nous écrivons nos guides et notre Journal</h2>
 <ul>
   <li>Nous répondons à de vraies questions que se posent les propriétaires, acheteurs et vendeurs.</li>
   <li>Les règles (copropriété, urbanisme, aides) viennent de sources officielles, citées en bas de chaque article : Service-Public, ANIL, ministères, fabricants.</li>
   <li>Nous n'inventons ni prix, ni chiffres, ni avis clients. Quand un prix dépend du chantier, nous le disons.</li>
   <li>Certains liens vers des produits peuvent être des liens affiliés : ils sont signalés et ne changent jamais nos conseils. <a href="/liens-affilies.html">En savoir plus</a>.</li>
-</ul>
-{cta_devis("methode")}
-""", "Notre méthode", priority="0.6")
+</ul>""")
+    page("/notre-methode.html", f"Notre méthode | {BRAND}",
+         "Comment Ateliers W mène un projet : visite, conception, chantier sans intermédiaire, mise en scène et images. Et comment nous écrivons nos guides.",
+         f"""
+{tete("Notre méthode", [("Accueil", "/"), ("Notre méthode", "")], f"{BRAND} est une entreprise française d'artisans basée à Paris. Nous réunissons sous un même toit la rénovation, le home staging, le design d'intérieur et la communication immobilière.")}
+<main class="wrap corps">
+  <div class="texte">{corps}</div>
+  {colonne(som, "methode")}
+</main>""", [breadcrumb([("Accueil", "/"), ("Notre méthode", "/notre-methode.html")])], priority="0.6")
 
     lg = LEGAL
     ident = "".join(f"<li>{lab} : {esc(v)}</li>" for lab, v in [
@@ -753,24 +1033,38 @@ def build_static_pages():
 
 
 # ---------------------------------------------------------------- services
+# Service proposé dans le formulaire et travaux du simulateur, présélectionnés depuis chaque page service.
+SERVICE_FORM = {"renovation-appartement-paris": "Rénovation", "home-staging-paris": "Home staging",
+                "design-interieur-paris": "Design d'intérieur", "photos-immobilieres-paris": "Communication immobilière"}
+SERVICE_PRIX = {"renovation-appartement-paris": "cuisine", "home-staging-paris": "peinture"}
+
+
 def build_services():
     for sv in SERVICES:
+        slug = sv["slug"]
         f = lambda t: expand(t.replace("{BRAND}", BRAND))
-        path = f"/{sv['slug']}.html"
-        secs = "".join(f"<h2>{esc(h)}</h2>{f(c)}" for h, c in sv["sections"])
+        path = f"/{slug}.html"
+        params = f"?service={quote_plus(SERVICE_FORM[slug])}" if slug in SERVICE_FORM else ""
+        secs, som = avec_sommaire("".join(f"<h2>{esc(h)}</h2>{f(c)}" for h, c in sv["sections"]))
         faq = [(q, a.replace("{BRAND}", BRAND)) for q, a in sv["faq"]]
-        autres = "".join(f'<li><a href="/{o["slug"]}.html">{esc(o["h1"])}</a></li>' for o in SERVICES if o is not sv)
+        vis = VISUELS.get(slug) or (sv["image"], 1400, 1050, sv["alt"])
+        voisins = "".join(
+            f'<a href="/{o["slug"]}.html"><img src="{VISUELS[o["slug"]][0]}" width="{VISUELS[o["slug"]][1]}" height="{VISUELS[o["slug"]][2]}" alt="" loading="lazy" decoding="async"><b>{esc(o["name"])}</b></a>'
+            for o in SERVICES if o is not sv and o["slug"] in VISUELS)
+        second = (bouton_prix("service-" + slug, tid=SERVICE_PRIX[slug]) if slug in SERVICE_PRIX
+                  else '<a class="btn btn--trait" href="/realisations.html">Voir nos réalisations</a>')
         body = f"""
-{bandeau(esc(sv['h1']), [("Accueil", "/"), ("Services", "/#expertises")], sv["image"], BRAND)}
-<main class="section page-texte">
-  <article class="wrap texte">
-    {f(sv['intro'])}
-    {cta_devis("service-" + sv['slug'] + "-haut", "Décrivez votre projet (adresse ou arrondissement, surface, délais) : nous vous répondons avec un devis.")}
+{tete_image(esc(sv['h1']), [("Accueil", "/"), ("Services", "/#expertises"), (sv["name"], "")], f(sv['intro']),
+            bouton_devis("service-" + slug + "-haut", params=params) + second, vis)}
+<main>
+<div class="wrap corps corps--image">
+  <article class="texte">
     {secs}
     {faq_html(faq)}
-    <section class="lies"><h2>Nos autres services</h2><ul>{autres}</ul></section>
-    {cta_devis("service-" + sv['slug'])}
   </article>
+  {colonne(som, "service-" + slug, "Parlons de votre projet", params=params, tid=SERVICE_PRIX.get(slug, ""))}
+</div>
+<section class="voisinage"><div class="wrap"><h2>Nos autres services</h2><div class="voisins">{voisins}</div></div></section>
 </main>"""
         service_ld = {
             "@context": "https://schema.org", "@type": "Service",
@@ -781,7 +1075,7 @@ def build_services():
         }
         page(path, sv["title"], sv["description"], body,
              [service_ld, faq_jsonld(faq), breadcrumb([("Accueil", "/"), (sv["name"], path)])],
-             image=sv["image"], priority="0.9", hero=True)
+             image=sv["image"], priority="0.9")
 
 
 # ---------------------------------------------------------------- guides
@@ -815,22 +1109,25 @@ def build_guides():
         rel = ("<section class='lies'><h2>À lire aussi</h2><ul>" + "".join(
             f'<li><a href="/journal/{p["slug"]}.html">{esc(p["h1"])}</a></li>' for p in related) + "</ul></section>") if related else ""
         estims = [t for t in TRAVAUX if g["slug"] in t.get("guides", [])]
-        rel = "".join(f'<aside class="encart-guide"><span>Simulateur de prix</span><a href="/estimateurs/?t={t["id"]}">Estimer le prix : {esc(t["label"].lower())} →</a></aside>' for t in estims) + rel
-        body = f"""
-{bandeau(esc(g['h1']), [("Accueil", "/"), ("Guides", "/guides/")], g.get("image", "/img/service-renovation.jpg"), "Guide comparatif", f"Mis à jour le {fr_date(g.get('updated', g['date']))} · {g['read']} min de lecture")}
-<main class="section page-texte">
-  <article class="wrap texte">
-    {aff_notice(texts)}
-    {expand(g['intro'])}
-    <div class="verdict"><h2>En bref</h2>{expand(g['verdict'])}</div>
-    <div class="tableau"><table><thead><tr><th>Option</th><th>Idéal pour</th><th>À surveiller</th></tr></thead><tbody>{tableau}</tbody></table></div>
+        rel = "".join(f'<aside class="encart-guide"><span>Simulateur de prix</span><a href="/estimateurs/?t={t["id"]}">Estimer le prix : {esc(t["label"].lower())}</a></aside>' for t in estims) + rel
+        corps, som = avec_sommaire(f"""
+    <div class="verdict"><h2 id="en-bref">En bref</h2>{expand(g['verdict'])}</div>
+    <div class="tableau" tabindex="0" role="region" aria-label="Tableau comparatif"><table><thead><tr><th>Option</th><th>Idéal pour</th><th>À surveiller</th></tr></thead><tbody>{tableau}</tbody></table></div>
     {opts}
     <section><h2>Comment choisir</h2>{expand(g['how_to_choose'])}</section>
-    {faq_html(g['faq'])}
+    {faq_html(g['faq'])}""")
+        body = f"""
+{tete(esc(g['h1']), [("Accueil", "/"), ("Guides", "/guides/")], meta=f"Guide comparatif, mis à jour le {fr_date(g.get('updated', g['date']))}. {g['read']} minutes de lecture.", article=True)}
+<main class="wrap corps">
+  <article class="texte">
+    {aff_notice(texts)}
+    {expand(g['intro'])}
+    {corps}
     {cta_devis("guide-" + g['slug'], g.get('cta', None) or "Vous rénovez votre cuisine, votre salle de bains ou tout un appartement à Paris ? Nous concevons et posons, sans intermédiaire.")}
     {rel}
     {sources_html(g.get('sources'))}
   </article>
+  {colonne(som, "cote-guide", tid=estims[0]["id"] if estims else "")}
 </main>
 {newsletter_block("guide")}"""
         path = f"/guides/{g['slug']}.html"
@@ -843,28 +1140,24 @@ def build_guides():
             breadcrumb([("Accueil", "/"), ("Guides", "/guides/"), (g["h1"], path)]),
             faq_jsonld(g["faq"]),
         ]
-        page(path, g["title"], g["description"], body, ld, lastmod=g.get("updated", g["date"]), priority="0.8", hero=True,
+        page(path, g["title"], g["description"], body, ld, lastmod=g.get("updated", g["date"]), priority="0.8",
              og_type="article", image=g.get("image", "/img/service-renovation.jpg"))
 
-    cartes = "".join(
-        f'<a class="carte" href="/guides/{g["slug"]}.html"><span class="carte__cat">Guide comparatif</span>'
-        f'<h2>{esc(g["h1"])}</h2><p>{esc(g["description"])}</p></a>' for g in GUIDES)
+    lignes = "".join(
+        f'<li><a href="/guides/{g["slug"]}.html"><div class="index__info"><b>{len(g["options"])} options comparées</b><span>{g["read"]} min de lecture</span></div>'
+        f'<div><h2>{esc(g["h1"])}</h2><p>{esc(g["description"])}</p></div></a></li>' for g in GUIDES)
     body = f"""
-{bandeau("Guides comparatifs", [("Accueil", "/"), ("Guides", "")], "/img/service-design-interieur.jpg", "Bien choisir avant vos travaux")}
-<main class="section page-texte">
-  <div class="wrap">
-    <p class="chapeau">Matériaux, finitions, aménagements : nos comparatifs pour choisir en connaissance de cause avant vos travaux. Pour les questions pratiques, voir aussi <a href="/journal/">le Journal</a> ; pour un ordre de prix, <a href="/estimateurs/">nos estimateurs</a>.</p>
-    <div class="cartes">{cartes}</div>
-  </div>
+{tete("Guides comparatifs", [("Accueil", "/"), ("Guides", "")], 'Matériaux, finitions, équipements : les options côte à côte, pour choisir avant vos travaux. Pour les règles et les démarches, voir <a href="/journal/">le Journal</a> ; pour un ordre de prix, <a href="/estimateurs/">le simulateur</a>.')}
+<main class="wrap section" style="padding-top:clamp(2rem,4vw,3.5rem)">
+  <ul class="index">{lignes}</ul>
 </main>
 {newsletter_block("guides")}"""
     page("/guides/", f"Guides comparatifs rénovation et décoration | {BRAND}",
          "Comparatifs de matériaux, finitions et aménagements pour bien choisir avant vos travaux de rénovation à Paris.",
-         body, [breadcrumb([("Accueil", "/"), ("Guides", "/guides/")])], priority="0.7", hero=True)
+         body, [breadcrumb([("Accueil", "/"), ("Guides", "/guides/")])], priority="0.7")
 
 
 # ---------------------------------------------------------------- estimateurs
-ZONES = [("paris", "Paris"), ("idf", "Île-de-France (hors Paris)"), ("autre", "Autre région")]
 GAMMES = [("eco", "Éco"), ("standard", "Standard"), ("haut", "Haut de gamme")]
 
 
@@ -878,78 +1171,92 @@ def build_estimateurs():
         "guides": [[g["slug"], g["h1"]] for g in GUIDES if g["slug"] in t.get("guides", [])],
         "types": [{"id": x["id"], "label": x["label"], "prix": x["prix"], "note": x.get("note", "")} for x in t["types"]],
     } for t in TRAVAUX}
-    travaux = "".join(f'<option value="{t["id"]}">{esc(t["label"])}</option>' for t in TRAVAUX)
+    travaux = "".join(
+        f'<label class="puce"><input type="radio" name="travaux" value="{t["id"]}"{" checked" if i == 0 else ""}><span>{esc(t["label"].split(" (")[0])}</span></label>'
+        for i, t in enumerate(TRAVAUX))
     gammes = "".join(
-        f'<label class="estim__radio"><input type="radio" name="gamme" value="{g}"{" checked" if g == "standard" else ""}> {l}</label>'
+        f'<label class="puce"><input type="radio" name="gamme" value="{g}"{" checked" if g == "standard" else ""}><span>{l}</span></label>'
         for g, l in GAMMES)
-    aides = " · ".join(f'<a href="{esc(u)}" rel="noopener" target="_blank">{esc(t)}</a>' for t, u in S["aides"])
+    aides = "".join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(t)}</a></li>' for t, u in S["aides"])
     body = f"""
-{bandeau(esc(S['h1']), [("Accueil", "/"), ("Simulateur de prix", "")], "/img/service-renovation.jpg", "Avant de demander un devis", f"Chiffres mis à jour le {fr_date(S['maj'])}")}
-<main class="section page-texte">
-  <article class="wrap texte">
-    {S['intro']}
-    <form class="estim" id="estim" onsubmit="return false">
-      <label class="estim__champ">Travaux
-        <select name="travaux">{travaux}</select></label>
-      <label class="estim__champ">Précision
-        <select name="type"></select></label>
-      <label class="estim__champ"><span id="estim-qlabel">Surface (m²)</span>
-        <input type="number" name="surface" min="1" max="2000" step="1" value="20" inputmode="numeric"></label>
-      <fieldset class="estim__champ estim__gammes" id="estim-gammes"><legend>Gamme</legend>{gammes}</fieldset>
-    </form>
-    <section class="estim__resultat" id="estim-resultat" aria-live="polite">
-      <p class="estim__chiffre" id="estim-chiffre"></p>
-      <p class="estim__detail" id="estim-detail"></p>
-      <p class="estim__detail" id="estim-zone"></p>
-      <p class="estim__avertissement"><strong>Estimation indicative.</strong> Seul un devis établi après visite du chantier fait foi.</p>
-      <a class="btn" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="estimateur">Demandez un devis précis</a>
-      <div class="estim__sources">
-        <p><strong>Comment c'est calculé.</strong> <span id="estim-methode"></span></p>
-        <p><strong>Sources</strong> (consultées le {fr_date(S['maj'])}) :</p>
-        <ul id="estim-sources"></ul>
-        <p><strong>Aides publiques :</strong> {aides}</p>
-        <p id="estim-guides"></p>
-      </div>
-    </section>
-    {faq_html(S['faq'])}
-  </article>
+{tete(esc(S['h1']), [("Accueil", "/"), ("Prix des travaux", "")], "Une fourchette tirée de sources publiées et datées, sans laisser vos coordonnées.", fine=True)}
+<main>
+<div class="wrap simu">
+  <form id="estim" onsubmit="return false">
+    <fieldset><legend>Quels travaux ?</legend><div class="puces">{travaux}</div></fieldset>
+    <fieldset id="estim-types"><legend>Plus précisément</legend><div class="puces" id="estim-type"></div></fieldset>
+    <fieldset id="estim-gammes"><legend>Quel niveau de gamme ?</legend><div class="puces">{gammes}</div></fieldset>
+    <div class="simu__quantite"><label class="simu__label" id="estim-qlabel" for="estim-q" style="flex-basis:100%;margin:0">Surface (m²)</label>
+      <div class="simu__pas"><button type="button" data-pas="-1" aria-label="Diminuer">−</button><input id="estim-q" type="number" name="surface" min="1" max="2000" step="1" value="20" inputmode="numeric"><button type="button" data-pas="1" aria-label="Augmenter">+</button></div></div>
+  </form>
+  <section class="simu__resultat" aria-live="polite" aria-label="Votre estimation">
+    <p class="simu__quoi" id="estim-quoi"></p>
+    <p class="simu__chiffre" id="estim-chiffre"></p>
+    <p class="simu__detail" id="estim-detail"></p>
+    <div class="simu__echelle" id="estim-echelle" aria-hidden="true"><div><i></i></div><p><span>Éco</span><span>Haut de gamme</span></p></div>
+    <p class="simu__avert" id="estim-avert"><strong>Estimation indicative.</strong> Seul un devis établi après visite du chantier fait foi.</p>
+    <a class="btn btn--clair" id="estim-devis" href="/contact.html" data-umami-event="devis-click" data-umami-event-place="estimateur">Demander un devis précis</a>
+  </section>
+</div>
+<div class="wrap"><div class="simu__notes">
+  <section><h2>D'où vient ce chiffre</h2><p id="estim-methode"></p><p id="estim-zone"></p></section>
+  <section><h2>Sources, consultées le {fr_date(S['maj'])}</h2><ul id="estim-sources"></ul><h2 style="margin-top:1.5rem">Aides publiques</h2><ul>{aides}</ul></section>
+  <section id="estim-guides-bloc"><h2>Pour bien choisir</h2><ul id="estim-guides"></ul></section>
+</div></div>
+<div class="wrap questions" style="padding-block:clamp(2rem,5vw,4rem) var(--section)">
+  <h2 class="t2">Questions fréquentes</h2>
+  <div>{"".join(f"<details><summary>{esc(q)}</summary><div><p>{expand(a)}</p></div></details>" for q, a in S["faq"])}</div>
+</div>
 </main>
 <script>
 (function(){{
-  var D={json.dumps(data, ensure_ascii=False)};
+  var D={json.dumps(data, ensure_ascii=False)}, SERV='Rénovation';
   var f=document.getElementById('estim'), $=function(i){{return document.getElementById(i);}};
-  var eur=function(n){{return Math.round(n).toLocaleString('fr-FR')+'\\u00a0€';}};
+  var fr=function(n){{return n.toLocaleString('fr-FR');}}, eur=function(n){{return fr(Math.round(n))+'\\u00a0€';}};
   var arr=function(n){{return n<1000?Math.round(n/10)*10:Math.round(n/100)*100;}};
   var esc=function(x){{var e=document.createElement('span');e.textContent=x;return e.innerHTML;}};
-  function travaux(keepQ){{
-    var T=D[f.travaux.value];
-    f.type.innerHTML=T.types.map(function(x){{return '<option value="'+x.id+'">'+esc(x.label)+'</option>';}}).join('');
-    $('estim-qlabel').textContent=T.quantite;
-    if(!keepQ) f.surface.value=T.defaut;
-    $('estim-methode').innerHTML=T.methode;
+  var val=function(n){{return (f.querySelector('input[name='+n+']:checked')||{{}}).value;}};
+  function travaux(){{
+    var T=D[val('travaux')];
+    $('estim-type').innerHTML=T.types.map(function(x,i){{return '<label class="puce"><input type="radio" name="type" value="'+x.id+'"'+(i?'':' checked')+'><span>'+esc(x.label)+'</span></label>';}}).join('');
+    $('estim-types').hidden=T.types.length<2;
+    $('estim-qlabel').textContent=T.quantite; f.surface.value=T.defaut;
+    $('estim-methode').innerHTML=T.methode; $('estim-zone').textContent=T.zone_note;
     $('estim-sources').innerHTML=T.sources.map(function(s){{return '<li><a href="'+s[1]+'" rel="noopener" target="_blank">'+esc(s[0])+'</a></li>';}}).join('');
-    $('estim-guides').innerHTML=T.guides.length?'<strong>Pour bien choisir :</strong> '+T.guides.map(function(g){{return '<a href="/guides/'+g[0]+'.html">'+esc(g[1])+'</a>';}}).join(' · '):'';
+    $('estim-guides').innerHTML=T.guides.map(function(g){{return '<li><a href="/guides/'+g[0]+'.html">'+esc(g[1])+'</a></li>';}}).join('');
+    $('estim-guides-bloc').hidden=!T.guides.length;
   }}
   function maj(){{
-    var T=D[f.travaux.value], X=T.types.filter(function(x){{return x.id===f.type.value;}})[0]||T.types[0];
-    var g=(f.querySelector('input[name=gamme]:checked')||{{}}).value, s=parseFloat(f.surface.value), c=$('estim-chiffre'), d=$('estim-detail');
-    $('estim-zone').textContent=T.zone_note;
-    $('estim-gammes').style.display=(X.prix&&!X.prix.tous)?'':'none';
-    var p=X.prix&&(X.prix[g]||X.prix.tous);
-    if(!p){{c.textContent='Pas d\\u2019estimation pour ce cas';d.textContent=X.note||'La source ne couvre pas ce cas : nous préférons ne pas donner de chiffre.';return;}}
-    if(!(s>0)){{c.textContent='';d.textContent='Indiquez une quantité.';return;}}
-    var u=s>1?T.unites:T.unite, nog='';
-    if(p[0]===p[1]){{c.textContent='Environ '+eur(arr(p[0]*s));d.textContent='Soit environ '+p[0].toLocaleString('fr-FR')+'\\u00a0€ par '+T.unite+', pour '+s+' '+u+'.'+nog;}}
-    else{{c.textContent=eur(arr(p[0]*s))+' à '+eur(arr(p[1]*s));d.textContent='Soit '+p[0].toLocaleString('fr-FR')+' à '+p[1].toLocaleString('fr-FR')+'\\u00a0€ par '+T.unite+', pour '+s+' '+u+'.'+nog;}}
+    var T=D[val('travaux')], X=T.types.filter(function(x){{return x.id===val('type');}})[0]||T.types[0], g=val('gamme'), s=parseFloat(f.surface.value);
+    var gamme=X.prix&&!X.prix.tous, p=X.prix&&(X.prix[g]||X.prix.tous), c=$('estim-chiffre'), ech=$('estim-echelle');
+    var nom=f.querySelector('input[name=travaux]:checked').nextSibling.textContent, prec=T.types.length>1?', '+(/^[A-ZÀ-Ý][a-zà-ÿ]/.test(X.label)?X.label.charAt(0).toLowerCase()+X.label.slice(1):X.label):'';
+    $('estim-gammes').hidden=!gamme; ech.hidden=!gamme||!(s>0); c.classList.toggle('est-texte',!p); $('estim-avert').hidden=!p;
+    var u=s>1?T.unites:T.unite; $('estim-quoi').textContent=nom+(s>0?', '+fr(s)+' '+u:'');
+    var joint='';
+    if(!p){{c.textContent='Pas d\\u2019estimation pour ce cas';$('estim-detail').textContent=X.note||'La source ne couvre pas ce cas : nous préférons ne pas donner de chiffre.';}}
+    else if(!(s>0)){{c.textContent='';$('estim-detail').textContent='Indiquez une quantité.';}}
+    else{{
+      var un=p[0]===p[1];
+      c.textContent=un?'Environ '+eur(arr(p[0]*s)):eur(arr(p[0]*s))+' à '+eur(arr(p[1]*s));
+      $('estim-detail').textContent='Soit '+(un?'environ '+fr(p[0]):fr(p[0])+' à '+fr(p[1]))+'\\u00a0€ par '+T.unite+'.';
+      if(gamme){{var a=X.prix.eco[0], b=X.prix.haut[1], w=b-a||1, bar=ech.querySelector('i'); bar.style.left=Math.min(97,(p[0]-a)/w*100)+'%'; bar.style.right=Math.max(0,(b-p[1])/w*100)+'%';}}
+      joint=nom+prec+', '+fr(s)+' '+u+(gamme?', niveau '+f.querySelector('input[name=gamme]:checked').nextSibling.textContent.toLowerCase():'')+' : '+c.textContent;
+    }}
+    var u2='/contact.html?service='+encodeURIComponent(SERV)+(joint?'&estimation='+encodeURIComponent(joint):'');
+    $('estim-devis').href=u2; var bp=$('barre-prix'); if(bp){{bp.textContent=c.textContent;bp.nextElementSibling.href=u2;}}
   }}
-  var q=new URLSearchParams(location.search).get('t'); if(q&&D[q]) f.travaux.value=q;
-  travaux(false); maj();
-  f.travaux.addEventListener('change',function(){{travaux(false);maj();}});
-  f.addEventListener('input',maj); f.addEventListener('change',maj);
+  var q=new URLSearchParams(location.search).get('t'); if(q&&D[q]) f.querySelector('input[name=travaux][value="'+q+'"]').checked=true;
+  document.addEventListener('DOMContentLoaded',maj); travaux(); maj();
+  f.addEventListener('change',function(e){{
+    if(e.target.name==='travaux'){{travaux(); try{{history.replaceState(null,'','?t='+val('travaux'));}}catch(x){{}}}}
+    maj();
+  }});
+  f.addEventListener('input',maj);
+  f.addEventListener('click',function(e){{var b=e.target.closest('[data-pas]'); if(!b) return; f.surface.value=Math.min(2000,Math.max(1,(parseInt(f.surface.value,10)||0)+(+b.dataset.pas))); maj();}});
 }})();
 </script>"""
-    ld = [breadcrumb([("Accueil", "/"), ("Simulateur de prix", path)]), faq_jsonld(S["faq"])]
-    page(path, S["title"], S["description"], body, ld, lastmod=S["maj"], priority="0.8", hero=True)
+    ld = [breadcrumb([("Accueil", "/"), ("Prix des travaux", path)]), faq_jsonld(S["faq"])]
+    page(path, S["title"], S["description"], body, ld, lastmod=S["maj"], priority="0.8")
     # anciennes pages séparées : redirection vers le simulateur, travaux présélectionné (hors sitemap)
     for slug, tid in ANCIENNES.items():
         cible = f"/estimateurs/?t={tid}"
@@ -967,23 +1274,25 @@ def build_blog():
     for i, p in enumerate(POSTS):
         texts = [p["answer"], p["body"]] + [a for _, a in p["faq"]]
         g = guides_by_slug.get(p.get("guide"))
-        guide_box = (f'<aside class="encart-guide"><span>Guide lié</span><a href="/guides/{g["slug"]}.html">{esc(g["h1"])} →</a></aside>' if g else "")
+        guide_box = (f'<aside class="encart-guide"><span>Le guide qui va avec</span><a href="/guides/{g["slug"]}.html">{esc(g["h1"])}</a></aside>' if g else "")
         autres = [q for q in POSTS if q["slug"] != p["slug"]][:3]
         lies = ("<section class='lies'><h2>À lire aussi</h2><ul>" + "".join(
             f'<li><a href="/journal/{q["slug"]}.html">{esc(q["h1"])}</a></li>' for q in autres) + "</ul></section>") if autres else ""
+        corps, som = avec_sommaire(expand(p["body"]))
         body = f"""
-{bandeau(esc(p['h1']), [("Accueil", "/"), ("Journal", "/journal/"), (p['category'], "")], p.get("image", "/img/service-renovation.jpg"), "Le Journal de l'atelier", f"{fr_date(p['date'])} · {esc(p['category'])} · {p['read']} min de lecture")}
-<main class="section page-texte">
-  <article class="wrap texte">
+{tete(esc(p['h1']), [("Accueil", "/"), ("Journal", "/journal/"), (p['category'], "")], meta=f"Publié le {fr_date(p['date'])}. {p['read']} minutes de lecture.", article=True)}
+<main class="wrap corps">
+  <article class="texte">
     {aff_notice(texts)}
     <div class="reponse"><span class="reponse__titre">La réponse courte</span>{expand(p['answer'])}</div>
-    {expand(p['body'])}
+    {corps}
     {guide_box}
     {faq_html(p['faq'])}
     {cta_devis("journal-" + p['slug'])}
     {lies}
     {sources_html(p.get('sources'))}
   </article>
+  {colonne(som, "cote-journal")}
 </main>
 {newsletter_block("journal")}"""
         path = f"/journal/{p['slug']}.html"
@@ -997,25 +1306,26 @@ def build_blog():
             breadcrumb([("Accueil", "/"), ("Journal", "/journal/"), (p["h1"], path)]),
             faq_jsonld(p["faq"]),
         ]
-        page(path, p["title"], p["description"], body, ld, lastmod=p.get("updated", p["date"]), priority="0.7", hero=True,
+        page(path, p["title"], p["description"], body, ld, lastmod=p.get("updated", p["date"]), priority="0.7",
              og_type="article", image=p.get("image", "/img/service-renovation.jpg"))
 
-    cartes = "".join(
-        f'<a class="carte" href="/journal/{p["slug"]}.html"><span class="carte__cat">{esc(p["category"])}</span>'
-        f'<h2>{esc(p["h1"])}</h2><p>{esc(p["description"])}</p><span class="carte__date">{fr_date(p["date"])}</span></a>'
+    cats = list(dict.fromkeys(p["category"] for p in POSTS))
+    filtres = '<button type="button" value="" aria-pressed="true">Tout</button>' + "".join(
+        f'<button type="button" value="{esc(c)}" aria-pressed="false">{esc(c)}</button>' for c in sorted(cats))
+    lignes = "".join(
+        f'<li data-cat="{esc(p["category"])}"><a href="/journal/{p["slug"]}.html"><div class="index__info"><b>{esc(p["category"])}</b><span>{fr_date(p["date"])}</span></div>'
+        f'<div><h2>{esc(p["h1"])}</h2><p>{esc(p["description"])}</p></div></a></li>'
         for p in POSTS)
     body = f"""
-{bandeau("Le Journal de l'atelier", [("Accueil", "/"), ("Journal", "")], "/img/realisation-5.jpg", "Conseils rénovation, home staging et déco")}
-<main class="section page-texte">
-  <div class="wrap">
-    <p class="chapeau">Rénovation, copropriété, home staging, décoration : des réponses claires aux questions que l'on se pose avant de faire des travaux ou de vendre. Pour comparer les matériaux, voir <a href="/guides/">nos guides</a>.</p>
-    <div class="cartes">{cartes}</div>
-  </div>
+{tete("Le Journal de l'atelier", [("Accueil", "/"), ("Journal", "")], 'Copropriété, démarches, vente, location, décoration : des réponses claires, avec leurs sources officielles. Pour comparer les matériaux, voir <a href="/guides/">nos guides</a>.')}
+<main class="wrap section" style="padding-top:clamp(2rem,4vw,3.5rem)">
+  <div class="filtres" role="group" aria-label="Filtrer par thème" hidden>{filtres}</div>
+  <ul class="index">{lignes}</ul>
 </main>
 {newsletter_block("journal-index")}"""
     page("/journal/", f"Journal : conseils rénovation, home staging et déco | {BRAND}",
          "Le Journal d'Ateliers W : conseils pratiques sur la rénovation, la copropriété, le home staging et la décoration à Paris.",
-         body, [breadcrumb([("Accueil", "/"), ("Journal", "/journal/")])], priority="0.8", hero=True)
+         body, [breadcrumb([("Accueil", "/"), ("Journal", "/journal/")])], priority="0.8")
 
 
 # ---------------------------------------------------------------- sitemap & robots
@@ -1028,11 +1338,12 @@ def build_sitemap():
 
 def build_404():
     body = """
-<main class="section page-texte"><div class="wrap texte">
-<h1 class="titre-page">Page introuvable</h1>
-<p>Cette page n'existe pas ou a été déplacée. <a href="/">Retour à l'accueil</a> ou <a href="/journal/">voir le Journal</a>.</p>
+<main class="tete" style="min-height:60vh"><div class="wrap">
+<h1>Page introuvable</h1>
+<p class="tete__chapeau">Cette page n'existe pas ou a changé d'adresse. Vous cherchiez peut-être nos <a class="lien" href="/realisations.html">réalisations</a>, le <a class="lien" href="/estimateurs/">prix des travaux</a> ou le <a class="lien" href="/journal/">Journal</a>.</p>
+<div class="actions" style="margin-top:2rem"><a class="btn" href="/">Revenir à l'accueil</a></div>
 </div></main>"""
-    write("/404.html", head(f"Page introuvable | {BRAND}", "Page introuvable.", "/404.html", robots="noindex, follow") + header() + body + footer("/404.html"))
+    write("/404.html", head(f"Page introuvable | {BRAND}", "Page introuvable.", "/404.html", robots="noindex, follow") + header("/404.html") + body + footer("/404.html"))
 
 
 def main():
@@ -1046,6 +1357,8 @@ def main():
         if os.path.exists(fp):
             os.remove(fp)
     build_home()
+    build_realisations()
+    build_professionnels()
     build_contact()
     build_services()
     build_static_pages()
