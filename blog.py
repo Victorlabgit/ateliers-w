@@ -14,6 +14,64 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "peinture-au-plomb-que-faire-avant-de-repeindre",
+        "title": "Peinture au plomb : que faire avant de repeindre ?",
+        "h1": "Peinture au plomb dans un appartement ancien : que faire avant de repeindre ?",
+        "description": "Peinture au plomb : avant de repeindre un logement d'avant 1949, consultez le CREP, évitez ponçage et décapage, éloignez les enfants. Règles et précautions.",
+        "date": "2026-12-22",
+        "category": "Décoration",
+        "read": 5,
+        "guide": "finition-peinture-mate-velours-satinee-brillante",
+        "image": "/img/og/peinture-au-plomb-que-faire-avant-de-repeindre.jpg",
+        "answer": """<p>Dans un logement construit avant le 1<sup>er</sup> janvier 1949, les anciennes couches de peinture peuvent contenir du plomb. Avant de repeindre, consultez le constat de risque d'exposition au plomb (CREP) ou faites-en réaliser un ; si du plomb est présent, le ministère de la Santé recommande d'éviter grattage, ponçage et décapage, de recouvrir plutôt que de retirer, et de confier ces travaux à une entreprise.</p>""",
+        "body": """<p>Moulures, lambris, portes et fenêtres d'origine : c'est souvent ce qui fait le charme d'un appartement parisien ancien, et ce que l'on a envie de rafraîchir en premier. Mais sous les couches récentes se cache parfois une <strong>peinture au plomb</strong>. D'après {{lien:Service-Public habitat plomb|Service-Public}} (page vérifiée le 13 février 2025), le plomb est présent dans les peintures des logements construits avant le 1<sup>er</sup> janvier 1949 ; le {{lien:Écologie risques plomb|ministère de la Transition écologique}} rappelle que la céruse, un pigment au plomb, était couramment employée dans l'habitat jusqu'à cette date. Avant de sortir la ponceuse, voici ce qu'il faut savoir.</p>
+
+<h2>Pourquoi la peinture au plomb pose problème</h2>
+<p>Tant qu'elle est intacte et recouverte, une ancienne peinture au plomb ne se voit pas. Le risque apparaît quand elle se dégrade (écailles, fissures, humidité) ou quand on la travaille : poussières et éclats peuvent alors être inhalés ou avalés. Service-Public explique que le plomb, ingéré ou inhalé, provoque le saturnisme, une intoxication particulièrement grave pour les femmes enceintes et les jeunes enfants.</p>
+<p>C'est pourquoi la question se pose surtout au moment des travaux de décoration. Repeindre un mur sain n'a rien de dangereux en soi ; c'est la préparation du support, quand elle consiste à gratter ou poncer les anciennes couches, qui libère les poussières.</p>
+
+<h2>Le CREP : le document qui dit s'il y a du plomb</h2>
+<p>Le constat de risque d'exposition au plomb (CREP) est le diagnostic qui repère les revêtements contenant du plomb. Selon la {{lien:Service-Public CREP|fiche Service-Public consacrée au CREP}} (vérifiée le 17 août 2026), il est obligatoire pour la vente ou la location d'un logement construit avant le 1<sup>er</sup> janvier 1949, à la charge du propriétaire. Sa durée de validité dépend du résultat :</p>
+<ul>
+<li><strong>absence de plomb, ou concentration inférieure à 1 mg/cm²</strong> : validité illimitée ;</li>
+<li><strong>concentration supérieure à 1 mg/cm²</strong> : le CREP doit dater de moins d'un an pour une vente, de moins de six ans à la signature d'un bail.</li>
+</ul>
+<p>Si vous avez acheté votre appartement, le CREP figure normalement dans le dossier de diagnostic remis lors de la vente : c'est le premier document à relire avant de repeindre. Pour les immeubles collectifs d'avant 1949, les parties communes devaient aussi avoir fait l'objet d'un CREP avant le 12 août 2008, d'après le ministère de la Transition écologique ; votre syndic peut vous le communiquer. Sans document, un diagnostiqueur certifié, que l'on trouve dans l'{{lien:Annuaire diagnostiqueurs|annuaire officiel}}, peut réaliser le repérage.</p>
+
+<h2>Les gestes à éviter sur une peinture au plomb</h2>
+<p>Le {{lien:Santé prévention plomb|ministère de la Santé}} (page mise à jour le 8 août 2024) est explicite : sur des supports recouverts de revêtements contenant du plomb, il faut éviter tout grattage, ponçage (surtout à sec), décapage, percements importants et démolition. Ce sont précisément les gestes de la préparation classique d'une peinture : il faut donc revoir la méthode avant de commencer.</p>
+<p>Le ministère déconseille fortement de réaliser ces travaux sans une entreprise professionnelle. Si une intervention est malgré tout nécessaire, il demande de se protéger, d'éviter la dispersion des poussières et de faire un nettoyage attentif à la fin du chantier.</p>
+
+<h2>Recouvrir plutôt que décaper</h2>
+<p>La solution recommandée est souvent la plus simple : ne pas retirer l'ancienne peinture, mais la recouvrir. Le ministère de la Santé cite le papier peint ou la toile de verre dans les pièces sèches, et le carrelage dans les pièces humides. Service-Public décrit les travaux de suppression du risque de la même façon : poser des revêtements de recouvrement sur les surfaces dégradées, remplacer certains éléments si nécessaire et supprimer les causes de dégradation, comme les fuites, sans disperser de poussières de plomb.</p>
+<p>Côté décoration, cela ouvre de vraies possibilités : une toile de verre à peindre accepte ensuite la teinte et la finition de votre choix (voir notre <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">guide des finitions de peinture</a>). Pour les menuiseries et boiseries d'origine, très exposées aux frottements, la décision se prend au cas par cas avec l'entreprise : recouvrir, remplacer l'élément, ou laisser en l'état une peinture saine.</p>
+
+<h2>Protéger les occupants pendant les travaux</h2>
+<p>Le ministère de la Santé recommande de tenir les enfants et les femmes en âge d'avoir des enfants éloignés du logement pendant la durée des travaux. L'{{lien:ARS IDF saturnisme|Agence régionale de santé d'Île-de-France}} ajoute des conseils pour le quotidien dans un logement ancien : nettoyer les sols avec une serpillère humide, en particulier lors de travaux sur des peintures, ne pas utiliser d'aspirateur sans filtre spécifique, laver souvent les mains des enfants, surtout avant les repas. Elle recommande aussi, pendant une grossesse, de faire repérer le risque d'exposition au plomb.</p>
+<p>Ces précautions valent aussi pour les voisins : dans un immeuble, les poussières circulent par les paliers et les gaines. Un chantier bien protégé et bien nettoyé est la meilleure garantie, comme pour l'<a href="/journal/reperage-amiante-avant-travaux-obligatoire.html">amiante</a>, l'autre diagnostic à connaître avant de toucher à un logement ancien.</p>
+
+<h2>Propriétaire bailleur ou vendeur : des obligations en plus</h2>
+<p>Si le CREP relève des revêtements dégradés au-delà de 1 mg/cm², Service-Public indique que le propriétaire doit faire réaliser des travaux avant la vente ou la location, et protéger les occupants, par exemple en empêchant l'accès aux revêtements dégradés. Pour un bailleur, ne pas faire ces travaux avant de louer engage sa responsabilité pénale. Le CREP doit aussi être remis aux personnes qui interviennent dans le logement, rappelle le ministère de la Transition écologique.</p>
+<p>Vous rénovez un appartement ancien à Paris ou en Île-de-France ? Joignez votre CREP à votre <a href="/contact.html">demande de devis</a> : nous en tenons compte pour proposer une méthode adaptée, recouvrement, remplacement ou simple remise en peinture, avant de rafraîchir vos murs et vos boiseries.</p>""",
+        "faq": [
+            ("Comment savoir si ma peinture contient du plomb ?",
+             "<p>Si le logement a été construit avant le 1<sup>er</sup> janvier 1949, le risque existe. Le constat de risque d'exposition au plomb (CREP), obligatoire à la vente et à la location de ces logements, indique les revêtements concernés. À défaut, un diagnostiqueur certifié peut réaliser le repérage.</p>"),
+            ("Peut-on poncer une ancienne peinture au plomb ?",
+             "<p>Le ministère de la Santé recommande d'éviter tout grattage, ponçage (surtout à sec), décapage, percement important et démolition sur ces supports, car ils libèrent des poussières de plomb. Il conseille de recouvrir les surfaces et de confier les travaux à une entreprise.</p>"),
+            ("Peut-on simplement repeindre par-dessus ?",
+             "<p>La solution recommandée est de recouvrir les surfaces dégradées : papier peint ou toile de verre dans les pièces sèches, carrelage dans les pièces humides, selon le ministère de la Santé. Le point délicat est la préparation du support, qui ne doit pas disperser de poussières : faites-vous conseiller par l'entreprise.</p>"),
+            ("Le CREP est-il valable longtemps ?",
+             "<p>D'après Service-Public, il est valable sans limite de durée s'il ne relève pas de plomb ou une concentration inférieure à 1 mg/cm². Au-delà, il doit dater de moins d'un an pour une vente et de moins de six ans à la signature d'un bail.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Habitat contenant du plomb (vérifié le 13 février 2025)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F1141"),
+            ("Service-Public — Diagnostic immobilier : constat de risque d'exposition au plomb (CREP) (vérifié le 17 août 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F1142"),
+            ("Ministère de la Santé — Recommandations pour la prévention de l'exposition au plomb (mis à jour le 8 août 2024)", "https://sante.gouv.fr/sante-et-environnement/batiments/article/recommandations-pour-la-prevention-de-l-exposition-au-plomb"),
+            ("ARS Île-de-France — Saturnisme : conseils pour se protéger des expositions au plomb (11 décembre 2025)", "https://www.iledefrance.ars.sante.fr/saturnisme-conseils-pour-se-proteger-des-expositions-au-plomb-logement-ancien-activites"),
+            ("Ministère de la Transition écologique — Risques liés au plomb (publié le 2 novembre 2016)", "https://www.ecologie.gouv.fr/politiques-publiques/risques-lies-plomb-autres-risques-sanitaires"),
+        ],
+    },
+    {
         "slug": "vente-immobiliere-que-doit-on-laisser-dans-le-logement",
         "title": "Vente immobilière : que doit-on laisser dans le logement ?",
         "h1": "Vente immobilière : que doit-on laisser dans le logement, que peut-on emporter ?",

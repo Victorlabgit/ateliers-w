@@ -181,6 +181,11 @@ LINKS = {
     "Légifrance distinction des biens": {"url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006117894/", "aff": False},
     "Légifrance Code civil 525": {"url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006428682", "aff": False},
     "BOFiP vente meubles et immeubles": {"url": "https://bofip.impots.gouv.fr/bofip/7337-PGP.html/identifiant=BOI-ENR-DMTOI-10-120-20120912", "aff": False},
+    "Service-Public habitat plomb": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1141", "aff": False},
+    "Service-Public CREP": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1142", "aff": False},
+    "Santé prévention plomb": {"url": "https://sante.gouv.fr/sante-et-environnement/batiments/article/recommandations-pour-la-prevention-de-l-exposition-au-plomb", "aff": False},
+    "ARS IDF saturnisme": {"url": "https://www.iledefrance.ars.sante.fr/saturnisme-conseils-pour-se-proteger-des-expositions-au-plomb-logement-ancien-activites", "aff": False},
+    "Écologie risques plomb": {"url": "https://www.ecologie.gouv.fr/politiques-publiques/risques-lies-plomb-autres-risques-sanitaires", "aff": False},
 }
 
 TODAY = date.today().isoformat()
