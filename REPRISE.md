@@ -60,7 +60,7 @@ Allégées le 30/11/2026 pour économiser les tokens (62 → 22 passages/semaine
 3. Houzz (profil GRATUIT, ne pas payer Houzz Pro) : profil https://www.houzz.fr/pro/ateliers-w/ateliersw (compte contactateliersw@gmail.com). Corrigé le 01/12 : nom « Ateliers W », site https://ateliers-w.com (était ateliersw.com sans tiret), Instagram/Facebook/LinkedIn, description (rénovation, home staging, design, photos). Adresse masquée. Reste à faire par le propriétaire : photos du diaporama (0/6, l'ajout de fichiers ne marche pas dans le navigateur intégré : depuis l'appli Houzz ou un navigateur normal) et avis de vrais anciens clients (« Collectez des avis », au moins 3).
 4. Fiche Google Business Profile (zone desservie Paris, adresse masquée), puis avis Google d'anciens clients.
 5. Annuaires : PagesJaunes (même nom, site et e-mail partout).
-6. Rapatrier dans docs/img/ les photos encore hébergées chez Wix (accueil, galerie).
+6. FAIT (22/12/2026) : photos Wix rapatriées dans docs/img/projets/.
 7. Plus tard : Maisons du Monde, Leroy Merlin, etc. sur d'autres réseaux (Effiliation, CJ, Kwanko, Affilae).
 8. Un jour : double authentification Awin ; photo et description détaillée du profil Awin.
 
@@ -70,3 +70,11 @@ Allégées le 30/11/2026 pour économiser les tokens (62 → 22 passages/semaine
 - Code NAF de l'EI (5911A) incohérent avec l'activité de rénovation : à faire vérifier.
 - Le compte rendu Drive « 2026-11-29 08:31 — Article du blog » s'ouvre vide.
 - Newsletter : aucun vrai abonné pour l'instant.
+
+## Refonte du 22/12/2026
+- Site entièrement redessiné (build.py : `tete`, `tete_image`, `compare`, `colonne`, `avec_sommaire`, `pellicule` ; docs/css/style.css et docs/js/main.js réécrits). Structures de données inchangées : POSTS, GUIDES, SERVICES, TRAVAUX.
+- Police Radio Canada Big hébergée dans docs/fonts/ (plus de Google Fonts). Couleurs : #222521, #ecede9, #0f5162.
+- Nouvelles pages : /realisations.html, /professionnels.html. Images des services : dictionnaire VISUELS de build.py (SERVICES["image"] ne sert plus qu'au partage).
+- Newsletter masquée : NEWSLETTER_ACTION vide ; l'adresse du formulaire est gardée dans NEWSLETTER_FORMULAIRE.
+- Formulaire de devis : choix « service » et « objectif », champ caché « estimation » rempli par le simulateur (?service=, ?objectif=, ?estimation=).
+- Toute image de projet doit dire si c'est une photo, une vue 3D ou un visuel de projet.
