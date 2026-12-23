@@ -46,7 +46,7 @@ TRAVAUX = [
         "zone_note": SG_ZONE,
         "sources": [("La Maison Saint-Gobain, « Prix d'une rénovation de salle de bain », mis à jour le 13/02/2026",
                      "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/renovation-de-la-salle-de-bain/prix-d-une-salle-de-bain")],
-        "guides": ["douche-italienne-ou-receveur-extra-plat"],
+        "guides": ["douche-italienne-ou-receveur-extra-plat", "wc-suspendu-a-poser-ou-broyeur"],
     },
     {
         "id": "cuisine", "label": "Cuisine", "unite": "m²", "quantite": "Surface de la cuisine (m²)", "defaut": 8,

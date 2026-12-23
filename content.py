@@ -12,6 +12,90 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "wc-suspendu-a-poser-ou-broyeur",
+        "title": "WC suspendu, à poser ou broyeur : que choisir ?",
+        "h1": "WC suspendu, WC à poser, broyeur ou lavant : lequel choisir pour votre appartement ?",
+        "description": "WC suspendu, WC à poser, WC broyeur ou lavant : entretien, travaux, règles parisiennes du broyeur. Notre comparatif pour choisir vos toilettes à Paris.",
+        "date": "2026-12-23",
+        "read": 6,
+        "image": "/img/og/wc-suspendu-a-poser-ou-broyeur.jpg",
+        "intro": """<p>On change rarement de toilettes, et presque toujours à l'occasion d'une rénovation : salle de bain refaite, WC séparé créé, appartement entièrement repris. Le choix entre un <strong>WC suspendu</strong>, un WC à poser, un broyeur ou un WC lavant se joue moins sur l'allure que sur ce qu'il y a derrière : la place pour un bâti-support, la position de l'évacuation, une prise électrique, et, à Paris, des règles précises pour le broyeur.</p>
+<p>Nous comparons ci-dessous quatre solutions, d'après deux guides de La Maison Saint-Gobain, {{lien:Saint-Gobain choisir ses WC|« Comment choisir son WC ? »}} et {{lien:Saint-Gobain WC suspendu|« Bien choisir son WC suspendu »}} (tous deux mis à jour le 19 février 2026), et la page de la Ville de Paris {{lien:Paris WC broyeur|« Ce qu'il faut savoir pour installer un WC broyeur »}} (mise à jour le 20 avril 2026), consultés le 23 décembre 2026. Nous ne donnons pas de prix : ils dépendent du modèle et surtout des travaux autour.</p>""",
+        "verdict": """<ul>
+<li><strong>Pour une rénovation complète de salle de bain ou de WC :</strong> le WC suspendu, plus facile à entretenir et plus discret, si l'on peut loger le bâti-support et son coffrage.</li>
+<li><strong>Pour remplacer des toilettes sans toucher aux murs :</strong> le WC à poser, simple et fiable, sur l'évacuation existante.</li>
+<li><strong>Pour créer des toilettes loin de la colonne d'évacuation :</strong> le broyeur, seulement si un WC classique est techniquement impossible et avec l'accord de la copropriété à Paris.</li>
+<li><strong>Pour le confort et l'hygiène :</strong> le WC lavant, ou un abattant lavant sur une cuvette existante, à condition de prévoir l'alimentation électrique.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "suspendu",
+                "name": "WC suspendu sur bâti-support",
+                "best_for": "Une salle de bain ou des toilettes entièrement refaites",
+                "watch": "Place pour le bâti et le coffrage, trappe de visite",
+                "body": """<p>La cuvette est fixée au mur à quelques centimètres du sol ; le réservoir, les raccordements d'eau et l'évacuation sont cachés dans un bâti-support, lui-même masqué par un coffrage. Seules la cuvette et la plaque de commande restent visibles. La Maison Saint-Gobain cite ses atouts : un sol dégagé qui se nettoie facilement, une chasse intégrée au coffrage donc plus silencieuse, et une hauteur réglable à la pose (de l'ordre de 40 à 50 cm selon le fabricant), utile pour les personnes âgées, mais définitive une fois l'installation terminée.</p>
+<p>La contrepartie est le chantier. Le bâti se fixe au mur, au sol, ou aux deux : le fabricant prévoit une fixation murale sur brique, béton ou parpaing, et une fixation au sol quand le mur n'est pas assez solide, le bois étant déconseillé. Dans un immeuble ancien, c'est un point à vérifier avant de choisir. Il faut aussi prévoir une trappe de visite pour garder l'accès aux canalisations et au mécanisme, et choisir un coffrage adapté (plaque de plâtre carrelée, panneau peint, verre).</p>""",
+                "pros": ["Sol libre sous la cuvette, entretien facilité", "Réservoir caché, chasse plus silencieuse", "Hauteur réglable à la pose", "Aspect épuré, coffrage qui peut servir d'étagère"],
+                "cons": ["Travaux plus lourds : bâti, coffrage, finitions", "Prend un peu de profondeur dans la pièce", "Mécanisme accessible seulement par la plaque ou une trappe", "Hauteur non modifiable ensuite"],
+            },
+            {
+                "id": "a-poser",
+                "name": "WC à poser (au sol)",
+                "best_for": "Remplacer des toilettes existantes sans travaux de murs",
+                "watch": "Entretien autour du pied, position de l'évacuation",
+                "body": """<p>C'est la solution traditionnelle : la cuvette repose au sol, fixée par des vis, et le réservoir se raccorde simplement à l'arrivée d'eau. La Maison Saint-Gobain la présente comme fiable, avec un très large choix de modèles, des plus contemporains aux styles anciens qui conviennent bien aux appartements haussmanniens.</p>
+<p>Son défaut principal est l'entretien : le pied de la cuvette et l'arrière du réservoir sont moins faciles à nettoyer. Elle suppose aussi une évacuation déjà en place au bon endroit. Pour les petits WC parisiens, le fabricant signale des cuvettes « gain de place », moins profondes, et des modèles d'angle dont le réservoir s'adapte au mur. Les cuvettes sans bride, plus simples à nettoyer, existent aussi en version à poser.</p>""",
+                "pros": ["Pose simple, sans bâti ni coffrage", "Raccordement direct sur l'évacuation existante", "Très grand choix, y compris modèles anciens", "Modèles gain de place et d'angle pour les petits WC"],
+                "cons": ["Nettoyage moins facile autour du pied", "Réservoir et tuyaux apparents", "Moins de liberté pour déplacer les toilettes"],
+            },
+            {
+                "id": "broyeur",
+                "name": "WC broyeur",
+                "best_for": "Créer des toilettes là où un raccordement classique est impossible",
+                "watch": "Règles strictes à Paris, électricité, bruit",
+                "body": """<p>Le broyeur réduit les matières et les refoule dans une canalisation de faible diamètre, ce qui permet d'installer des toilettes loin de la colonne d'évacuation. La Maison Saint-Gobain le décrit en version « WC complet » ou en broyeur seul, posé derrière un WC à sortie horizontale, et note que les modèles sont de plus en plus silencieux. Il lui faut en revanche une alimentation électrique, et il ne fonctionne pas pendant une coupure de courant.</p>
+<p>À Paris, la Ville est claire : l'installation est <strong>interdite dans un logement qui dispose déjà de toilettes</strong>, et quand la pose d'un WC classique est techniquement possible. Il faut d'abord l'accord de la copropriété, voté en assemblée générale ; la Ville conseille de remettre au syndic une description de l'installation, un plan du logement et un plan de l'étage montrant le chemin de la canalisation jusqu'à la colonne d'eaux-vannes. L'autorisation de la Ville n'est plus demandée, mais l'installation reste encadrée par le code de la santé publique et un arrêté du 10 juillet 2024 : raccordement direct et exclusif sur une canalisation d'eaux-vannes ventilée, pas de remontée sur le conduit, isolation phonique renforcée, électricité conforme. En cas de désordres, des sanctions sont possibles.</p>""",
+                "pros": ["Permet des toilettes loin de l'évacuation", "Canalisation de petit diamètre, facile à faire passer", "Existe en WC complet ou en broyeur seul"],
+                "cons": ["Interdit à Paris si le logement a déjà des toilettes ou si un WC classique est possible", "Accord de l'assemblée générale nécessaire", "Électricité obligatoire, hors service en cas de coupure", "Bruit à traiter, entretien du mécanisme"],
+            },
+            {
+                "id": "lavant",
+                "name": "WC lavant (ou abattant lavant)",
+                "best_for": "Le confort et l'hygiène, notamment pour les personnes âgées",
+                "watch": "Prise électrique à prévoir près de la cuvette",
+                "body": """<p>Le WC lavant, parfois appelé WC japonais, réunit toilettes et bidet : jet d'eau tempéré, séchage à air chaud sur les modèles haut de gamme, filtration des odeurs, autonettoyage. La Maison Saint-Gobain souligne qu'il reste peu répandu en France et que son prix est élevé.</p>
+<p>Il existe en version suspendue ou à poser, et sous forme d'abattant lavant qui s'adapte à une cuvette existante. Dans tous les cas, il faut une alimentation électrique à proximité : un point à prévoir avec l'électricien dès la conception, en respectant les règles des pièces d'eau. Si le budget est serré, l'abattant lavant permet d'essayer le principe sans changer toute l'installation.</p>""",
+                "pros": ["Hygiène et confort d'usage", "Version abattant pour équiper une cuvette existante", "Fonctions d'autonettoyage et de filtration des odeurs"],
+                "cons": ["Prix élevé selon le fabricant", "Alimentation électrique obligatoire", "Plus d'éléments techniques à entretenir"],
+            },
+        ],
+        "how_to_choose": """<p>Trois questions suffisent le plus souvent à trancher.</p>
+<ol>
+<li><strong>Refaites-vous les murs de la pièce ?</strong> Si la salle de bain ou les toilettes sont entièrement reprises, le WC suspendu s'intègre au chantier : le bâti et le coffrage se posent avant les finitions, comme une <a href="/guides/douche-italienne-ou-receveur-extra-plat.html">douche à l'italienne</a>. Si vous changez seulement la cuvette, le WC à poser reste la solution la plus simple.</li>
+<li><strong>Où est l'évacuation ?</strong> Déplacer des toilettes suppose de rejoindre la colonne d'eaux-vannes avec une pente suffisante. Si c'est impossible, le broyeur est la seule option, et à Paris seulement dans les conditions fixées par la Ville, après accord de l'assemblée générale (voir aussi <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a>).</li>
+<li><strong>Quel mur reçoit le bâti ?</strong> Pour un WC suspendu, vérifiez la nature du mur et du sol : le fabricant prévoit une fixation au sol quand le mur n'est pas assez solide. Sur une cloison légère ou un plancher bois ancien, c'est à étudier avant de commander.</li>
+</ol>
+<p>Pensez enfin aux détails qui changent l'usage : abattant à frein de chute, cuvette sans bride plus facile à nettoyer, plaque de commande de bonne qualité (le fabricant note que l'entrée de gamme s'use plus vite), barres de maintien si besoin. Pour situer le budget global d'une salle de bain, notre <a href="/estimateurs/?t=salle-de-bain">simulateur de prix</a> donne des fourchettes issues de sources datées.</p>""",
+        "faq": [
+            ("WC suspendu ou WC à poser : lequel est le plus facile à entretenir ?",
+             "<p>Le WC suspendu. La cuvette ne touche pas le sol et le réservoir est caché dans le coffrage, ce qui facilite le nettoyage, selon La Maison Saint-Gobain. Le WC à poser est moins pratique à nettoyer autour du pied et derrière le réservoir.</p>"),
+            ("Peut-on installer un WC suspendu dans un appartement ancien ?",
+             "<p>Oui, dans la plupart des cas, mais il faut vérifier le support. Le bâti-support se fixe au mur (brique, béton, parpaing), au sol si le mur n'est pas assez solide, ou aux deux ; le bois est déconseillé. Il faut aussi la place pour le coffrage et une trappe de visite.</p>"),
+            ("A-t-on le droit d'installer un WC broyeur à Paris ?",
+             "<p>Seulement sous conditions. Selon la Ville de Paris, c'est interdit dans un logement qui a déjà des toilettes et quand un WC classique est techniquement possible. Il faut l'accord de l'assemblée générale de copropriété, et l'installation doit respecter l'arrêté du 10 juillet 2024 (raccordement sur les eaux-vannes, isolation phonique, électricité conforme).</p>"),
+            ("Un WC broyeur fonctionne-t-il pendant une coupure de courant ?",
+             "<p>Non. La Maison Saint-Gobain rappelle que le broyeur a besoin d'une alimentation électrique et ne fonctionne pas en cas de coupure.</p>"),
+            ("Peut-on transformer ses toilettes en WC lavant sans tout changer ?",
+             "<p>Oui, avec un abattant lavant qui s'adapte à une cuvette existante. Il faut cependant une alimentation électrique à proximité, comme pour un WC lavant complet.</p>"),
+        ],
+        "sources": [
+            ("La Maison Saint-Gobain — Comment choisir son WC ? (mis à jour le 19 février 2026)", "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/equipement-de-la-salle-de-bain/comment-bien-choisir-ses-wc"),
+            ("La Maison Saint-Gobain — Bien choisir son WC suspendu (mis à jour le 19 février 2026)", "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/equipement-de-la-salle-de-bain/choisir-wc-suspendu"),
+            ("Ville de Paris — Ce qu'il faut savoir pour installer un WC broyeur dans votre logement (mis à jour le 20 avril 2026)", "https://www.paris.fr/pages/installer-un-wc-broyeur-dans-votre-logement-27225"),
+        ],
+        "cta": "Vous refaites une salle de bain ou des toilettes à Paris ? Nous vérifions l'évacuation, les murs et le passage des réseaux, puis vous proposons la solution adaptée dans un devis détaillé.",
+    },
+    {
         "slug": "porte-interieure-battante-coulissante-ou-galandage",
         "title": "Porte intérieure : battante, coulissante ou à galandage ?",
         "h1": "Porte intérieure : battante, coulissante en applique, à galandage, pliante ou pivotante ?",

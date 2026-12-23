@@ -190,6 +190,9 @@ LINKS = {
     "Justice.fr charges année de vente": {"url": "https://www.justice.fr/fiche/paie-charges-copropriete-annee-vente-logement", "aff": False},
     "Service-Public vente copropriété": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2604", "aff": False},
     "ANIL vente copropriété état daté": {"url": "https://www.anil.org/parole-expert-copropriete-frais-etat-date/", "aff": False},
+    "Saint-Gobain choisir ses WC": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/equipement-de-la-salle-de-bain/comment-bien-choisir-ses-wc", "aff": False},
+    "Saint-Gobain WC suspendu": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/equipement-de-la-salle-de-bain/choisir-wc-suspendu", "aff": False},
+    "Paris WC broyeur": {"url": "https://www.paris.fr/pages/installer-un-wc-broyeur-dans-votre-logement-27225", "aff": False},
 }
 
 TODAY = date.today().isoformat()
