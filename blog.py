@@ -14,6 +14,61 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "travaux-votes-copropriete-vente-qui-paie",
+        "title": "Travaux votés en copropriété : qui paie à la vente ?",
+        "h1": "Travaux votés en copropriété avant la vente : qui paie, le vendeur ou l'acheteur ?",
+        "description": "Travaux votés en copropriété avant une vente : la règle des appels de fonds exigibles, l'accord possible dans l'acte, le fonds de travaux et l'état daté.",
+        "date": "2026-12-23",
+        "category": "Copropriété",
+        "read": 5,
+        "guide": None,
+        "image": "/img/og/travaux-votes-copropriete-vente-qui-paie.jpg",
+        "answer": """<p>Pour des travaux votés en copropriété avant la vente, la règle tient à une date : chaque appel de fonds est payé par celui qui est copropriétaire le jour où il devient exigible. Le vendeur règle donc les appels exigibles avant la vente, l'acheteur ceux qui tombent après, même si le chantier n'a pas commencé. Vendeur et acheteur peuvent convenir d'une autre répartition dans l'acte, mais elle n'engage pas le syndic.</p>""",
+        "body": """<p>Un ravalement voté au printemps, une toiture ou un ascenseur à refaire : quand des <strong>travaux votés en copropriété</strong> sont en cours au moment de vendre ou d'acheter un appartement à Paris, la même question revient chez le notaire : qui paie ? La réponse est fixée par les textes, et elle se joue sur le calendrier des appels de fonds plus que sur la date du vote ou du chantier.</p>
+
+<h2>La règle : celui qui est propriétaire quand l'appel de fonds est exigible</h2>
+<p>Le décret du 17 mars 1967 (article 6-2) pose le principe, repris par {{lien:Justice.fr charges année de vente|la fiche du ministère de la Justice}} (mise à jour le 13 février 2026) : pour les travaux votés avant la vente, le vendeur paie les appels de fonds établis avant la vente selon le calendrier voté en assemblée générale ; l'acheteur paie ceux émis après. Ce qui compte, c'est la <strong>date d'exigibilité</strong> de chaque appel, même si les travaux n'ont pas encore commencé.</p>
+<p>Concrètement, si l'assemblée a étalé le paiement d'un ravalement en plusieurs appels, le vendeur règle ceux dont l'échéance tombe avant la signature de l'acte, et l'acheteur reprend les suivants. Un vote récent ne suffit donc pas à mettre toute la dépense à la charge du vendeur.</p>
+
+<h2>Charges courantes et travaux : deux régimes proches</h2>
+<p>{{lien:Service-Public vente copropriété|Service-Public}} (fiche vérifiée le 21 août 2025) distingue :</p>
+<ul>
+<li><strong>la provision du budget prévisionnel</strong> (entretien courant, fonctionnement, administration) : le vendeur paie la provision exigible, en principe au premier jour de chaque trimestre ou à la période fixée par l'assemblée ;</li>
+<li><strong>les dépenses hors budget prévisionnel</strong> (travaux d'amélioration, travaux autres que l'entretien) : elles sont dues par le propriétaire au moment où elles deviennent exigibles ;</li>
+<li><strong>la régularisation annuelle</strong> (trop-perçu ou complément) : elle revient à celui qui est propriétaire à la date d'approbation des comptes, souvent l'acheteur, rappelle l'{{lien:ANIL vente copropriété état daté|ANIL}}.</li>
+</ul>
+
+<h2>Vendeur et acheteur peuvent s'entendre autrement</h2>
+<p>Rien n'interdit une autre répartition. L'article 6-3 du même décret permet au vendeur et à l'acheteur de convenir, par exemple dans l'acte de vente, que l'un prendra en charge tout ou partie des travaux votés. C'est fréquent quand des travaux importants ont été votés juste avant la vente : l'acheteur obtient que le vendeur supporte les appels à venir, ou le prix en tient compte.</p>
+<p>Attention, cet accord <strong>ne vaut qu'entre vous</strong> : il n'est pas opposable au syndic. Le syndicat continuera d'appeler les fonds auprès du copropriétaire en titre, à charge pour lui de se faire rembourser selon ce que prévoit l'acte. D'où l'intérêt de rédiger la clause avec le notaire, en visant précisément les travaux et les appels concernés.</p>
+
+<h2>Le fonds de travaux reste attaché au lot</h2>
+<p>Les cotisations versées au fonds de travaux obligatoire ne sont pas remboursées au vendeur : elles restent attachées au lot, et donc à la copropriété. Service-Public et l'ANIL le rappellent tous deux. Pour comprendre son fonctionnement, voir notre article sur le <a href="/journal/fonds-de-travaux-copropriete-comment-ca-marche.html">fonds de travaux en copropriété</a>. Là encore, vendeur et acheteur peuvent en tenir compte dans la négociation du prix.</p>
+
+<h2>Les documents à lire avant de signer</h2>
+<p>Pour savoir ce qui a été voté et ce qui reste à payer, l'acheteur reçoit avant la promesse un ensemble de documents listés par Service-Public : procès-verbaux des assemblées générales des trois dernières années, carnet d'entretien, conclusions du diagnostic technique global s'il existe, {{lien:Service-Public plan pluriannuel|plan pluriannuel de travaux}} ou son projet, montant de la part du fonds de travaux rattachée au lot, sommes que l'acheteur pourrait devoir. Le délai de rétractation de l'acheteur ne court qu'à réception des principaux documents.</p>
+<p>Avant la vente, le syndic établit à la demande du vendeur l'<strong>état daté</strong>, transmis au notaire : il indique les sommes dues par le vendeur à la copropriété, celles qu'elle lui doit, et permet à l'acheteur de connaître les charges à venir. L'ANIL précise que ses frais sont à la charge du vendeur. Ajoutez les <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires</a> et vous aurez une vision complète de ce qui vous attend.</p>
+
+<h2>Notre conseil : chiffrer aussi les travaux privatifs</h2>
+<p>Les travaux votés concernent les parties communes. Mais un acheteur qui prévoit de rénover l'appartement lui-même a tout intérêt à mettre les deux budgets côte à côte avant de faire une offre : appels de fonds à venir d'un côté, travaux privatifs de l'autre. Si votre projet touche des parties communes ou l'aspect extérieur, pensez aussi à l'<a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">autorisation de l'assemblée générale</a>.</p>
+<p>Vous achetez ou vendez un appartement à Paris ou en Île-de-France et souhaitez savoir ce que coûterait sa rénovation ? <a href="/contact.html">Demandez un devis</a> : nous visitons le logement et vous remettons une proposition détaillée, utile pour négocier en connaissance de cause.</p>""",
+        "faq": [
+            ("Qui paie les travaux votés avant la signature du compromis ?",
+             "<p>Le compromis ne change pas la règle : seuls comptent la date de la vente définitive et la date d'exigibilité de chaque appel de fonds. Le vendeur paie les appels exigibles avant la vente, l'acheteur ceux qui tombent après, sauf accord différent dans l'acte.</p>"),
+            ("Le vendeur peut-il récupérer ce qu'il a versé au fonds de travaux ?",
+             "<p>Non. Selon Service-Public et l'ANIL, les sommes versées au fonds de travaux sont attachées au lot et ne sont pas remboursées au vendeur. Les parties peuvent en tenir compte dans le prix.</p>"),
+            ("Un accord dans l'acte de vente engage-t-il le syndic ?",
+             "<p>Non. La répartition convenue entre vendeur et acheteur ne lie qu'eux. Le syndic appelle les fonds auprès de celui qui est copropriétaire à la date d'exigibilité ; l'autre partie le rembourse selon l'acte.</p>"),
+            ("Qui paie l'état daté ?",
+             "<p>D'après l'ANIL, les frais de l'état daté établi par le syndic sont à la charge du vendeur.</p>"),
+        ],
+        "sources": [
+            ("Justice.fr — Qui paie les charges de copropriété l'année de la vente d'un logement ? (mise à jour le 13 février 2026)", "https://www.justice.fr/fiche/paie-charges-copropriete-annee-vente-logement"),
+            ("Service-Public — Vente d'un logement en copropriété (vérifié le 21 août 2025)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2604"),
+            ("ANIL — Vente d'un logement en copropriété : que devez-vous savoir ? (à jour au 25 octobre 2022)", "https://www.anil.org/parole-expert-copropriete-frais-etat-date/"),
+        ],
+    },
+    {
         "slug": "peinture-au-plomb-que-faire-avant-de-repeindre",
         "title": "Peinture au plomb : que faire avant de repeindre ?",
         "h1": "Peinture au plomb dans un appartement ancien : que faire avant de repeindre ?",

@@ -187,6 +187,9 @@ LINKS = {
     "Santé prévention plomb": {"url": "https://sante.gouv.fr/sante-et-environnement/batiments/article/recommandations-pour-la-prevention-de-l-exposition-au-plomb", "aff": False},
     "ARS IDF saturnisme": {"url": "https://www.iledefrance.ars.sante.fr/saturnisme-conseils-pour-se-proteger-des-expositions-au-plomb-logement-ancien-activites", "aff": False},
     "Écologie risques plomb": {"url": "https://www.ecologie.gouv.fr/politiques-publiques/risques-lies-plomb-autres-risques-sanitaires", "aff": False},
+    "Justice.fr charges année de vente": {"url": "https://www.justice.fr/fiche/paie-charges-copropriete-annee-vente-logement", "aff": False},
+    "Service-Public vente copropriété": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2604", "aff": False},
+    "ANIL vente copropriété état daté": {"url": "https://www.anil.org/parole-expert-copropriete-frais-etat-date/", "aff": False},
 }
 
 TODAY = date.today().isoformat()
