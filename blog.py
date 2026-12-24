@@ -14,6 +14,58 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "attestation-consuel-renovation-electrique-obligatoire",
+        "title": "Attestation Consuel : obligatoire après une rénovation ?",
+        "h1": "Rénovation électrique : l'attestation Consuel est-elle obligatoire ?",
+        "description": "Attestation Consuel après une rénovation électrique : quand elle est obligatoire, qui la remplit et la fait viser, et ce qu'elle change pour louer ou vendre.",
+        "date": "2026-12-24",
+        "category": "Rénovation",
+        "read": 5,
+        "guide": "radiateur-electrique-convecteur-rayonnant-ou-inertie",
+        "image": "/img/og/attestation-consuel-renovation-electrique-obligatoire.jpg",
+        "answer": """<p>Après une rénovation, l'<strong>attestation Consuel</strong> n'est obligatoire que dans un cas : toute l'installation électrique a été refaite et le distributeur a coupé le courant à votre demande pour permettre les travaux. Une attestation de conformité visée est alors exigée avant la remise sous tension. Pour une rénovation partielle, elle reste facultative : vous pouvez la demander, et elle peut servir plus tard, notamment pour louer.</p>""",
+        "body": """<p>Dès qu'un projet de rénovation touche au tableau électrique ou aux circuits d'un appartement ancien, la même question arrive : faudra-t-il une <strong>attestation Consuel</strong> à la fin du chantier ? La réponse dépend de l'ampleur des travaux et d'un détail que l'on oublie souvent, la coupure du courant par le distributeur. Nous avons repris les articles D342-18 à D342-21 du {{lien:Légifrance contrôle installations électriques|code de l'énergie}}, la {{lien:Consuel questions fréquentes|foire aux questions du Consuel}}, sa {{lien:Consuel tarifs 2026|grille tarifaire en vigueur}} et la fiche {{lien:Service-Public diagnostic électricité|« Diagnostic électricité »}} de Service-Public (vérifiée le 17 septembre 2026), consultées le 24 décembre 2026.</p>
+
+<h2>L'attestation de conformité et le rôle du Consuel</h2>
+<p>L'attestation de conformité est un formulaire par lequel celui qui a réalisé l'installation déclare qu'elle respecte les règles de sécurité en vigueur. Selon l'article D342-20 du code de l'énergie, elle est établie sous la responsabilité de l'installateur, ou du maître d'ouvrage s'il réalise lui-même l'installation, puis soumise au visa d'un organisme agréé : c'est le rôle du Consuel, le Comité national pour la sécurité des usagers de l'électricité. Cet organisme peut contrôler l'installation, éventuellement par sondage, et ne donner son visa qu'une fois les défauts corrigés.</p>
+
+<h2>Rénovation complète avec coupure : l'attestation est obligatoire</h2>
+<p>L'article D342-19 exige l'attestation avant la mise sous tension par le distributeur dans trois cas : une nouvelle installation à caractère définitif raccordée au réseau public, certaines installations de production de moins de 250 kVA (des panneaux solaires, par exemple) et une installation <strong>entièrement rénovée</strong>, lorsque le distributeur l'a mise hors tension à la demande de son client pour permettre la rénovation.</p>
+<p>« Entièrement rénovée » a un sens précis : l'article D342-18 vise une installation dont tous les éléments déposables situés en aval du point de livraison ont été déposés, puis reposés ou remplacés. Autrement dit, une électricité refaite de bout en bout, du tableau jusqu'aux prises. Si le distributeur a coupé le courant pour ce chantier, il ne le rétablit qu'une fois l'attestation visée transmise.</p>
+
+<h2>Rénovation partielle : facultative, mais utile</h2>
+<p>Quand les travaux ne refont qu'une partie de l'installation (un tableau, les circuits de la cuisine, la salle de bains), ou quand la rénovation s'est faite sans coupure par le distributeur, l'attestation n'est pas exigée. Le même article D342-19 prévoit qu'elle peut alors être établie à la demande du maître d'ouvrage, qui la conserve. Pour la rénovation partielle ou la mise en sécurité d'un logement, le Consuel indique qu'il faut utiliser son formulaire « jaune ».</p>
+<p>Pourquoi la demander si rien ne l'impose ? Parce qu'un contrôle par un organisme extérieur apporte un regard indépendant sur le travail réalisé, et parce que le document peut servir plus tard, si vous mettez le logement en location (voir plus bas). Le formulaire est payant, aux tarifs publiés par le Consuel (grille des non-professionnels applicable depuis le 1er septembre 2026 en métropole).</p>
+
+<h2>Qui s'en occupe, et comment se passe le contrôle</h2>
+<p>Quand un électricien réalise les travaux, c'est lui qui remplit et envoie l'attestation : la grille du Consuel précise que seul l'installateur ayant réalisé l'installation, ou le maître d'ouvrage qui la réalise lui-même ou la fait exécuter sous sa responsabilité, peut acheter le formulaire, et qu'il ne peut pas être cédé à un tiers. Pour des raisons de confidentialité, c'est aussi l'auteur des travaux qui suit le dossier auprès du Consuel.</p>
+<p>Lorsqu'une visite est prévue, le Consuel indique la programmer dans les 10 à 20 jours suivant la réception du formulaire. Une personne doit accompagner l'inspecteur, et tous les ouvrages doivent être accessibles. Si des non-conformités touchant à la sécurité sont relevées, ou si la visite n'a pas pu avoir lieu (logement fermé, installation non terminée), une nouvelle visite payante est notifiée. Une attestation visée ne peut plus être modifiée. Prévoyez ce délai dans le planning, surtout si le courant doit être rétabli avant un emménagement.</p>
+
+<h2>Louer ou vendre : ce que l'attestation change</h2>
+<p>Pour louer ou vendre un logement dont l'installation électrique a plus de 15 ans, le propriétaire doit fournir un diagnostic électricité, rappelle Service-Public : il doit dater de moins de 6 ans à la signature du bail, de moins de 3 ans pour une vente. En location, une attestation de conformité du Consuel établie depuis moins de 6 ans peut remplacer ce diagnostic. La fiche ne prévoit pas cette possibilité pour la vente : le vendeur fournit le diagnostic, comme les autres <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires pour vendre un appartement</a>.</p>
+<p>D'où l'intérêt, même pour une rénovation partielle, de demander l'attestation et de la ranger avec les factures du chantier.</p>
+
+<h2>Notre conseil : en parler dès le devis</h2>
+<p>Le bon moment pour régler la question, c'est le devis. Demandez à l'électricien si les travaux prévus forment une rénovation complète avec coupure par le distributeur, et si l'attestation et son visa sont compris dans sa proposition. Vérifiez aussi son <a href="/journal/assurance-decennale-artisan-que-verifier.html">assurance décennale</a> et relisez les <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">points à vérifier sur un devis</a>. Pour une première idée du budget, notre <a href="/estimateurs/?t=electricite">simulateur de prix des travaux</a> donne des fourchettes sourcées ; et si vous refaites l'électricité, c'est le moment de choisir vos radiateurs avec notre guide <a href="/guides/radiateur-electrique-convecteur-rayonnant-ou-inertie.html">convecteur, rayonnant ou inertie</a>. À la fin du chantier, testez chaque circuit lors de la <a href="/journal/reception-des-travaux-comment-emettre-des-reserves.html">réception des travaux</a>.</p>
+<p>Vous rénovez un appartement à Paris ou en Île-de-France et l'électricité fait partie du projet ? <a href="/contact.html">Demandez un devis</a> : nous visitons le logement et vous remettons une proposition détaillée, poste par poste.</p>""",
+        "faq": [
+            ("Faut-il une attestation Consuel pour changer un tableau électrique ?",
+             "<p>Pas si le remplacement du tableau fait partie d'une rénovation partielle : l'attestation n'est exigée que pour une installation neuve ou entièrement rénovée après une mise hors tension par le distributeur. Le maître d'ouvrage peut toutefois la demander, selon l'article D342-19 du code de l'énergie.</p>"),
+            ("Un particulier peut-il demander lui-même l'attestation ?",
+             "<p>Oui, s'il réalise lui-même l'installation ou la fait exécuter sous sa responsabilité : la grille tarifaire du Consuel réserve l'achat du formulaire à l'installateur ou à ce maître d'ouvrage. Si un électricien a fait les travaux, c'est lui qui remplit le formulaire et suit le dossier.</p>"),
+            ("L'attestation Consuel remplace-t-elle le diagnostic électricité ?",
+             "<p>Pour une location, oui, si elle a été faite depuis moins de 6 ans, selon Service-Public. Pour une vente, la fiche ne prévoit pas ce remplacement : le diagnostic reste à fournir si l'installation a plus de 15 ans.</p>"),
+            ("Que se passe-t-il si le Consuel relève des non-conformités ?",
+             "<p>L'organisme peut subordonner son visa à la correction des défauts (article D342-20 du code de l'énergie). Le Consuel indique qu'une nouvelle visite, payante, est alors notifiée au demandeur.</p>"),
+        ],
+        "sources": [
+            ("Légifrance — Code de l'énergie, articles D342-18 à D342-21 (contrôle des installations intérieures)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000023983208/LEGISCTA000031749125/"),
+            ("Consuel — Questions fréquentes (consulté le 24 décembre 2026)", "https://www.consuel.com/questions-frequentes/"),
+            ("Consuel — Tarifs applicables à partir du 1er septembre 2026, métropole, non-professionnels", "https://www.consuel.com/wp-content/uploads/2026/08/SC127_26.pdf"),
+            ("Service-Public — Diagnostic immobilier : état de l'installation intérieure d'électricité (vérifié le 17 septembre 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F18692"),
+        ],
+    },
+    {
         "slug": "travaux-votes-copropriete-vente-qui-paie",
         "title": "Travaux votés en copropriété : qui paie à la vente ?",
         "h1": "Travaux votés en copropriété avant la vente : qui paie, le vendeur ou l'acheteur ?",

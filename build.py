@@ -193,6 +193,10 @@ LINKS = {
     "Saint-Gobain choisir ses WC": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/equipement-de-la-salle-de-bain/comment-bien-choisir-ses-wc", "aff": False},
     "Saint-Gobain WC suspendu": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/equipement-de-la-salle-de-bain/choisir-wc-suspendu", "aff": False},
     "Paris WC broyeur": {"url": "https://www.paris.fr/pages/installer-un-wc-broyeur-dans-votre-logement-27225", "aff": False},
+    "Légifrance contrôle installations électriques": {"url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000023983208/LEGISCTA000031749125/", "aff": False},
+    "Consuel questions fréquentes": {"url": "https://www.consuel.com/questions-frequentes/", "aff": False},
+    "Consuel tarifs 2026": {"url": "https://www.consuel.com/wp-content/uploads/2026/08/SC127_26.pdf", "aff": False},
+    "Service-Public diagnostic électricité": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18692", "aff": False},
 }
 
 TODAY = date.today().isoformat()
