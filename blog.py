@@ -14,6 +14,73 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "architecte-des-batiments-de-france-quels-travaux",
+        "title": "Architecte des Bâtiments de France : quels travaux ?",
+        "h1": "Travaux à Paris : quand faut-il l'accord de l'architecte des Bâtiments de France ?",
+        "description": "Abords d'un monument historique, Marais, 7e : les travaux soumis à l'accord de l'architecte des Bâtiments de France à Paris, les délais et le recours possible.",
+        "date": "2026-12-25",
+        "category": "Aides & règles",
+        "read": 6,
+        "guide": "fenetres-pvc-bois-aluminium-ou-mixte",
+        "image": "/img/og/architecte-des-batiments-de-france-quels-travaux.jpg",
+        "answer": """<p>À Paris, l'accord de l'<strong>architecte des Bâtiments de France</strong> est nécessaire pour les travaux qui peuvent modifier l'aspect extérieur d'un immeuble situé aux abords d'un monument historique, ou dans le Marais et l'essentiel du 7e arrondissement, les deux sites patrimoniaux remarquables de la ville. Sans cet accord, l'autorisation d'urbanisme ne peut pas être délivrée. L'intérieur d'un appartement n'est en principe pas concerné, sauf éléments protégés par le plan de sauvegarde de ces deux sites ou immeuble lui-même protégé au titre des monuments historiques.</p>""",
+        "body": """<p>Changer des fenêtres, ravaler une façade, refaire une toiture : à Paris, beaucoup de projets passent par l'<strong>architecte des Bâtiments de France</strong> (ABF), dont l'accord conditionne l'autorisation de travaux dès que l'immeuble se trouve dans un espace protégé. Nous avons repris les pages du ministère de la Culture sur les {{lien:Culture travaux abords MH|travaux en abords d'un monument historique}} et dans un {{lien:Culture travaux SPR|site patrimonial remarquable}}, sa {{lien:Culture fiche abords SPR|fiche pratique}} sur ces deux régimes, la fiche {{lien:Service-Public Entreprendre monuments historiques|« Travaux sur monuments historiques ou ses alentours »}} de Service-Public (vérifiée le 14 août 2026), la page de la Ville de Paris sur ses {{lien:Paris SPR PSMV|sites patrimoniaux remarquables}} (mise à jour le 5 juin 2026) et celle de l'{{lien:Culture UDAP Paris|UDAP de Paris}} (mise à jour le 29 juin 2026), consultées le 25 décembre 2026.</p>
+
+<h2>Le rôle de l'architecte des Bâtiments de France</h2>
+<p>L'ABF exerce au sein de l'unité départementale de l'architecture et du patrimoine (UDAP), un service du ministère de la Culture. Celle de Paris intervient sur les vingt arrondissements : elle participe à l'instruction des projets situés aux abords des monuments historiques, en site patrimonial remarquable ou en site protégé, et conseille les maîtres d'ouvrage. Le ministère résume sa mission : vérifier que les travaux ne portent pas atteinte au monument ou à ses abords, et veiller à la qualité des constructions comme à leur insertion dans le milieu environnant.</p>
+
+<h2>Abords d'un monument historique : la règle des 500 mètres</h2>
+<p>Un immeuble est protégé « au titre des abords » lorsqu'il forme un ensemble cohérent avec un monument historique, ou qu'il contribue à sa conservation ou à sa mise en valeur. Sont visés les travaux susceptibles de modifier l'aspect extérieur d'un immeuble, bâti ou non bâti (une cour, un jardin). Deux situations se présentent :</p>
+<ul>
+<li><strong>un périmètre délimité des abords existe</strong>, fixé en général par le préfet de région selon Service-Public : tous les travaux sur les immeubles qu'il contient sont soumis à l'accord de l'ABF ;</li>
+<li><strong>aucun périmètre n'a été délimité</strong> : seuls les immeubles situés à moins de 500 mètres du monument <em>et</em> dans son champ de visibilité, c'est-à-dire visibles avec lui, sont concernés.</li>
+</ul>
+<p>Hors du champ de visibilité, l'accord n'est pas requis, mais l'ABF peut formuler des observations ou des recommandations, précise la fiche pratique du ministère.</p>
+
+<h2>Le Marais et le 7e : deux sites patrimoniaux remarquables</h2>
+<p>Paris compte deux sites patrimoniaux remarquables, indique la Ville : le Marais (3e et 4e arrondissements, 126 hectares) et l'essentiel du 7e arrondissement (194 hectares, avec les Invalides et des îlots le long du boulevard des Invalides). Contrairement au reste de Paris, ils ne relèvent pas du plan local d'urbanisme bioclimatique mais de plans de sauvegarde et de mise en valeur (PSMV), et leurs autorisations d'urbanisme sont soumises à l'accord des ABF.</p>
+<p>Dans ces sites, l'autorisation concerne les travaux qui peuvent modifier les parties extérieures des immeubles, les cours et jardins, et les éléments d'architecture et de décoration. L'intérieur peut aussi être visé : selon la fiche pratique du ministère, une déclaration préalable est exigée pour les travaux qui modifient les éléments d'architecture et de décoration protégés par un PSMV approuvé (et les parties intérieures, tant qu'un PSMV est à l'étude). Avant de déposer une cheminée, des boiseries ou des moulures dans le Marais ou le 7e, vérifiez donc ce que protège le plan.</p>
+
+<h2>Quels travaux, quelle autorisation ?</h2>
+<p>Dans ces espaces protégés, la plupart des projets passent par une autorisation d'urbanisme classique, déposée à la mairie, sur laquelle l'ABF donne son accord :</p>
+<ul>
+<li>une <strong>déclaration préalable</strong> pour les travaux de faible ampleur, comme un ravalement ou une réfection de toiture, que Justice.fr cite en exemple (voir notre article <a href="/journal/declaration-prealable-de-travaux-quand-la-deposer.html">déclaration préalable : quand la déposer ?</a>) ;</li>
+<li>un <strong>permis de construire</strong> pour les projets plus importants ;</li>
+<li>un <strong>permis de démolir</strong>, que {{lien:Justice.fr travaux monument historique|Justice.fr}} dit obligatoire avant toute démolition, partielle ou totale, en abords ou en site patrimonial remarquable ;</li>
+<li>une <strong>autorisation spéciale</strong> (formulaire cerfa n° 16291) pour les travaux qui ne relèvent d'aucune de ces autorisations, un cas que le ministère qualifie de très résiduel.</li>
+</ul>
+<p>L'accord de l'ABF peut être assorti de prescriptions ; sans accord, l'autorisation ne peut pas être accordée. Si l'immeuble est lui-même classé ou inscrit au titre des monuments historiques, d'autres règles s'appliquent : pour un immeuble classé, Service-Public indique que les travaux soumis à l'autorisation du préfet de région peuvent concerner l'intérieur.</p>
+
+<h2>Délais, conseil en amont et recours</h2>
+<p>En espace protégé, les délais maximaux d'instruction sont, selon le ministère de la Culture, de deux mois pour une déclaration préalable, trois mois pour un permis de démolir ou un permis de construire de maison individuelle, et quatre mois pour les autres permis de construire. L'ABF dispose d'un mois pour se prononcer sur une déclaration préalable, de deux mois pour un permis. À Paris, la Ville propose un rendez-vous pour constituer ou déposer son dossier, et l'instructeur de l'arrondissement peut aider à évaluer la faisabilité d'un projet.</p>
+<p>L'ABF peut aussi être consulté en amont, sur un avant-projet, pour adapter le projet avant le dépôt ; à l'UDAP de Paris, les architectes des Bâtiments de France reçoivent uniquement sur rendez-vous. Enfin, si la décision repose sur un refus d'accord de l'ABF, la {{lien:DRAC IDF recours ABF|DRAC Île-de-France}} indique que le demandeur peut saisir le préfet de région jusqu'à deux mois après réception de la décision.</p>
+
+<h2>Notre conseil : vérifier avant de choisir les matériaux</h2>
+<p>Pour savoir si votre immeuble est concerné, Service-Public et l'UDAP de Paris renvoient à l'{{lien:Atlas des patrimoines|Atlas des patrimoines}} du ministère de la Culture, dont les données n'ont qu'une valeur d'information : la mairie et l'UDAP peuvent confirmer. Faites-le avant de choisir des fenêtres, une teinte de façade ou une couverture, puisque l'accord de l'ABF peut être assorti de prescriptions. En copropriété, il faut en plus l'<a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">autorisation de l'assemblée générale</a> pour les travaux qui touchent l'aspect extérieur ; pour une façade, voir aussi les règles du <a href="/journal/ravalement-facade-obligatoire-paris.html">ravalement à Paris</a>. Notre guide <a href="/guides/fenetres-pvc-bois-aluminium-ou-mixte.html">fenêtres PVC, bois, alu ou mixte</a> compare les matériaux, et notre <a href="/estimateurs/?t=fenetres">simulateur de prix</a> donne des fourchettes sourcées.</p>
+<p>Vous préparez des travaux dans un immeuble ancien à Paris ou en Île-de-France ? <a href="/contact.html">Demandez un devis</a> : nous visitons le logement et vous remettons une proposition détaillée, poste par poste.</p>""",
+        "faq": [
+            ("Comment savoir si mon immeuble est aux abords d'un monument historique ?",
+             "<p>Service-Public et l'UDAP de Paris renvoient à l'Atlas des patrimoines du ministère de la Culture, qui n'a qu'une valeur d'information. La mairie ou l'UDAP peuvent confirmer si l'immeuble est dans un périmètre délimité des abords ou, à défaut, à moins de 500 mètres d'un monument et dans son champ de visibilité.</p>"),
+            ("Faut-il l'accord de l'ABF pour rénover l'intérieur d'un appartement ?",
+             "<p>En abords d'un monument historique, non : le régime vise les travaux qui peuvent modifier l'aspect extérieur. Dans le Marais et le 7e, une déclaration préalable est exigée pour les travaux qui modifient des éléments d'architecture ou de décoration protégés par le PSMV. Pour un immeuble classé monument historique, l'autorisation du préfet de région peut aussi viser les travaux intérieurs.</p>"),
+            ("Combien de temps l'architecte des Bâtiments de France a-t-il pour répondre ?",
+             "<p>Un mois pour une déclaration préalable et deux mois pour un permis, selon le ministère de la Culture. En espace protégé, l'instruction complète d'une déclaration préalable prend jusqu'à deux mois.</p>"),
+            ("Peut-on contester un refus de l'architecte des Bâtiments de France ?",
+             "<p>Oui. En abords de monument historique et en site patrimonial remarquable, le demandeur peut saisir le préfet de région dans les deux mois suivant la réception d'une décision fondée sur un refus d'accord de l'ABF, indique la DRAC Île-de-France. La mairie peut elle aussi former un recours.</p>"),
+        ],
+        "sources": [
+            ("Ministère de la Culture — Réaliser des travaux en abords d'un monument historique (consulté le 25 décembre 2026)", "https://www.culture.gouv.fr/fr/Thematiques/Monuments-Sites/Interventions-demarches/Travaux-sur-un-objet-un-immeuble-un-espace/Realiser-des-travaux-en-abords-d-un-monument-historique"),
+            ("Ministère de la Culture — Réaliser des travaux dans un site patrimonial remarquable (consulté le 25 décembre 2026)", "https://www.culture.gouv.fr/fr/thematiques/monuments-sites/interventions-demarches/travaux-sur-un-objet-un-immeuble-un-espace/realiser-des-travaux-dans-un-site-patrimonial-remarquable"),
+            ("Ministère de la Culture — Fiche pratique « Les travaux en abords de monuments historiques et dans les sites patrimoniaux remarquables » (novembre 2020)", "https://www.culture.gouv.fr/content/download/164962/2797573?version=16"),
+            ("Service-Public Entreprendre — Travaux sur monuments historiques ou ses alentours (vérifié le 14 août 2026)", "https://entreprendre.service-public.gouv.fr/vosdroits/F32380"),
+            ("Ville de Paris — Les sites patrimoniaux remarquables et leurs PSMV (mise à jour le 5 juin 2026)", "https://www.paris.fr/pages/secteurs-sauvegardes-psmv-2351"),
+            ("Ministère de la Culture, DRAC Île-de-France — UDAP de Paris (mise à jour le 29 juin 2026)", "https://www.culture.gouv.fr/Regions/DRAC-Ile-de-France/Missions-et-actions/Les-UDAP-d-Ile-de-France/UDAP-de-Paris"),
+            ("Ministère de la Culture, DRAC Île-de-France — Architecture, urbanisme et sites patrimoniaux (recours contre les avis des ABF)", "https://www.culture.gouv.fr/Regions/DRAC-Ile-de-France/Patrimoines-et-architecture/Architecture-urbanisme-et-sites-patrimoniaux"),
+            ("Justice.fr — Travaux concernant un monument historique ou ses alentours (mise à jour le 26 juillet 2023)", "https://www.justice.fr/fiche/travaux-concernant-monument-historique-alentours"),
+            ("Ministère de la Culture, DRAC Centre — Fiche pratique « Localiser votre projet : Atlas des patrimoines mode d'emploi » (mise à jour d'octobre 2013)", "https://www.culture.gouv.fr/fr/Media/medias-creation-rapide/Fiche-Pratique-Localiser-votre-projet.pdf"),
+        ],
+    },
+    {
         "slug": "attestation-consuel-renovation-electrique-obligatoire",
         "title": "Attestation Consuel : obligatoire après une rénovation ?",
         "h1": "Rénovation électrique : l'attestation Consuel est-elle obligatoire ?",

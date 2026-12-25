@@ -197,6 +197,15 @@ LINKS = {
     "Consuel questions fréquentes": {"url": "https://www.consuel.com/questions-frequentes/", "aff": False},
     "Consuel tarifs 2026": {"url": "https://www.consuel.com/wp-content/uploads/2026/08/SC127_26.pdf", "aff": False},
     "Service-Public diagnostic électricité": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18692", "aff": False},
+    "Culture travaux abords MH": {"url": "https://www.culture.gouv.fr/fr/Thematiques/Monuments-Sites/Interventions-demarches/Travaux-sur-un-objet-un-immeuble-un-espace/Realiser-des-travaux-en-abords-d-un-monument-historique", "aff": False},
+    "Culture travaux SPR": {"url": "https://www.culture.gouv.fr/fr/thematiques/monuments-sites/interventions-demarches/travaux-sur-un-objet-un-immeuble-un-espace/realiser-des-travaux-dans-un-site-patrimonial-remarquable", "aff": False},
+    "Culture fiche abords SPR": {"url": "https://www.culture.gouv.fr/content/download/164962/2797573?version=16", "aff": False},
+    "Service-Public Entreprendre monuments historiques": {"url": "https://entreprendre.service-public.gouv.fr/vosdroits/F32380", "aff": False},
+    "Paris SPR PSMV": {"url": "https://www.paris.fr/pages/secteurs-sauvegardes-psmv-2351", "aff": False},
+    "Culture UDAP Paris": {"url": "https://www.culture.gouv.fr/Regions/DRAC-Ile-de-France/Missions-et-actions/Les-UDAP-d-Ile-de-France/UDAP-de-Paris", "aff": False},
+    "DRAC IDF recours ABF": {"url": "https://www.culture.gouv.fr/Regions/DRAC-Ile-de-France/Patrimoines-et-architecture/Architecture-urbanisme-et-sites-patrimoniaux", "aff": False},
+    "Justice.fr travaux monument historique": {"url": "https://www.justice.fr/fiche/travaux-concernant-monument-historique-alentours", "aff": False},
+    "Atlas des patrimoines": {"url": "http://atlas.patrimoines.culture.fr/atlas/trunk/", "aff": False},
 }
 
 TODAY = date.today().isoformat()
