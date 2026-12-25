@@ -12,6 +12,94 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "finition-parquet-vitrificateur-huile-ou-cire",
+        "title": "Finition parquet : vitrificateur, huile ou cire ?",
+        "h1": "Finition du parquet : vitrificateur, huile, huile-cire ou cire, que choisir ?",
+        "description": "Vitrificateur, huile, huile-cire ou cire : quelle finition de parquet choisir pour un appartement à Paris ? Aspect, entretien et réparations comparés.",
+        "date": "2026-12-25",
+        "read": 6,
+        "image": "/img/og/finition-parquet-vitrificateur-huile-ou-cire.jpg",
+        "intro": """<p>Un parquet ancien remis à nu, un parquet neuf livré brut, un sol fatigué que l'on veut rafraîchir avant de vendre ou de louer : à chaque fois, il faut choisir une <strong>finition de parquet</strong>. Vitrificateur, huile, huile-cire ou cire ne donnent ni le même aspect, ni le même entretien, et ne se réparent pas de la même façon. Mieux vaut trancher avant le chantier : pour passer ensuite à un vitrificateur, il faut poncer à nouveau tout le parquet.</p>
+<p>Nous comparons ci-dessous quatre finitions, d'après deux guides de La Maison Saint-Gobain, {{lien:Saint-Gobain vitrifier parquet|« Vitrifier un parquet bois »}} (mis à jour le 11 janvier 2022) et {{lien:Saint-Gobain rénover parquet|« Rénover un parquet »}} (mis à jour le 17 septembre 2025), le {{lien:Blanchon guide entretien parquet|guide d'entretien}} et la {{lien:Blanchon fiche huile-cire|fiche technique de l'huile-cire}} du fabricant Blanchon (septembre 2019 et août 2025), et les pages de Bona sur la {{lien:Bona rénovation parquets|rénovation des parquets}} et la {{lien:Bona mise en huile parquet|mise en huile}}, consultés le 25 décembre 2026. Nous ne donnons pas de prix : ils dépendent de l'état du parquet, de la surface et du produit.</p>""",
+        "verdict": """<ul>
+<li><strong>Pour une pièce très passante et un entretien minimal :</strong> le vitrificateur, en mat ou ultra-mat si vous voulez garder l'aspect du bois.</li>
+<li><strong>Pour garder le toucher du bois et pouvoir réparer par zone :</strong> l'huile, à condition de la nourrir régulièrement.</li>
+<li><strong>Pour un compromis entre résistance et aspect naturel :</strong> l'huile-cire, plus résistante qu'une huile classique selon Bona, et qui se retouche aussi localement.</li>
+<li><strong>Pour une chambre ou une pièce peu fréquentée, au style traditionnel :</strong> la cire, chaleureuse mais la moins résistante au quotidien.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "vitrificateur",
+                "name": "Vitrificateur (vernis)",
+                "best_for": "Les pièces de passage, pour un entretien simple",
+                "watch": "Ponçage complet à la pose, aération indispensable",
+                "body": """<p>Vitrifier, c'est vernir le parquet pour le protéger : la finition forme un film à la surface du bois. La Maison Saint-Gobain lui reconnaît une bonne protection contre les rayures et les taches, une meilleure résistance dans les zones de fort passage et un entretien simple : dépoussiérage, puis serpillière bien essorée avec un savon doux, sans jamais laver à grande eau. Le fabricant annonce une protection de 10 à 15 ans selon les produits. L'aspect va du brillant, effet miroir, au mat, proche de l'huilé, avec la même performance ; Bona propose aussi des vitrificateurs ultra-mats qui donnent l'aspect du bois brut, et note que plus la brillance est élevée, plus la couleur du parquet ressort.</p>
+<p>Les contreparties sont connues. La pose demande un parquet entièrement poncé, au moins deux couches et une excellente aération : Saint-Gobain rappelle que les vitrificateurs restent « plus chimiques » que les huiles et les cires, et déconseille la vitrification dans une pièce d'eau. Le délai avant de remarcher ou de remeubler dépend du produit : 48 heures après la seconde couche selon Saint-Gobain, de 3 à 7 jours selon la gamme chez Bona avant de poser un tapis ou des meubles lourds, et Blanchon conseille de laisser la finition durcir « à cœur » pendant 10 jours. Pour rénover un parquet vitrifié, Blanchon décrit un décapage suivi d'un produit rénovateur, et Bona un ponçage complet pour un parquet fortement usé.</p>""",
+                "pros": ["Bonne résistance aux rayures et aux taches", "Entretien courant simple", "Du brillant à l'ultra-mat, aspect bois brut possible", "Protection annoncée de 10 à 15 ans selon les produits"],
+                "cons": ["Ponçage complet obligatoire avant la pose", "Produit « plus chimique » : aération indispensable", "Déconseillé en pièce d'eau", "Pas de retouche localisée dans les guides consultés"],
+            },
+            {
+                "id": "huile",
+                "name": "Huile (imprégnation)",
+                "best_for": "Un parquet ancien dont on veut garder le toucher",
+                "watch": "Entretien périodique, chiffons imbibés inflammables",
+                "body": """<p>L'huile pénètre dans le bois au lieu de former un film : Bona explique que le parquet est alors protégé « par saturation », et que l'huile préserve le toucher naturel du bois. La Maison Saint-Gobain la présente comme une finition d'aspect traditionnel, facile d'entretien et résistante aux rayures, même en passage intensif. Des huiles teintées permettent aussi de changer la couleur du sol.</p>
+<p>Son grand atout est la réparation : Blanchon indique qu'une zone abîmée se reprend par un ponçage local à l'abrasif fin, puis une nouvelle imprégnation avec l'huile d'origine, pour éviter une différence de teinte. En contrepartie, le parquet doit être « nourri dans le temps » : une huile d'entretien s'applique périodiquement, dès que la surface perd son lustre selon Blanchon. À la pose, Bona compte au moins 16 heures de séchage entre les couches et avant utilisation, puis une semaine avant de laver le sol ou de remettre les tapis. Attention aux chiffons imbibés d'huile, inflammables : le fabricant conseille de les mouiller et de les enfermer dans un sac bien fermé.</p>""",
+                "pros": ["Toucher naturel du bois conservé", "Réparation localisée possible", "Huiles teintées pour changer la couleur", "Entretien courant simple"],
+                "cons": ["Huile d'entretien à remettre régulièrement", "Sensibilité à l'usure signalée par Bona", "Une semaine avant de laver le sol (Bona)", "Chiffons imbibés à neutraliser après usage"],
+            },
+            {
+                "id": "huile-cire",
+                "name": "Huile-cire (huile dure)",
+                "best_for": "Un compromis entre résistance et aspect naturel",
+                "watch": "Entretien régulier, produit inflammable à la pose",
+                "body": """<p>L'huile-cire, aussi appelée huile dure, imprègne le bois comme une huile. Bona présente son huile-cire comme plus résistante qu'une huile classique et plus simple à retoucher localement. Selon la fiche technique de Blanchon, elle pénètre profondément dans les parquets en bois massif, en contreplaqué ou en liège, sans surépaisseur à la surface, avec un aspect soyeux, en incolore ou en teintes.</p>
+<p>La même fiche détaille les contraintes : support poncé et sec, pas d'application en dessous de 12 °C, deux couches très fines, dureté définitive après 8 à 10 jours et occupation des pièces 2 à 4 jours après la dernière couche. L'entretien passe par un savon pour parquets huilés et, selon l'aspect, une huile d'entretien une à deux fois par mois. Une brûlure ou un choc se reprend en ponçant la zone avant de la réimprégner. Le produit est inflammable : on l'applique dans une pièce bien ventilée, et les chiffons et pads se nettoient aussitôt ou se conservent dans l'eau.</p>""",
+                "pros": ["Plus résistante qu'une huile classique, selon Bona", "Retouches localisées possibles", "Aspect naturel et soyeux, incolore ou teinté"],
+                "cons": ["Huile d'entretien régulière", "Plusieurs jours avant de réoccuper la pièce", "Produit inflammable, pose en pièce bien ventilée"],
+            },
+            {
+                "id": "cire",
+                "name": "Cire (encaustique)",
+                "best_for": "Une chambre ou une pièce peu passante, au style traditionnel",
+                "watch": "Résistance au quotidien, entretien à la cire et lustrage",
+                "body": """<p>C'est la finition traditionnelle du parquet, que Blanchon qualifie de chaleureuse. La Maison Saint-Gobain lui prête un aspect naturel et une odeur agréable, et indique que le parquet ciré est le plus demandé pour le style traditionnel. La cire s'applique à la brosse souple ou au chiffon, en deux à trois couches.</p>
+<p>Elle est en revanche moins résistante aux épreuves du quotidien : Saint-Gobain la conseille pour une pièce moins fréquentée, avec des {{lien:Amazon patins feutre|patins en feutre}} sous les meubles. L'entretien est particulier : Blanchon recommande un nettoyage à sec (aspirateur ou balai), puis une encaustique ou une cire liquide en deux couches, lustrée une fois sèche au chiffon de laine ou à la cireuse. Et pour passer plus tard à un vitrificateur, il faudra poncer méthodiquement le parquet, rappelle Saint-Gobain.</p>""",
+                "pros": ["Aspect naturel et chaleureux", "Odeur agréable", "Finition traditionnelle, la plus demandée pour ce style selon Saint-Gobain"],
+                "cons": ["Moins résistante au quotidien", "Nettoyage à sec, cire et lustrage à refaire", "Ponçage complet pour passer ensuite à un vitrificateur"],
+            },
+        ],
+        "how_to_choose": """<p>Trois questions permettent de trancher.</p>
+<ol>
+<li><strong>Quelle pièce, quel passage ?</strong> Entrée, séjour ou couloir : le vitrificateur, ou une huile ou une huile-cire bien entretenue. Chambre ou bureau peu fréquentés : l'huile ou la cire conviennent. Salle de bains : Saint-Gobain déconseille la vitrification en pièce d'eau, et notre guide <a href="/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html">revêtement de sol</a> rappelle que le parquet craint l'eau stagnante.</li>
+<li><strong>Combien de temps pour l'entretien ?</strong> Un parquet vitrifié se contente d'un dépoussiérage et d'une serpillière bien essorée. Un parquet huilé ou à l'huile-cire demande une huile d'entretien régulière, un parquet ciré une cire et un lustrage.</li>
+<li><strong>Le parquet peut-il encore être poncé ?</strong> Ces finitions se posent sur un bois poncé, et Saint-Gobain rappelle que les ponçages successifs affaiblissent la couche d'usure : sur un contrecollé, vérifiez son épaisseur. Pour un contrecollé déjà vitrifié, à couche d'usure fine, Bona propose une survitrification, plus rapide qu'une rénovation complète.</li>
+</ol>
+<p>Saint-Gobain conseille de commencer par un diagnostic du sol (rayures, taches, petits trous, planéité) avant de décider. Pour tous les produits, comparez l'{{lien:Écologie étiquetage COV|étiquette d'émissions dans l'air intérieur}}, obligatoire depuis le 1er septembre 2013 sur les vernis, les peintures et les revêtements de sol, de A+ (très faibles émissions) à C (fortes émissions), et aérez largement pendant et après la pose. Si le parquet est trop abîmé pour être rénové, notre <a href="/estimateurs/?t=parquet">simulateur de prix</a> donne des fourchettes sourcées pour en poser un neuf.</p>""",
+        "faq": [
+            ("Quelle est la finition de parquet la plus résistante ?",
+             "<p>Pour les pièces de passage, le vitrificateur : selon La Maison Saint-Gobain, il protège bien des rayures et des taches, pour 10 à 15 ans selon les produits. Le même fabricant juge l'huile résistante aux rayures, même en passage intensif, si elle est entretenue, et Bona présente l'huile-cire comme plus résistante qu'une huile classique. La cire est la moins résistante au quotidien.</p>"),
+            ("Peut-on vitrifier un parquet ciré ou huilé ?",
+             "<p>Oui, mais après un ponçage complet : La Maison Saint-Gobain précise qu'on ne peut appliquer le vitrificateur qu'après avoir poncé méthodiquement le parquet. Sur un parquet contrecollé, vérifiez d'abord que la couche d'usure permet ce ponçage.</p>"),
+            ("Un parquet vitrifié mat ressemble-t-il à un parquet huilé ?",
+             "<p>C'est l'idée : La Maison Saint-Gobain décrit le mat comme un rendu proche de l'huilé, avec la même performance que le satiné ou le brillant, et Bona propose des vitrificateurs ultra-mats qui donnent l'aspect et le toucher du bois brut. La protection reste celle d'un vernis, qui forme un film en surface.</p>"),
+            ("Combien de temps attendre avant de remettre les meubles ?",
+             "<p>Cela dépend du produit. Pour un vitrificateur, La Maison Saint-Gobain indique 48 heures après la seconde couche, et Bona de 3 à 7 jours selon la gamme avant de poser des tapis ou des meubles lourds. Pour l'huile-cire de Blanchon, les pièces se réoccupent 2 à 4 jours après la dernière couche. Suivez toujours la fiche technique du produit utilisé.</p>"),
+            ("Comment entretenir un parquet huilé ?",
+             "<p>Avec un savon pour parquets huilés et une serpillière bien essorée, jamais à grande eau, puis une huile d'entretien dès que la surface perd son lustre, selon Blanchon. Une zone abîmée se reprend par un ponçage local, suivi d'une nouvelle couche de la même huile.</p>"),
+        ],
+        "sources": [
+            ("La Maison Saint-Gobain — Vitrifier un parquet bois : bonne ou mauvaise idée ? (mis à jour le 11 janvier 2022)", "https://www.lamaisonsaintgobain.fr/guides-travaux/amenagement-interieur/vitrifier-parquet-bois"),
+            ("La Maison Saint-Gobain — Rénover un parquet : conseils et bonnes pratiques (mis à jour le 17 septembre 2025)", "https://www.lamaisonsaintgobain.fr/guides-travaux/amenagement-interieur/comment-renover-un-parquet"),
+            ("Blanchon — Guide d'entretien « Préserver la beauté de votre parquet » (septembre 2019)", "https://www.blanchon.com/media/docs-pdf/GuideEntretien-10-19.pdf"),
+            ("Blanchon — Fiche technique Huile-Cire (août 2025)", "https://www.blanchon.com/media/docs-pdf/blanchon-ft-huile-cire-2025.pdf"),
+            ("Bona — Rénovation des parquets (consulté le 25 décembre 2026)", "https://www.bona.com/fr/consommateurs/renovation-des-parquets2"),
+            ("Bona — Mise en huile d'un parquet (consulté le 25 décembre 2026)", "https://www.bona.com/fr/consommateurs/diy/mise-en-huile-d-un-parquet"),
+            ("Ministère de la Transition écologique — Étiquetage des produits de construction et de décoration (mis à jour le 28 septembre 2020)", "https://www.ecologie.gouv.fr/politiques-publiques/etiquetage-produits-construction"),
+        ],
+        "cta": "Vous voulez rénover un parquet ancien à Paris ? Nous venons voir l'état des lames et du support, puis vous proposons la finition adaptée à chaque pièce dans un devis détaillé.",
+    },
+    {
         "slug": "wc-suspendu-a-poser-ou-broyeur",
         "title": "WC suspendu, à poser ou broyeur : que choisir ?",
         "h1": "WC suspendu, WC à poser, broyeur ou lavant : lequel choisir pour votre appartement ?",

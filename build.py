@@ -206,6 +206,12 @@ LINKS = {
     "DRAC IDF recours ABF": {"url": "https://www.culture.gouv.fr/Regions/DRAC-Ile-de-France/Patrimoines-et-architecture/Architecture-urbanisme-et-sites-patrimoniaux", "aff": False},
     "Justice.fr travaux monument historique": {"url": "https://www.justice.fr/fiche/travaux-concernant-monument-historique-alentours", "aff": False},
     "Atlas des patrimoines": {"url": "http://atlas.patrimoines.culture.fr/atlas/trunk/", "aff": False},
+    "Saint-Gobain vitrifier parquet": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/amenagement-interieur/vitrifier-parquet-bois", "aff": False},
+    "Saint-Gobain rénover parquet": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/amenagement-interieur/comment-renover-un-parquet", "aff": False},
+    "Blanchon guide entretien parquet": {"url": "https://www.blanchon.com/media/docs-pdf/GuideEntretien-10-19.pdf", "aff": False},
+    "Blanchon fiche huile-cire": {"url": "https://www.blanchon.com/media/docs-pdf/blanchon-ft-huile-cire-2025.pdf", "aff": False},
+    "Bona rénovation parquets": {"url": "https://www.bona.com/fr/consommateurs/renovation-des-parquets2", "aff": False},
+    "Bona mise en huile parquet": {"url": "https://www.bona.com/fr/consommateurs/diy/mise-en-huile-d-un-parquet", "aff": False},
 }
 
 TODAY = date.today().isoformat()
