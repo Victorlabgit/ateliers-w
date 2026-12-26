@@ -14,6 +14,61 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "vendre-appartement-loue-conge-pour-vente",
+        "title": "Vendre un appartement loué : faut-il donner congé ?",
+        "h1": "Vendre un appartement loué : donner congé au locataire ou vendre occupé ?",
+        "description": "Vendre un appartement loué : vente occupée ou congé pour vente, préavis de 6 ou 3 mois, droit de préemption du locataire, locataires protégés. Les règles.",
+        "date": "2026-12-26",
+        "category": "Vendre / louer",
+        "read": 6,
+        "guide": "finition-peinture-mate-velours-satinee-brillante",
+        "image": "/img/og/vendre-appartement-loue-conge-pour-vente.jpg",
+        "answer": """<p>Pour <strong>vendre un appartement loué</strong>, le propriétaire peut le vendre occupé, à tout moment, le bail se poursuivant alors avec l'acheteur, ou donner congé pour vendre à l'échéance du bail : le locataire doit recevoir la lettre au moins 6 mois avant en location vide, 3 mois en meublé. En location vide, ce congé vaut offre de vente : le locataire, prioritaire, a les 2 premiers mois du préavis pour l'accepter. Certains locataires âgés aux revenus modestes sont protégés, et un propriétaire qui a acheté le logement déjà loué doit parfois attendre plus longtemps.</p>""",
+        "body": """<p>Vous êtes bailleur à Paris ou en Île-de-France et vous voulez <strong>vendre un appartement loué</strong> ? Première décision : garder le locataire et vendre le logement occupé, ou lui donner congé pour vendre libre. Les règles diffèrent selon que l'appartement est loué vide ou meublé. Nous avons repris la fiche {{lien:Service-Public vendre logement loué|« Vendre un logement mis en location : quelles sont les règles ? »}} de Service-Public (vérifiée le 1er janvier 2026), sa fiche {{lien:Service-Public congé bailleur|« Préavis et formalités du congé donné par le propriétaire »}} (vérifiée le 1er décembre 2026) et la page de l'{{lien:ANIL vendre logement loué|ANIL}} sur le sujet (à jour au 11 février 2025), consultées le 26 décembre 2026.</p>
+
+<h2>Vendre occupé : le bail continue avec l'acheteur</h2>
+<p>Le propriétaire peut vendre à tout moment un logement habité, sans en informer le locataire ni lui donner congé, indique Service-Public. Le locataire n'a alors pas de droit de préemption, sauf cas particuliers comme la mise en vente de l'immeuble. Après la vente, le nouveau propriétaire communique ses coordonnées au locataire, le bail se poursuit aux mêmes conditions, c'est le nouveau propriétaire qui restituera le dépôt de garantie, et l'engagement de la caution demeure, sauf clause contraire.</p>
+<p>L'acheteur ne peut donc pas emménager tout de suite. En location vide, s'il veut habiter le logement et que le bail en cours finit moins de 2 ans après l'achat, son congé ne prendra effet que 2 ans après l'acte authentique ; s'il veut revendre libre et que le bail finit moins de 3 ans après l'achat, il ne pourra donner congé que pour la fin du premier renouvellement ou de la première reconduction.</p>
+
+<h2>Le congé pour vendre : délais et forme de la lettre</h2>
+<p>Pour vendre libre, le propriétaire donne congé pour la date d'échéance du bail, en indiquant le motif : la vente. Le locataire doit recevoir la lettre <strong>au moins 6 mois avant la fin du bail</strong> en location vide, <strong>3 mois</strong> en meublé. Une lettre arrivée en retard ne vaut pas congé : le bail est alors reconduit et le bailleur vendra son bien occupé, précise l'ANIL.</p>
+<p>La lettre part en recommandé avec accusé de réception, par commissaire de justice ou en main propre contre récépissé, jamais par simple e-mail, et s'adresse à tous les signataires du bail. Avec le recommandé, le délai court à partir de la réception effective : si le locataire ne retire pas le courrier, il ne court pas. Envoyez donc tôt.</p>
+<p>En location vide, la lettre indique aussi le prix et les conditions de la vente, décrit précisément le logement et ses annexes louées (la superficie n'est pas obligatoire) et reproduit les cinq premiers alinéas du II de l'article 15 de la loi du 6 juillet 1989. Elle doit être accompagnée de la notice d'information sur les obligations du bailleur et les voies de recours du locataire.</p>
+
+<h2>Location vide : le locataire est prioritaire pour acheter</h2>
+<p>En location vide, le congé pour vendre vaut offre de vente : le locataire, et chacun des locataires s'ils sont plusieurs, bénéficie d'un <strong>droit de préemption</strong>. Exception : un parent du propriétaire jusqu'au 3e degré inclus qui achète le logement pour en faire sa résidence principale pendant au moins 2 ans après la fin du préavis.</p>
+<p>Le locataire a les 2 premiers mois du préavis pour accepter, par recommandé avec avis de réception, en précisant s'il demande un prêt. À compter de sa réponse, il a 2 mois pour signer l'acte de vente, 4 mois avec un prêt, et le préavis est prolongé jusqu'à la fin de ce délai. S'il accepte à temps, toute promesse signée avec un autre acheteur est annulée : mieux vaut attendre la fin de ces deux mois avant de s'engager ailleurs.</p>
+<p>S'il refuse, ne répond pas ou fait une contre-proposition que vous refusez, il part au plus tard le dernier jour du préavis ; il peut partir plus tôt et ne paie alors loyer et charges que jusqu'à la remise des clés. Si vous vendez ensuite à un prix ou à des conditions plus avantageux, vous devez l'en informer, sinon le congé peut être contesté. En meublé, le locataire n'a pas de droit de préemption.</p>
+
+<h2>Locataire protégé, achat récent : quand le congé est bloqué</h2>
+<p>Le bail d'un locataire protégé se renouvelle automatiquement à l'échéance. En vide comme en meublé, sont notamment protégés le locataire de plus de 65 ans dont les revenus sont sous certains plafonds, et le locataire plus jeune qui a à sa charge une personne de plus de 65 ans, si les revenus du foyer sont sous ces plafonds. La fiche Service-Public les détaille par taille de foyer, avec une colonne pour Paris et ses communes limitrophes : vérifiez ceux en vigueur au moment du congé.</p>
+<p>Dans ces deux cas, la protection tombe si le propriétaire a plus de 65 ans, si ses revenus sont sous les mêmes plafonds, ou s'il propose un relogement correspondant aux besoins et aux possibilités du locataire, situé à proximité : à Paris, dans le même arrondissement, un arrondissement limitrophe ou une commune limitrophe de l'arrondissement.</p>
+<p>Si vous avez acheté l'appartement déjà loué, la règle des 3 ans vue plus haut vaut aussi pour vous en location vide : pour un achat le 1er mars 2026 et un bail finissant le 31 mai 2028, Service-Public indique un départ au plus tard le 31 mai 2031.</p>
+
+<h2>Pendant le préavis : visites et dossier de vente</h2>
+<p>Que vous vendiez occupé ou pendant le préavis, le locataire doit être prévenu des visites, limitées à 2 heures par jour et jamais le dimanche ni les jours fériés, rappelle Service-Public. Profitez-en pour réunir le dossier : les <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires pour vendre un appartement</a>, les documents de copropriété et la question des <a href="/journal/travaux-votes-copropriete-vente-qui-paie.html">travaux votés avant la vente</a>. Si l'étiquette énergie est mauvaise, notre article sur les <a href="/journal/logement-classe-g-peut-on-encore-le-louer.html">logements classés G</a> aide à choisir entre relouer et vendre.</p>
+
+<h2>Notre conseil : décider tôt, puis préparer le logement libéré</h2>
+<p>Tout part de la date d'échéance du bail : notez-la et décidez bien avant le préavis, après avoir vérifié si le locataire est protégé. Vendre occupé évite d'attendre ; vendre libre laisse le temps de remettre l'appartement en état. En cas de doute, l'ADIL de votre département conseille gratuitement.</p>
+<p>Une fois les clés rendues, réparez ce qui doit l'être sans masquer de défaut (voir <a href="/journal/home-staging-vices-caches-que-peut-on-rafraichir.html">home staging et vices cachés</a>), rafraîchissez les murs avec la bonne <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">finition de peinture</a>, meublez juste ce qu'il faut et soignez les photos de l'annonce. Nous accompagnons ce parcours, de la <a href="/renovation-appartement-paris.html">rénovation</a> au <a href="/home-staging-paris.html">home staging à Paris</a> et aux <a href="/photos-immobilieres-paris.html">photos immobilières</a>.</p>
+<p>Votre appartement se libère et vous voulez le préparer pour la vente ? <a href="/contact.html">Demandez un devis</a> : nous visitons le logement et vous remettons une proposition détaillée, poste par poste.</p>""",
+        "faq": [
+            ("Peut-on vendre un appartement loué sans prévenir le locataire ?",
+             "<p>Oui. Selon Service-Public, le propriétaire peut vendre le logement occupé sans en informer le locataire ni lui donner congé ; il doit seulement le prévenir pour organiser les visites, limitées à 2 heures par jour, hors dimanches et jours fériés. Après la vente, le bail se poursuit aux mêmes conditions avec le nouveau propriétaire, qui communique ses coordonnées au locataire.</p>"),
+            ("Quand envoyer le congé pour vente au locataire ?",
+             "<p>Le locataire doit le recevoir au moins 6 mois avant l'échéance du bail en location vide, 3 mois en meublé. Avec un recommandé, le délai ne court qu'à partir de la réception effective : mieux vaut envoyer la lettre en avance, car un congé reçu tôt reste valable et prend effet à l'échéance.</p>"),
+            ("Le locataire d'un meublé est-il prioritaire pour acheter ?",
+             "<p>Non. En meublé, le locataire n'a pas de droit de préemption, indiquent Service-Public et l'ANIL. Le congé pour vendre doit indiquer son motif et lui parvenir au moins 3 mois avant la fin du bail, et les règles sur les locataires protégés s'appliquent aussi.</p>"),
+            ("Que risque un propriétaire qui donne un faux congé pour vente ?",
+             "<p>Si le locataire prouve que le propriétaire n'avait pas l'intention de vendre, par exemple parce que le prix demandé était excessif, il peut saisir le juge des contentieux de la protection et demander des dommages et intérêts. Le juge peut aussi condamner le propriétaire à une amende pénale de 6 000 € au plus, 30 000 € pour une personne morale, selon Service-Public.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Vendre un logement mis en location : quelles sont les règles ? (vérifié le 1er janvier 2026, consulté le 26 décembre 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F35784"),
+            ("Service-Public — Préavis et formalités du congé donné par le propriétaire (bailleur) (vérifié le 1er décembre 2026, consulté le 26 décembre 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F929"),
+            ("ANIL — Propriétaire bailleur : comment vendre un logement qui est en location ? (à jour au 11 février 2025, consulté le 26 décembre 2026)", "https://www.anil.org/parole-expert-location-vente-logement-proprietaire/"),
+        ],
+    },
+    {
         "slug": "architecte-des-batiments-de-france-quels-travaux",
         "title": "Architecte des Bâtiments de France : quels travaux ?",
         "h1": "Travaux à Paris : quand faut-il l'accord de l'architecte des Bâtiments de France ?",

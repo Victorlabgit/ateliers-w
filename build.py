@@ -212,6 +212,9 @@ LINKS = {
     "Blanchon fiche huile-cire": {"url": "https://www.blanchon.com/media/docs-pdf/blanchon-ft-huile-cire-2025.pdf", "aff": False},
     "Bona rénovation parquets": {"url": "https://www.bona.com/fr/consommateurs/renovation-des-parquets2", "aff": False},
     "Bona mise en huile parquet": {"url": "https://www.bona.com/fr/consommateurs/diy/mise-en-huile-d-un-parquet", "aff": False},
+    "Service-Public vendre logement loué": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35784", "aff": False},
+    "Service-Public congé bailleur": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F929", "aff": False},
+    "ANIL vendre logement loué": {"url": "https://www.anil.org/parole-expert-location-vente-logement-proprietaire/", "aff": False},
 }
 
 TODAY = date.today().isoformat()
