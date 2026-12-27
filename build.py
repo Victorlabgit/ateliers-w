@@ -221,6 +221,8 @@ LINKS = {
     "Saint-Gobain peinture ou carrelage cuisine": {"url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/decorer-sa-cuisine/peinture-ou-carrelage-pour-les-murs-de-ma-cuisine", "aff": False},
     "Libéron sous-couche surfaces lisses": {"url": "https://www.liberon.fr/products/la-sous-couche-surfaces-lisses", "aff": False},
     "Santé.fr polluants travaux": {"url": "https://www.sante.fr/comment-reduire-lexposition-aux-polluants-pendant-les-travaux", "aff": False},
+    "ADEME guide isoler du bruit": {"url": "https://librairie.ademe.fr/ged/1955/guide-pratique-isoler-son-logement-du-bruit.pdf", "aff": False},
+    "Saint-Gobain isolation phonique": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/tout-savoir-sur-l-isolation-du-logement/isolation-phonique-du-logement", "aff": False},
 }
 
 TODAY = date.today().isoformat()

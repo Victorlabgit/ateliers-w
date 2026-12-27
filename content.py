@@ -12,6 +12,113 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "isolation-phonique-appartement-quelle-solution",
+        "title": "Isolation phonique d'un appartement : quelle solution ?",
+        "h1": "Isolation phonique d'un appartement : fenêtres, murs, plafond ou sol, que choisir ?",
+        "description": "Isolation phonique d'un appartement à Paris : fenêtres, contre-cloison, faux plafond, sol, porte palière ou correction ? La solution selon le bruit à traiter.",
+        "date": "2026-12-27",
+        "read": 8,
+        "image": "/img/og/isolation-phonique-appartement-quelle-solution.jpg",
+        "intro": """<p>Bruit de la rue, voix du voisin, pas à l'étage du dessus : dans un immeuble parisien, l'<strong>isolation phonique d'un appartement</strong> commence par une question simple, d'où vient le bruit ? L'ADEME distingue les bruits aériens (voix, radio, télévision, circulation), que les cloisons, les portes et les fenêtres atténuent, et les bruits d'impact (pas, chutes d'objets), qui se propagent dans toute la structure du bâtiment. Chaque cas a sa solution, et aucune ne règle tout.</p>
+<p>Nous comparons ci-dessous six solutions, d'après le guide de l'ADEME {{lien:ADEME guide isoler du bruit|« Isoler son logement du bruit »}} (édition de décembre 2019), sa page {{lien:ADEME bruit|« Isolation phonique : comment réduire les nuisances sonores ? »}} (publiée le 20 novembre 2025) et le guide {{lien:Saint-Gobain isolation phonique|« Isolation phonique du logement »}} de La Maison Saint-Gobain (mis à jour le 28 mai 2026), consultés le 27 décembre 2026. Les gains en décibels cités sont ceux de ces sources, pour les solutions qu'elles décrivent : ils ne s'additionnent pas et ne remplacent pas un diagnostic. Nous ne donnons pas de prix : ils dépendent du logement et des solutions retenues.</p>""",
+        "verdict": """<ul>
+<li><strong>Contre le bruit de la rue :</strong> les fenêtres d'abord (double vitrage asymétrique, nouvelle fenêtre ou seconde fenêtre), puis les entrées d'air acoustiques et les coffres de volets.</li>
+<li><strong>Contre les voix du voisin d'à côté :</strong> un doublage ou une contre-cloison sur ossature avec laine minérale, bien étanche.</li>
+<li><strong>Contre les bruits venant du dessus :</strong> un faux plafond désolidarisé pour les bruits aériens ; pour les pas, le traitement le plus efficace se fait au sol du voisin.</li>
+<li><strong>Pour ne pas gêner le voisin du dessous :</strong> un revêtement souple ou une sous-couche acoustique sous le nouveau sol.</li>
+<li><strong>Contre les bruits du palier :</strong> des joints et une barre de seuil sur la porte, ou un bloc-porte acoustique labellisé.</li>
+<li><strong>Pour une pièce qui résonne :</strong> tapis, rideaux épais et panneaux absorbants corrigent l'acoustique de la pièce, sans isoler des voisins.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "fenetres",
+                "name": "Fenêtres acoustiques ou seconde fenêtre",
+                "best_for": "Le bruit de la rue et de la circulation",
+                "watch": "Aspect de la façade : copropriété et mairie",
+                "body": """<p>Pour les bruits extérieurs, l'ADEME place les fenêtres en priorité, puis les entrées d'air de la ventilation. Pour une façade performante, autour de 35 dB d'isolement, elle conseille un double vitrage asymétrique (par exemple 10-6-4 : une vitre de 10 mm, une lame d'air de 6 mm, une vitre de 4 mm) sur une menuiserie assez épaisse et munie de joints, ou une nouvelle fenêtre posée sur le dormant existant, la solution la plus courante et, selon elle, celle au meilleur rapport entre amélioration acoustique et prix. Pour une façade très performante, vers 40 dB, elle recommande un acousticien et deux solutions : une fenêtre neuve à double vitrage feuilleté acoustique, ou une seconde fenêtre posée à au moins 12 cm de la première, la technique la plus sûre. La Maison Saint-Gobain annonce pour les vitrages à haute isolation phonique, asymétriques ou feuilletés acoustiques, un gain de l'ordre de 30 à 40 dB.</p>
+<p>Trois pièges, selon l'ADEME : le survitrage posé sur le châssis d'une fenêtre à simple vitrage est mal adapté à l'acoustique ; le triple vitrage, meilleur en thermique, n'apporte pas de protection acoustique supplémentaire ; les joints en mousse durent deux ans ou moins. Choisissez des entrées d'air « acoustiques », sans jamais supprimer la ventilation, et soignez les coffres de volets roulants. Enfin, une nouvelle fenêtre ou une seconde fenêtre posée à l'extérieur peut modifier l'aspect de la façade : vérifiez vos droits auprès de la copropriété et de la mairie (voir notre article sur la <a href="/journal/declaration-prealable-de-travaux-quand-la-deposer.html">déclaration préalable</a> et notre guide des <a href="/guides/fenetres-pvc-bois-aluminium-ou-mixte.html">fenêtres PVC, bois ou alu</a>).</p>""",
+                "pros": ["La solution la plus efficace contre le bruit de la rue", "Amélioration thermique en même temps", "Seconde fenêtre intérieure : la façade ne change pas"],
+                "cons": ["Survitrage mal adapté, triple vitrage sans gain acoustique supplémentaire", "Copropriété et autorisation d'urbanisme à vérifier", "Sans effet sur les bruits des voisins"],
+            },
+            {
+                "id": "doublage",
+                "name": "Doublage ou contre-cloison acoustique",
+                "best_for": "Les voix et la télévision du voisin d'à côté",
+                "watch": "Épaisseur perdue, transmissions par les parois voisines",
+                "body": """<p>Pour les bruits transmis entre logements, l'ADEME décrit trois techniques fondées sur le principe « masse-ressort-masse », deux parois séparées par un isolant souple : un complexe de doublage à coller (un panneau isolant de 40 à 100 mm sur une plaque de plâtre), réservé aux murs verticaux, plans et en bon état ; un doublage sur ossature métallique, avec laine minérale et plaques de plâtre, d'au moins 10 cm d'épaisseur pour un bon résultat, en soignant l'étanchéité entre les plaques et en périphérie ; une contre-cloison maçonnée désolidarisée par une bande élastomère, de 5 à 12 cm au total. Pour un mur mitoyen, La Maison Saint-Gobain juge ces doublages, sur ossature ou collés, avec un isolant phonique épais comme la laine de verre, les plus efficaces, avec un gain d'environ 20 dB.</p>
+<p>Deux mises en garde de l'ADEME : les isolants thermiques rigides (polystyrène expansé ou extrudé classiques, polyuréthane rigide) sont inefficaces, voire nuisibles en acoustique, car ils augmentent les transmissions latérales, seul le polystyrène expansé élastifié faisant exception ; et un isolant souple tassé à la pose perd son efficacité. Le bruit passe aussi par les parois appuyées sur la cloison séparative : il faut parfois les traiter elles aussi.</p>""",
+                "pros": ["Efficace sur les bruits aériens entre logements", "Isolation thermique possible en même temps avec une laine minérale", "Se pose de votre côté du mur"],
+                "cons": ["De 5 à plus de 10 cm d'épaisseur selon la technique", "Isolants rigides à proscrire : ils aggravent les transmissions latérales", "Sans effet sur les bruits de pas"],
+            },
+            {
+                "id": "plafond",
+                "name": "Faux plafond acoustique désolidarisé",
+                "best_for": "Les voix et la musique de l'étage du dessus",
+                "watch": "Hauteur sous plafond, moulures, transmissions latérales",
+                "body": """<p>Contre les bruits venant de l'étage supérieur, La Maison Saint-Gobain propose un faux plafond intégrant un isolant minéral, des plaques de plâtre sur ossature métallique et des fixations anti-vibratiles, avec un gain annoncé jusqu'à 25 dB. L'ADEME décrit le même principe : une ossature métallique de mur à mur sans connexion avec le plafond ou, à défaut, suspendue par des suspentes antivibratiles, des plaques de plâtre et un matelas de laine minérale.</p>
+<p>Ses limites sont nettes. Le faux plafond réduit la hauteur sous plafond de 5 à 25 cm ; il ne fonctionne que si les transmissions latérales sont maîtrisées, sans quoi il faut aussi doubler les murs ; et un doublage de plafond n'assure qu'une protection partielle contre les bruits de chocs du plancher du dessus. Dans un appartement ancien, il masque aussi les moulures : à peser avant de décider.</p>""",
+                "pros": ["Réduit les bruits aériens venant du dessus", "Travaux chez vous, sans intervenir chez le voisin", "Plaques de plafond à effet décoratif possibles, selon Saint-Gobain"],
+                "cons": ["De 5 à 25 cm de hauteur perdus", "Protection seulement partielle contre les bruits de pas", "Masque les moulures d'un plafond ancien"],
+            },
+            {
+                "id": "sol",
+                "name": "Sol : revêtement souple, sous-couche ou chape flottante",
+                "best_for": "Les bruits de pas transmis au voisin du dessous",
+                "watch": "Seuils et portes à reprendre, règlement de copropriété",
+                "body": """<p>Pour l'ADEME, isoler le plancher est la meilleure solution contre les bruits de chocs, claquements de talons ou chutes d'objets, qui se transmettent dans toute la structure. Trois techniques : un revêtement souple (moquette épaisse, dalle souple), qui n'atténue que les bruits d'impact, de 15 à 30 dB selon les produits ; un carrelage ou un parquet posé sur une sous-couche acoustique mince, entre le support et le nouveau revêtement ; une chape flottante, très efficace mais plus onéreuse et complexe, dont la réalisation doit être irréprochable, car « un seul point dur diminue très fortement le résultat ». Le repère est l'indice ΔLw, à choisir entre 15 et 22 selon l'ADEME ; l'épaisseur de l'isolant peut imposer de reprendre les seuils et de détalonner les portes pour maintenir la ventilation.</p>
+<p>C'est donc surtout une solution pour ne pas gêner le voisin du dessous, et inversement : contre les pas de l'étage supérieur, La Maison Saint-Gobain évoque aussi une sous-couche résiliente mince posée sous le revêtement du voisin. En copropriété, le règlement peut imposer des exigences acoustiques quand on change de revêtement : voir notre article sur les <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété</a> et notre guide des <a href="/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html">revêtements de sol</a>.</p>""",
+                "pros": ["Le traitement le plus efficace des bruits de chocs", "Revêtement souple : solution simple", "Protège le voisin du dessous lors d'un changement de sol"],
+                "cons": ["Ne protège pas des bruits venant du dessus", "Chape flottante lourde et délicate en rénovation", "Seuils et portes à reprendre selon l'épaisseur"],
+            },
+            {
+                "id": "porte-paliere",
+                "name": "Porte palière : joints, seuil ou bloc-porte acoustique",
+                "best_for": "Les bruits de la cage d'escalier et du palier",
+                "watch": "Aspect du palier souvent encadré dans l'immeuble",
+                "body": """<p>Pour améliorer une porte palière, l'ADEME indique deux pistes : augmenter l'épaisseur du vantail, si les charnières supportent la surcharge, et poser des joints d'étanchéité en périphérie ainsi qu'une barre de seuil. Elle prévient que ces interventions sont délicates, plus encore sur les portes anciennes d'immeubles collectifs, souvent soumises à des exigences d'homogénéité d'aspect sur un même palier. En cas de remplacement, elle conseille de se fier au label Acotherm, qui garantit la performance acoustique. La Maison Saint-Gobain cite les portes blindées et les portes en aluminium avec un isolant dans l'âme comme les plus performantes contre la transmission du bruit.</p>
+<p>Le principe vaut pour tout le logement : selon l'ADEME, une bonne isolation acoustique suppose une bonne étanchéité à l'air. Un jour sous une porte laisse passer l'air, donc le bruit, comme le rappelle aussi notre guide des <a href="/guides/porte-interieure-battante-coulissante-ou-galandage.html">portes intérieures</a>.</p>""",
+                "pros": ["Joints et barre de seuil : intervention légère", "Label Acotherm pour choisir un bloc-porte neuf", "Améliore aussi l'étanchéité à l'air"],
+                "cons": ["Aspect du palier à respecter", "Charnières à vérifier avant d'alourdir le vantail", "Sans effet sur les murs et les planchers"],
+            },
+            {
+                "id": "correction",
+                "name": "Tapis, rideaux, panneaux absorbants (correction acoustique)",
+                "best_for": "Une pièce qui résonne, ou un logement loué",
+                "watch": "Corrige la pièce, n'isole pas des voisins",
+                "body": """<p>La Maison Saint-Gobain distingue la correction acoustique, qui améliore la façon dont les sons se propagent dans une pièce, et l'isolation phonique, qui bloque leur transmission grâce à un isolant performant posé dans les parois. Tapis, rideaux lourds et panneaux absorbants relèvent de la correction : utiles dans une pièce qui résonne, vide ou carrelée, ils ne coupent pas les voix du voisin.</p>
+<p>Un locataire doit obtenir l'autorisation de son propriétaire avant des travaux d'isolation ; à défaut, l'ADEME cite des équipements amovibles « qui n'auront qu'une faible efficacité » : tapis, rideaux épais, panneaux d'isolation acoustique mobiles. À ne pas confondre avec un revêtement de sol souple, comme une moquette épaisse, qui atténue réellement les bruits d'impact transmis au voisin du dessous selon son guide (voir l'option sol ci-dessus).</p>""",
+                "pros": ["Simple, sans travaux", "Possible pour un locataire", "Pièce plus agréable à vivre"],
+                "cons": ["N'isole pas des bruits des voisins", "Faible efficacité selon l'ADEME", "Ne traite pas le chemin du bruit"],
+            },
+        ],
+        "how_to_choose": """<p>Quatre questions avant de choisir.</p>
+<ol>
+<li><strong>Quel bruit ?</strong> Voix, musique, télévision et circulation sont des bruits aériens : on les traite par les parois, les portes et les fenêtres. Pas et chutes d'objets sont des bruits d'impact : seuls les planchers et leurs revêtements les traitent efficacement, rappelle l'ADEME. Coups de bélier ou souffle de la ventilation sont des bruits d'équipements, à traiter à la source : réducteur de pression ou antibélier sur les canalisations, silencieux sur les gaines de la VMC (voir notre guide de la <a href="/guides/vmc-simple-flux-hygroreglable-ou-double-flux.html">VMC</a>).</li>
+<li><strong>Par où passe-t-il ?</strong> Le bruit emprunte aussi les parois voisines : un faux plafond ou une cloison isolés déçoivent si ces transmissions latérales ne sont pas traitées.</li>
+<li><strong>Quelle place pouvez-vous perdre ?</strong> De quelques centimètres pour un doublage mince à 25 cm de hauteur pour un plafond suspendu : dans un petit appartement, chaque centimètre compte.</li>
+<li><strong>Qui doit donner son accord ?</strong> Fenêtres et porte palière touchent à l'aspect de l'immeuble, un changement de sol peut être encadré par le règlement de copropriété, et un locataire a besoin de l'accord de son propriétaire.</li>
+</ol>
+<p>Pour un projet important, l'ADEME conseille un diagnostic avant de commencer et, pour une façade très performante ou des travaux complexes, un acousticien ; ses pages renvoient aussi vers les conseillers France Rénov', qui donnent des conseils gratuits et personnalisés. Gardez en tête que l'échelle des décibels n'est pas linéaire : selon l'ADEME, une hausse de seulement 3 dB équivaut au doublement de l'intensité sonore.</p>""",
+        "faq": [
+            ("Comment s'isoler des bruits de pas du voisin du dessus ?",
+             "<p>C'est le cas le plus difficile. Selon l'ADEME, les bruits de chocs se traitent efficacement par les planchers et leurs revêtements, donc chez le voisin : revêtement souple ou sous-couche acoustique sous son sol. De votre côté, un faux plafond désolidarisé n'assure qu'une protection partielle contre ces bruits et réduit la hauteur de 5 à 25 cm. En copropriété, parlez-en au voisin et au syndic, et relisez les clauses acoustiques du règlement.</p>"),
+            ("Le survitrage suffit-il contre le bruit de la rue ?",
+             "<p>Non : l'ADEME juge le survitrage posé sur une fenêtre à simple vitrage mal adapté à l'isolation acoustique. Elle conseille plutôt un double vitrage asymétrique, une nouvelle fenêtre posée sur le dormant existant ou, solution la plus sûre, une seconde fenêtre à au moins 12 cm de la première. Des joints d'étanchéité posés sur des menuiseries planes et en bon état réduisent déjà le bruit perçu d'environ 5 dB.</p>"),
+            ("Le triple vitrage isole-t-il mieux du bruit ?",
+             "<p>Pas selon l'ADEME : plus performant en thermique, il n'apporte pas de protection acoustique supplémentaire. Pour le bruit, c'est la différence d'épaisseur ou de nature entre les vitres qui compte, d'où le double vitrage asymétrique ou feuilleté acoustique ; l'épaisseur de la lame d'air joue surtout sur la performance thermique.</p>"),
+            ("Une isolation thermique isole-t-elle aussi du bruit ?",
+             "<p>Pas toujours. L'ADEME prévient que les isolants thermiques rigides (polystyrène expansé ou extrudé classiques, polyuréthane rigide) sont inefficaces, voire nuisibles en acoustique, et que les isolants minces n'ont aucun effet acoustique. Les systèmes associant un parement rigide et un isolant souple, comme une laine minérale, traitent le bruit et le froid : voir aussi notre guide de l'<a href=\"/guides/isolation-murs-par-l-interieur-quelle-technique.html\">isolation des murs par l'intérieur</a>.</p>"),
+            ("Comment isoler une pièce pour jouer d'un instrument ?",
+             "<p>Avec un spécialiste, conseille l'ADEME. Pour les instruments posés au sol, elle cite un plancher sur sous-couche souple en fibre résiliente, ou une « boîte dans la boîte » : murs, sol, plafond, porte et ventilation de la pièce entièrement isolés, avec une perte de 15 cm sur toutes les dimensions.</p>"),
+        ],
+        "sources": [
+            ("ADEME — Isoler son logement du bruit, guide pratique (édition de décembre 2019)", "https://librairie.ademe.fr/ged/1955/guide-pratique-isoler-son-logement-du-bruit.pdf"),
+            ("ADEME — Isolation phonique : comment réduire les nuisances sonores ? (publié le 20 novembre 2025)", "https://agirpourlatransition.ademe.fr/particuliers/proteger-sante/proteger-bruit/isolation-phonique-reduire-nuisances-sonores"),
+            ("La Maison Saint-Gobain — Isolation phonique du logement et isolant phonique (mis à jour le 28 mai 2026)", "https://www.lamaisonsaintgobain.fr/guides-travaux/tout-savoir-sur-l-isolation-du-logement/isolation-phonique-du-logement"),
+        ],
+        "cta": "Votre appartement à Paris est bruyant ? Nous venons voir le logement et vous proposons les travaux adaptés, fenêtres, doublage, faux plafond ou sol, dans un devis détaillé.",
+    },
+    {
         "slug": "finition-parquet-vitrificateur-huile-ou-cire",
         "title": "Finition parquet : vitrificateur, huile ou cire ?",
         "h1": "Finition du parquet : vitrificateur, huile, huile-cire ou cire, que choisir ?",
