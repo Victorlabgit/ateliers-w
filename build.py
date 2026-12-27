@@ -215,6 +215,12 @@ LINKS = {
     "Service-Public vendre logement loué": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35784", "aff": False},
     "Service-Public congé bailleur": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F929", "aff": False},
     "ANIL vendre logement loué": {"url": "https://www.anil.org/parole-expert-location-vente-logement-proprietaire/", "aff": False},
+    "Saint-Gobain relooker cuisine": {"url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/decorer-sa-cuisine/comment-relooker-sa-cuisine", "aff": False},
+    "Saint-Gobain relooker sans tout casser": {"url": "https://www.lamaisonsaintgobain.fr/blog/la-vie-est-belle/cuisine-comment-relooker-sans-tout-casser", "aff": False},
+    "Saint-Gobain peindre carrelage": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/peindre-son-carrelage-de-salle-de-bain-bonne-ou-mauvaise-idee", "aff": False},
+    "Saint-Gobain peinture ou carrelage cuisine": {"url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/decorer-sa-cuisine/peinture-ou-carrelage-pour-les-murs-de-ma-cuisine", "aff": False},
+    "Libéron sous-couche surfaces lisses": {"url": "https://www.liberon.fr/products/la-sous-couche-surfaces-lisses", "aff": False},
+    "Santé.fr polluants travaux": {"url": "https://www.sante.fr/comment-reduire-lexposition-aux-polluants-pendant-les-travaux", "aff": False},
 }
 
 TODAY = date.today().isoformat()

@@ -14,6 +14,64 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "faut-il-refaire-la-cuisine-avant-de-vendre",
+        "title": "Faut-il refaire la cuisine avant de vendre ?",
+        "h1": "Faut-il refaire la cuisine avant de vendre ? Relooker sans tout changer",
+        "description": "Faut-il refaire la cuisine avant de vendre ? Façades, poignées, crédence, peinture A+ : comment relooker une cuisine sans tout changer avant les visites.",
+        "date": "2026-12-27",
+        "category": "Home staging",
+        "read": 5,
+        "guide": "credence-cuisine-carrelage-verre-inox-ou-stratifie",
+        "image": "/img/og/faut-il-refaire-la-cuisine-avant-de-vendre.jpg",
+        "answer": """<p>Rarement : avant une vente, il suffit le plus souvent de <strong>relooker la cuisine</strong>, car des caissons sains peuvent rester en place et l'acheteur voudra peut-être la refaire à son goût. Les caissons ayant généralement des tailles standard, La Maison Saint-Gobain rappelle que l'on peut garder leur configuration et changer ou repeindre les seules façades, puis remplacer les poignées et peindre ou habiller la crédence. Réparez d'abord ce qui ne fonctionne pas, sans rien masquer, et finissez les peintures plusieurs jours avant les photos pour bien aérer.</p>""",
+        "body": """<p>Façades ternies, crédence datée, poignées dépareillées : avant de mettre en vente un appartement à Paris, beaucoup de propriétaires se demandent s'il faut <strong>refaire la cuisine avant de vendre</strong>. Le plus souvent, non : une cuisine neuve coûte cher, pour un résultat que l'acheteur n'aurait pas forcément choisi, alors qu'un relooking soigné suffit en général. Nos sources, consultées le 27 décembre 2026 : quatre pages de La Maison Saint-Gobain, dont {{lien:Saint-Gobain relooker cuisine|« Comment relooker sa cuisine ? »}} (mise à jour le 30 octobre 2026), la {{lien:Libéron sous-couche surfaces lisses|fiche d'une sous-couche}} du fabricant Libéron, le ministère de la Transition écologique et {{lien:Santé.fr polluants travaux|Santé.fr}}.</p>
+
+<h2>Refaire ou relooker : partez de l'état de la cuisine</h2>
+<p>Ouvrez chaque porte et chaque tiroir, regardez sous l'évier, faites fonctionner les appareils. Si les caissons sont sains, que les portes ferment et que rien ne fuit, le relooking suffit. Un meuble gonflé par une fuite, un appareil en panne ou une prise qui chauffe se réparent d'abord : « la peinture ne règle pas un problème de support », rappelle La Maison Saint-Gobain, et un défaut connu ne se maquille pas (voir notre article <a href="/journal/home-staging-vices-caches-que-peut-on-rafraichir.html">home staging et vices cachés</a>).</p>
+<p>Notez aussi ce qui restera : pour une cuisine équipée, tout dépend de sa fixation, et mieux vaut l'écrire dans l'avant-contrat (voir <a href="/journal/vente-immobiliere-que-doit-on-laisser-dans-le-logement.html">ce que l'on doit laisser dans le logement vendu</a>).</p>
+
+<h2>Façades et poignées : le changement le plus visible</h2>
+<p>Les caissons de cuisine ont généralement des tailles dites standard, indique La Maison Saint-Gobain dans {{lien:Saint-Gobain relooker sans tout casser|« Cuisine : comment relooker sans tout casser ? »}} : on peut garder la configuration et ne changer que les façades, et avec elles les poignées. Plus léger : repeindre ; pour des meubles en bois, le fabricant conseille de poncer, puis de repeindre les portes ou l'ensemble des meubles.</p>
+<p>Les façades en mélaminé ou en stratifié, très lisses, demandent selon Libéron des produits spécialement formulés pour bien adhérer : sa sous-couche pour surfaces lisses s'applique sur un support sec, propre, poncé et dégraissé, puis, après deux heures de séchage, un léger ponçage au grain moyen précède la peinture.</p>
+<p>Côté poignées, Saint-Gobain suggère le bois pour réchauffer l'ambiance, la porcelaine pour un air rétro, le fer pour un aspect industriel ou l'inox pour une note moderne. Reprenez l'entraxe des anciennes, c'est-à-dire l'écart entre les deux vis, pour ne pas repercer les portes.</p>
+
+<h2>Crédence et murs : peindre, habiller ou protéger</h2>
+<p>Pour la crédence, La Maison Saint-Gobain propose de repeindre le carrelage avec une peinture adaptée ou de poser un carrelage mural adhésif, voire des carreaux de ciment adhésifs, sur la crédence existante. Si vous peignez, la préparation fait tout, détaille son guide {{lien:Saint-Gobain peindre carrelage|« Comment peindre son carrelage »}} (mis à jour le 6 mai 2026) : carrelage dégraissé, rincé et bien sec, joints fissurés refaits, ponçage léger au papier abrasif à grain moyen pour le matifier, puis sous-couche compatible. Comptez 24 heures avant la finition, et deux couches dans la majorité des cas.</p>
+<p>Ses limites : un carrelage fissuré ou décollé ne doit pas être simplement peint, et la peinture reste souvent une solution temporaire, plus durable au mur qu'au sol ou dans une douche. Pour une crédence faite pour durer, notre guide compare <a href="/guides/credence-cuisine-carrelage-verre-inox-ou-stratifie.html">carrelage, verre, inox et stratifié</a>.</p>
+<p>Sur les murs, le guide {{lien:Saint-Gobain peinture ou carrelage cuisine|« Peinture ou carrelage pour les murs de ma cuisine ? »}} conseille une peinture résistante à l'eau, comme l'acrylique, en finition satinée, dont le film résiste à la condensation et à la chaleur, la mate restant plutôt réservée au plafond. Là où la peinture sert de crédence, un fond de hotte en verre ou en inox protège les deux zones les plus exposées : au-dessus des plaques de cuisson et de l'évier. Le fabricant déconseille de peindre les murs d'une cuisine sans fenêtre, où la peinture risque de cloquer. Pour la finition, voir notre guide <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">mate, velours, satinée ou brillante</a>.</p>
+
+<h2>Plan de travail, sol et lumière : les détails qui se voient</h2>
+<p>Un plan de travail se relooke sans être remplacé : peinture spécialement adaptée aux plans de travail, résine ou enduit de type béton ciré, joints repeints sur un plan carrelé, en protégeant la crédence avec du ruban de masquage, liste Saint-Gobain. Un plan en bois massif marqué se ponce et se nourrit (voir notre guide du <a href="/guides/plan-de-travail-cuisine-quel-materiau-choisir.html">plan de travail de cuisine</a>).</p>
+<p>Au sol, des lames vinyles auto-adhésives se collent sur un sol existant bien droit et propre ; un stratifié à clipser, plus épais, peut imposer de déposer l'ancien sol, ce qui sort du simple relooking. Et soignez la lumière au-dessus du plan de travail : une ampoule de la bonne teinte change la photo (voir <a href="/journal/ampoule-led-comment-choisir-lumens-kelvins.html">comment choisir une ampoule LED</a>).</p>
+
+<h2>Peinture : choisir A+ et aérer plusieurs jours avant les visites</h2>
+<p>Depuis le 1er septembre 2013, les produits de construction et de décoration vendus en France, peintures, vernis et colles compris, portent une étiquette d'émissions dans l'air intérieur, de A+ (très faibles émissions) à C (fortes émissions), rappelle le {{lien:Écologie étiquetage COV|ministère de la Transition écologique}}. Santé.fr conseille de choisir autant que possible des produits classés A+, de préférer une peinture acrylique ou minérale, qui ne contient pas ou peu de solvants organiques, et d'ouvrir les fenêtres en grand pendant les travaux et plusieurs jours après. Les femmes enceintes et les personnes sensibles à la qualité de l'air ne participent pas aux travaux.</p>
+<p>La glycéro, elle, contient des COV et sèche en une à deux semaines : Saint-Gobain ne la juge pas la plus adaptée à une rénovation. Dans un immeuble construit avant 1949, ne poncez pas d'anciennes peintures sans avoir lu le constat de risque d'exposition au plomb (voir notre article sur la <a href="/journal/peinture-au-plomb-que-faire-avant-de-repeindre.html">peinture au plomb</a>). Fixez la séance photo une fois les peintures sèches et la pièce aérée.</p>
+
+<h2>Notre méthode avant les photos et les visites</h2>
+<p>Dans l'ordre : réparer, dégraisser, relooker, aérer, puis dégager les plans de travail, car une cuisine désencombrée paraît plus grande (voir <a href="/journal/desencombrer-avant-de-vendre-que-faire-des-meubles.html">désencombrer avant de vendre</a>), avant les <a href="/photos-immobilieres-paris.html">photos de l'annonce</a>. Si vous manquez de temps, c'est précisément le travail de notre <a href="/home-staging-paris.html">home staging à Paris</a>, avec nos artisans pour les petites réparations.</p>
+<p>Votre cuisine a besoin d'un coup de neuf avant la mise en vente ? <a href="/contact.html">Demandez un devis</a> : nous venons la voir, nous vous disons ce qui mérite d'être fait et ce qui peut rester en l'état, puis nous vous remettons une proposition détaillée, poste par poste.</p>""",
+        "faq": [
+            ("Faut-il changer une cuisine ancienne avant de vendre ?",
+             "<p>Pas forcément. Si les caissons sont sains et que tout fonctionne, changer ou repeindre les façades, remplacer les poignées et rafraîchir la crédence suffit souvent : La Maison Saint-Gobain rappelle que les caissons ont généralement des tailles standard, ce qui permet de garder la configuration de la cuisine. Réparez en revanche ce qui est abîmé, sans le masquer.</p>"),
+            ("Peut-on peindre des meubles de cuisine en mélaminé ?",
+             "<p>Oui, avec une sous-couche prévue pour les surfaces lisses. Libéron indique que le mélaminé et le stratifié demandent des produits spécialement formulés pour bien adhérer : sa sous-couche s'applique sur un support sec, propre, poncé et dégraissé, puis, après deux heures de séchage, un léger ponçage au grain moyen précède la peinture. Suivez toujours la fiche du produit choisi.</p>"),
+            ("La peinture pour carrelage tient-elle dans le temps ?",
+             "<p>Elle tient mieux au mur qu'au sol ou dans une douche, selon La Maison Saint-Gobain, qui la présente souvent comme une solution temporaire. La préparation est décisive : carrelage propre, dégraissé et légèrement poncé, joints abîmés refaits, sous-couche compatible. Un carrelage fissuré ou décollé se répare ou se remplace, il ne se peint pas.</p>"),
+            ("Combien de temps aérer après avoir repeint la cuisine ?",
+             "<p>Santé.fr conseille d'ouvrir les fenêtres en grand pendant les travaux et plusieurs jours après, et de choisir autant que possible des produits classés A+. Une peinture acrylique dégage peu d'odeur et sèche rapidement, selon Saint-Gobain, alors qu'une glycéro demande une à deux semaines de séchage. Prévoyez donc les peintures plusieurs jours avant les photos et les premières visites.</p>"),
+        ],
+        "sources": [
+            ("La Maison Saint-Gobain — Comment relooker sa cuisine ? (mis à jour le 30 octobre 2026)", "https://www.lamaisonsaintgobain.fr/cuisines/conseils/decorer-sa-cuisine/comment-relooker-sa-cuisine"),
+            ("La Maison Saint-Gobain — Cuisine : comment relooker sans tout casser ? (30 juin 2022)", "https://www.lamaisonsaintgobain.fr/blog/la-vie-est-belle/cuisine-comment-relooker-sans-tout-casser"),
+            ("La Maison Saint-Gobain — Peinture ou carrelage pour les murs de ma cuisine ? (mis à jour le 5 mai 2025)", "https://www.lamaisonsaintgobain.fr/cuisines/conseils/decorer-sa-cuisine/peinture-ou-carrelage-pour-les-murs-de-ma-cuisine"),
+            ("La Maison Saint-Gobain — Comment peindre son carrelage de salle de bain : étapes, peinture et budget (mis à jour le 6 mai 2026)", "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/peindre-son-carrelage-de-salle-de-bain-bonne-ou-mauvaise-idee"),
+            ("Libéron — La Sous-Couche Surfaces Lisses, fiche produit (consultée le 27 décembre 2026)", "https://www.liberon.fr/products/la-sous-couche-surfaces-lisses"),
+            ("Ministère de la Transition écologique — Étiquetage des produits de construction (mis à jour le 28 septembre 2020)", "https://www.ecologie.gouv.fr/politiques-publiques/etiquetage-produits-construction"),
+            ("Santé.fr — Comment réduire l'exposition aux polluants pendant les travaux ? (publié le 24 juillet 2025)", "https://www.sante.fr/comment-reduire-lexposition-aux-polluants-pendant-les-travaux"),
+        ],
+    },
+    {
         "slug": "vendre-appartement-loue-conge-pour-vente",
         "title": "Vendre un appartement loué : faut-il donner congé ?",
         "h1": "Vendre un appartement loué : donner congé au locataire ou vendre occupé ?",
