@@ -14,6 +14,67 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "moisissures-sur-un-mur-que-faire-avant-de-repeindre",
+        "title": "Moisissures sur un mur : que faire avant de repeindre ?",
+        "h1": "Moisissures sur un mur : que faire avant de repeindre ?",
+        "description": "Moisissures sur un mur : trouver la cause, nettoyer au détergent sans javel ni grattage à sec, laisser sécher, puis repeindre sur une sous-couche.",
+        "date": "2026-12-28",
+        "category": "Décoration",
+        "read": 5,
+        "guide": "vmc-simple-flux-hygroreglable-ou-double-flux",
+        "image": "/img/og/moisissures-sur-un-mur-que-faire-avant-de-repeindre.jpg",
+        "answer": """<p>Surtout pas par-dessus : Santé.fr déconseille de camoufler les moisissures sous une peinture ou un nouveau revêtement, et elles réapparaissent tant que leur cause n'est pas réglée. Cherchez d'abord d'où vient l'humidité, puis nettoyez au détergent à base de savon, rincez et séchez, sans grattage à sec ni aspirateur et, selon l'ARS Île-de-France, sans eau de Javel. Une fois le mur sain et sec, une sous-couche puis une peinture adaptée à la pièce terminent le travail.</p>""",
+        "body": """<p>Taches noires dans l'angle d'une chambre, auréoles verdâtres au plafond de la salle de bains, peinture qui cloque derrière une armoire : en hiver, les <strong>moisissures sur un mur</strong> donnent vite envie de sortir le rouleau. C'est trop tôt tant que la cause est là. Voici la méthode, de la cause à la dernière couche. Nos sources, consultées le 28 décembre 2026 : Santé.fr, l'ARS Île-de-France, l'ARS Auvergne-Rhône-Alpes, deux guides de La Maison Saint-Gobain et Service-Public.</p>
+
+<h2>Pourquoi ne pas peindre directement sur les moisissures</h2>
+<p>Les moisissures sont des champignons microscopiques qui se développent quand l'humidité est trop élevée dans un espace clos. Le guide {{lien:Santé.fr limiter humidité|« Comment limiter l'humidité dans son logement ? »}} de Santé.fr (publié le 24 juillet 2025, recommandations validées par le Haut Conseil de la santé publique et Santé publique France) est net : il est déconseillé de les camoufler par de la peinture ou par la pose de nouveaux revêtements. Les respirer peut provoquer des réactions allergiques et des irritations, surtout chez les personnes sensibles.</p>
+<p>Le mur en souffre aussi : l'humidité fait s'écailler la peinture et peut rendre les murs friables, rappelle La Maison Saint-Gobain dans {{lien:Saint-Gobain humidité chambre|« Humidité dans une chambre : causes et solutions »}} (mis à jour le 25 avril 2025). Sans traitement de la cause, les moisissures réapparaissent.</p>
+
+<h2>D'abord, trouver d'où vient l'humidité</h2>
+<p>Inutile en général de faire analyser l'air : quand les moisissures se voient ou que ça sent le moisi, l'{{lien:ARS ARA moisissures|ARS Auvergne-Rhône-Alpes}} conseille plutôt d'inspecter le logement pour en trouver la cause. Elle cite les dégâts des eaux, les infiltrations, les remontées d'humidité par le sol, les « ponts thermiques », et l'association d'une mauvaise aération avec des activités qui produisent beaucoup de vapeur : cuisine, linge séché à l'intérieur, douche ou bain. Santé.fr ajoute que les pièces humides mal ventilées, les plafonds et les bas de murs mal isolés ou mal étanchéifiés sont les plus exposés.</p>
+<p>Un hygromètre aide à y voir clair : le taux d'humidité idéal se situe entre 40 % et 60 %, dans une pièce chauffée entre 18 et 22 °C, selon Santé.fr ; au-delà de 60 %, l'humidité d'une chambre est généralement excessive, selon Saint-Gobain. Taches brunes ou jaunes et papier peint qui se décolle sont d'autres signes.</p>
+<p>Une fuite ou une infiltration se répare avant tout. En copropriété, si l'eau vient d'un voisin ou des parties communes, voir notre article <a href="/journal/degat-des-eaux-copropriete-qui-paie.html">dégât des eaux en copropriété : qui paie quoi ?</a>. En location, le logement doit être décent : selon {{lien:Service-Public logement décent|Service-Public}}, il permet une aération suffisante, ses ouvertures et sa ventilation assurent l'évacuation de l'humidité, et il est protégé contre les infiltrations et les remontées d'eau.</p>
+
+<h2>Nettoyer les moisissures sans les disperser</h2>
+<p>Si vous ne souffrez pas de pathologie respiratoire, vous pouvez nettoyer vous-même, avec un masque et des gants en caoutchouc, indique Santé.fr ; sinon, faites intervenir un professionnel. Évitez tout ce qui met des particules en suspension, comme le grattage à sec ou l'aspirateur. La méthode de l'ARS Auvergne-Rhône-Alpes (page du 6 août 2026), en résumé :</p>
+<ul>
+<li>dégager la pièce, ou couvrir les meubles d'un plastique ; seule la personne qui nettoie reste dans la pièce, fenêtres grandes ouvertes ;</li>
+<li>porter des gants ménagers et, si possible, des lunettes de protection et un masque ;</li>
+<li>nettoyer avec des lingettes microfibres humidifiées d'un détergent ménager à base de savon, de la zone la plus propre vers la plus sale, sans retremper une lingette sale dans le produit propre ;</li>
+<li>rincer à l'eau avec un linge propre, sécher, puis jeter les éléments jetables dans un sac poubelle.</li>
+</ul>
+<p>L'eau de Javel n'est pas nécessaire : l'{{lien:ARS IDF gestes logement|ARS Île-de-France}} recommande d'éliminer les moisissures dès leur apparition, sans eau de Javel, et l'ARS Auvergne-Rhône-Alpes juge la désinfection rarement nécessaire après le nettoyage. Surface atteinte importante, ou moisissures dues à des eaux usées : faites appel à un professionnel.</p>
+
+<h2>Laisser sécher, puis préparer le mur</h2>
+<p>On ne repeint qu'un mur sain et sec. Le guide {{lien:Saint-Gobain peinture salle de bain|« Quelle peinture utiliser pour la salle de bain ? »}} de La Maison Saint-Gobain (mis à jour le 30 avril 2024) le rappelle : avant de peindre, le mur doit être lisse, propre, sec et sans traces de gras ; une ancienne peinture cloquée ou écaillée se ponce et se dépoussière, les fissures se rebouchent. Dans un immeuble construit avant 1949, ne poncez pas d'anciennes peintures sans avoir lu le constat de risque d'exposition au plomb (voir <a href="/journal/peinture-au-plomb-que-faire-avant-de-repeindre.html">peinture au plomb : que faire avant de repeindre ?</a>).</p>
+<p>Le même guide juge la sous-couche indispensable, de préférence en deux couches, puis conseille d'attendre 48 heures avant de passer deux ou trois couches de peinture, selon le produit choisi.</p>
+
+<h2>Quelle peinture, et comment éviter le retour des taches</h2>
+<p>Dans une salle de bains, Saint-Gobain recommande une peinture conçue pour les pièces humides, en finition satinée ou brillante, lessivable ; la mate y résiste mal à la chaleur et à la condensation. Ces peintures « spécial pièces humides » ne s'appliquent pas là où l'eau coule directement, comme dans la douche (voir aussi notre guide des <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">finitions de peinture</a>). Quant à la peinture anti-humidité, Saint-Gobain la cite en dernière étape, après la recherche de la source, la réparation des fuites et le traitement de l'isolation et de la ventilation : elle ne remplace pas la réparation.</p>
+<p>Ensuite, tout se joue au quotidien. Santé.fr conseille d'ouvrir en grand la fenêtre au moins 10 minutes, deux fois par jour, d'aérer pendant la cuisson et après la toilette, de sécher le linge dehors ou fenêtre ouverte, et de nettoyer régulièrement la ventilation. L'ARS Auvergne-Rhône-Alpes recommande aussi de chauffer le logement pour limiter les zones froides, de ne boucher ni les entrées d'air ni les bouches d'extraction, et de laisser 3 cm entre un meuble et un mur donnant sur l'extérieur. Si le logement manque de ventilation, notre guide compare la <a href="/guides/vmc-simple-flux-hygroreglable-ou-double-flux.html">VMC simple flux, hygroréglable ou double flux</a>.</p>
+<p>Si un occupant souffre d'asthme ou d'allergies, parlez-en à son médecin : en Île-de-France, des {{lien:ARS IDF conseillers environnement intérieur|conseillers en environnement intérieur}} interviennent gratuitement sur prescription médicale pour repérer ce qui, dans le logement, peut entretenir les symptômes (ARS Île-de-France, 3 décembre 2026).</p>
+<p>Des taches qui reviennent malgré le nettoyage, un plâtre qui s'effrite, une salle de bains sans ventilation ? <a href="/contact.html">Demandez un devis</a> : nous venons voir le mur et la pièce, nous vous disons ce qui relève d'une réparation et ce qui peut simplement être repris, puis nous vous remettons une proposition détaillée, poste par poste (voir notre <a href="/renovation-appartement-paris.html">rénovation d'appartement à Paris</a>).</p>""",
+        "faq": [
+            ("Peut-on peindre directement sur de la moisissure ?",
+             "<p>Non. Santé.fr déconseille de camoufler les moisissures par de la peinture ou par la pose de nouveaux revêtements. Réglez d'abord la cause, nettoyez la surface au détergent à base de savon, rincez et laissez sécher, puis repeignez sur un mur propre et sec, après une sous-couche.</p>"),
+            ("Faut-il utiliser de l'eau de Javel contre les moisissures ?",
+             "<p>Ce n'est pas nécessaire. L'ARS Île-de-France recommande d'éliminer les moisissures sans eau de Javel, et l'ARS Auvergne-Rhône-Alpes juge la désinfection rarement nécessaire après un nettoyage au détergent. Si vous désinfectez malgré tout, cette dernière rappelle que l'eau de Javel se dilue dans de l'eau froide, ne se mélange jamais avec autre chose que de l'eau, et qu'il faut arrêter le nettoyage en cas de symptômes respiratoires.</p>"),
+            ("Quel taux d'humidité viser dans un logement ?",
+             "<p>Entre 40 % et 60 %, dans une pièce chauffée entre 18 et 22 °C, selon Santé.fr. Un hygromètre permet de le mesurer facilement ; au-delà de 60 %, La Maison Saint-Gobain considère que l'humidité d'une chambre est généralement excessive.</p>"),
+            ("Une peinture anti-humidité suffit-elle ?",
+             "<p>Non, pas tant que la cause persiste. La Maison Saint-Gobain la cite en dernière étape, après avoir identifié la source de l'humidité, réparé les fuites et infiltrations, puis traité l'isolation et la ventilation. La peinture vient toujours sur un mur sain et sec.</p>"),
+        ],
+        "sources": [
+            ("Santé.fr — Comment limiter l'humidité dans son logement ? (RecoSanté, publié le 24 juillet 2025)", "https://www.sante.fr/comment-limiter-lhumidite-dans-son-logement"),
+            ("ARS Auvergne-Rhône-Alpes — Moisissures dans le logement : comment agir ? (6 août 2026)", "https://www.auvergne-rhone-alpes.ars.sante.fr/moisissures-dans-le-logement-comment-agir"),
+            ("ARS Île-de-France — Habitat indigne : quels sont les risques pour la santé et les solutions pour mieux agir ? (8 juillet 2026)", "https://www.iledefrance.ars.sante.fr/habitat-indigne-quels-sont-les-risques-pour-la-sante-et-les-solutions-pour-mieux-agir"),
+            ("ARS Île-de-France — Logement et impact sur la santé : le dispositif Conseil en environnement intérieur (3 décembre 2026)", "https://www.iledefrance.ars.sante.fr/logement-et-impact-sur-la-sante-le-dispositif-conseil-en-environnement-interieur-en-ile-de-france"),
+            ("La Maison Saint-Gobain — Humidité dans une chambre : causes et solutions (mis à jour le 25 avril 2025)", "https://www.lamaisonsaintgobain.fr/chambres/conseils/amenagement-de-la-chambre-coucher/humidite-dans-une-chambre-causes-et-solutions"),
+            ("La Maison Saint-Gobain — Quelle peinture utiliser pour la salle de bain ? (mis à jour le 30 avril 2024)", "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/quelle-peinture-utiliser-pour-la-salle-de-bain"),
+            ("Service-Public — Logement à louer décent (vérifié le 21 mars 2025)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2042"),
+        ],
+    },
+    {
         "slug": "faut-il-refaire-la-cuisine-avant-de-vendre",
         "title": "Faut-il refaire la cuisine avant de vendre ?",
         "h1": "Faut-il refaire la cuisine avant de vendre ? Relooker sans tout changer",

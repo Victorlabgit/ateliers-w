@@ -223,6 +223,12 @@ LINKS = {
     "Santé.fr polluants travaux": {"url": "https://www.sante.fr/comment-reduire-lexposition-aux-polluants-pendant-les-travaux", "aff": False},
     "ADEME guide isoler du bruit": {"url": "https://librairie.ademe.fr/ged/1955/guide-pratique-isoler-son-logement-du-bruit.pdf", "aff": False},
     "Saint-Gobain isolation phonique": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/tout-savoir-sur-l-isolation-du-logement/isolation-phonique-du-logement", "aff": False},
+    "Santé.fr limiter humidité": {"url": "https://www.sante.fr/comment-limiter-lhumidite-dans-son-logement", "aff": False},
+    "ARS ARA moisissures": {"url": "https://www.auvergne-rhone-alpes.ars.sante.fr/moisissures-dans-le-logement-comment-agir", "aff": False},
+    "ARS IDF gestes logement": {"url": "https://www.iledefrance.ars.sante.fr/habitat-indigne-quels-sont-les-risques-pour-la-sante-et-les-solutions-pour-mieux-agir", "aff": False},
+    "ARS IDF conseillers environnement intérieur": {"url": "https://www.iledefrance.ars.sante.fr/logement-et-impact-sur-la-sante-le-dispositif-conseil-en-environnement-interieur-en-ile-de-france", "aff": False},
+    "Saint-Gobain humidité chambre": {"url": "https://www.lamaisonsaintgobain.fr/chambres/conseils/amenagement-de-la-chambre-coucher/humidite-dans-une-chambre-causes-et-solutions", "aff": False},
+    "Saint-Gobain peinture salle de bain": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/quelle-peinture-utiliser-pour-la-salle-de-bain", "aff": False},
 }
 
 TODAY = date.today().isoformat()
