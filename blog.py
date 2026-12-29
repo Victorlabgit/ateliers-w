@@ -14,6 +14,72 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "dpe-collectif-copropriete-est-il-obligatoire",
+        "title": "DPE collectif en copropriété : est-il obligatoire ?",
+        "h1": "DPE collectif en copropriété : est-il obligatoire, et que change-t-il ?",
+        "description": "DPE collectif en copropriété : obligatoire pour les immeubles d'avant 2013, voté en assemblée générale, valable 10 ans. Ce qu'il change pour votre logement.",
+        "date": "2026-12-29",
+        "category": "Copropriété",
+        "read": 6,
+        "guide": "isolation-murs-par-l-interieur-quelle-technique",
+        "image": "/img/og/dpe-collectif-copropriete-est-il-obligatoire.jpg",
+        "answer": """<p>Oui, dans l'Hexagone : depuis le 1er janvier 2026, toute copropriété dont le permis de construire a été déposé avant le 1er janvier 2013 doit disposer d'un DPE collectif, quel que soit son nombre de lots. Le syndic inscrit sa réalisation et le choix du diagnostiqueur à l'ordre du jour de l'assemblée générale, qui vote à la majorité simple ; le diagnostic vaut 10 ans. Il ne remplace pas le DPE de votre appartement, toujours exigé pour vendre ou louer.</p>""",
+        "body": """<p>Votre syndic a inscrit un <strong>DPE collectif</strong> à l'ordre du jour de la prochaine assemblée générale, ou vous vous demandez si votre immeuble en a besoin avant de vendre ou de rénover ? Depuis le 1er janvier 2026, l'obligation touche aussi les plus petites copropriétés. Voici qui est concerné, comment le diagnostic est voté et ce qu'il change pour votre appartement. Nos sources, consultées le 29 décembre 2026 : trois fiches de Service-Public et une page de l'ANIL.</p>
+
+<h2>Ce qu'est le DPE collectif, et ce qu'il n'est pas</h2>
+<p>Le DPE collectif évalue la performance énergétique d'un immeuble entier, explique la fiche {{lien:Service-Public DPE collectif|« Diagnostic de performance énergétique collectif »}} de Service-Public (vérifiée le 1er janvier 2026). Le rapport comporte :</p>
+<ul>
+<li>une description de l'état énergétique du bâtiment ;</li>
+<li>la quantité d'énergie consommée ou estimée et les émissions de gaz à effet de serre de l'immeuble ;</li>
+<li>une étiquette énergie et une étiquette climat, de A à G ;</li>
+<li>une évaluation de l'aération et de la ventilation ;</li>
+<li>des recommandations de travaux, avec une estimation de leur coût.</li>
+</ul>
+<p>Deux confusions à éviter, selon Service-Public : ce n'est ni le DPE individuel, propre à un logement, ni un audit énergétique global, plus complet, qui met l'accent sur l'aspect financier des travaux et les hiérarchise.</p>
+
+<h2>Quelles copropriétés doivent l'avoir, et depuis quand</h2>
+<p>Tout bâtiment d'habitation collective dont le permis de construire a été déposé avant le 1er janvier 2013 doit disposer d'un DPE collectif. L'obligation est arrivée par étapes :</p>
+<ul>
+<li>depuis le 1er janvier 2024, les immeubles en monopropriété et les copropriétés de plus de 200 lots ;</li>
+<li>depuis le 1er janvier 2025, les copropriétés de 50 à 200 lots ;</li>
+<li>depuis le 1er janvier 2026, les copropriétés d'au plus 50 lots.</li>
+</ul>
+<p>Dans l'Hexagone, toutes les copropriétés dont le permis date d'avant 2013 sont donc désormais concernées, quelle que soit leur taille ; en Guadeloupe, en Martinique, en Guyane, à La Réunion et à Mayotte, l'obligation commence le 1er janvier 2028. Le DPE collectif existait déjà pour les immeubles à chauffage ou eau chaude collectifs, rappelle l'{{lien:ANIL diagnostics immeuble|ANIL}} (page à jour au 4 novembre 2025).</p>
+
+<h2>Comment il est voté et réalisé</h2>
+<p>Le syndic inscrit à l'ordre du jour de l'assemblée générale la décision de réaliser le DPE collectif et le choix du prestataire ; la résolution se vote à la majorité des voix exprimées des copropriétaires présents et représentés (majorité simple de l'article 24). L'ANIL précise que le syndic doit faire voter le choix d'un prestataire, après une mise en concurrence, et pas seulement le principe du diagnostic.</p>
+<p>Le diagnostiqueur doit être certifié, assuré et indépendant : aucun lien avec le syndic ni avec une entreprise susceptible de réaliser des travaux sur les ouvrages qu'il examine. Son certificat se vérifie dans l'{{lien:Annuaire diagnostiqueurs|annuaire officiel des diagnostiqueurs certifiés}}. Le syndic lui remet la description des équipements collectifs et les documents utiles, notamment les travaux d'isolation déjà réalisés et leurs factures. Le diagnostiqueur visite tous les logements, ou un échantillon, puis transmet son rapport au syndic et à l'Ademe.</p>
+
+<h2>Après le diagnostic : plan de travaux ou plan pluriannuel</h2>
+<p>Le DPE collectif est présenté à l'assemblée générale suivante. Le syndic doit alors interroger les copropriétaires sur un plan de travaux d'économies d'énergie ou un contrat de performance énergétique, sauf si un projet de plan pluriannuel de travaux prévoyant des économies d'énergie est déjà à l'ordre du jour.</p>
+<p>Selon la fiche {{lien:Service-Public plan pluriannuel|« Plan pluriannuel de travaux »}} de Service-Public (vérifiée le 8 juin 2026), ce projet de plan s'établit à partir d'une analyse du bâti et des équipements de l'immeuble et du DPE. Depuis le 1er janvier 2025, il est en principe obligatoire pour les immeubles d'habitation dont la réception remonte à plus de 15 ans, quel que soit le nombre de lots. Une fois adopté, le plan sert aussi à calculer la cotisation minimale au <a href="/journal/fonds-de-travaux-copropriete-comment-ca-marche.html">fonds de travaux de la copropriété</a>.</p>
+
+<h2>Validité, consultation, coût et sanctions</h2>
+<p>Le DPE collectif vaut 10 ans, sauf si un diagnostic réalisé après le 1er juillet 2021 classe le bâtiment en A, B ou C ; ceux réalisés entre le 1er janvier 2013 et le 30 juin 2021 ont cessé d'être valables au plus tard le 31 décembre 2024. Le syndic le tient à la disposition des copropriétaires, et il est annexé au carnet d'entretien de l'immeuble.</p>
+<p>Côté budget, Service-Public cite une fourchette de l'Ademe, de 1 000 à 5 000 €, qui dépend notamment de la taille de la copropriété, de sa localisation et de son chauffage ; aucune aide financière ne couvre ce diagnostic obligatoire. La loi ne prévoit pas de sanction s'il n'est pas fait, dès lors que la question a bien été inscrite à l'ordre du jour et discutée. Mais si un copropriétaire ne peut plus louer ou vendre à cause d'un mauvais classement dû aux parties communes ou aux équipements collectifs, la responsabilité du syndicat des copropriétaires peut être engagée. L'ANIL ajoute que l'absence de diagnostic fait courir un risque de non-éligibilité à certaines aides.</p>
+
+<h2>Ce que ça change pour votre appartement</h2>
+<p>Pour vendre ou louer, il faut toujours le DPE du logement lui-même, rappelle la fiche {{lien:Service-Public DPE|« Diagnostic de performance énergétique »}} de Service-Public (vérifiée le 1er janvier 2026) : il fait partie des <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires pour vendre un appartement</a>. Son étiquette compte : depuis le 1er janvier 2025, un logement classé G ne peut plus être loué, puis viendront les logements classés F en 2028 et E en 2034 (voir <a href="/journal/logement-classe-g-peut-on-encore-le-louer.html">logement classé G : peut-on encore le louer ?</a>).</p>
+<p>Le DPE collectif aide à faire le tri entre ce qui se vote et ce qui se décide chez vous. Ce qui tient aux parties communes et aux équipements collectifs, souvent la façade, la toiture ou un chauffage collectif, passe par l'assemblée générale. L'isolation des murs par l'intérieur se fait logement par logement, en vérifiant le règlement de copropriété (voir notre guide de l'<a href="/guides/isolation-murs-par-l-interieur-quelle-technique.html">isolation des murs par l'intérieur</a>) ; le remplacement des fenêtres, qui touche à l'aspect extérieur, demande en général l'accord de l'assemblée (voir <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a>).</p>
+<p>Vous avez reçu le DPE collectif de votre immeuble et vous voulez savoir ce que vous pouvez améliorer chez vous ? <a href="/contact.html">Demandez un devis</a> : nous venons voir le logement, nous distinguons ce qui dépend de vous de ce qui relève de la copropriété, puis nous vous remettons une proposition détaillée, poste par poste (voir notre <a href="/renovation-appartement-paris.html">rénovation d'appartement à Paris</a>).</p>""",
+        "faq": [
+            ("Le DPE collectif est-il obligatoire pour une petite copropriété ?",
+             "<p>Oui. Depuis le 1er janvier 2026, il concerne aussi les copropriétés d'au plus 50 lots dont le permis de construire a été déposé avant le 1er janvier 2013 (à partir du 1er janvier 2028 en Guadeloupe, en Martinique, en Guyane, à La Réunion et à Mayotte). Les copropriétés plus grandes y sont soumises depuis 2024 ou 2025, selon leur nombre de lots.</p>"),
+            ("Le DPE collectif remplace-t-il le DPE de mon appartement ?",
+             "<p>Non. Service-Public précise qu'il ne doit pas être confondu avec le DPE individuel, propre à un logement. Pour vendre ou louer votre appartement, vous devez fournir le DPE du logement, établi par un diagnostiqueur certifié ; ceux réalisés depuis le 1er juillet 2021 sont valables 10 ans.</p>"),
+            ("Combien de temps un DPE collectif est-il valable ?",
+             "<p>10 ans. Il doit être renouvelé ou mis à jour à cette échéance, sauf si un diagnostic réalisé après le 1er juillet 2021 a classé le bâtiment en A, B ou C.</p>"),
+            ("Que risque une copropriété qui ne fait pas son DPE collectif ?",
+             "<p>La loi ne prévoit pas de sanction dès lors que la question a été inscrite à l'ordre du jour et discutée en assemblée générale. Mais si un mauvais classement dû aux parties communes ou aux équipements collectifs empêche un copropriétaire de louer ou de vendre, la responsabilité du syndicat des copropriétaires peut être engagée, selon Service-Public.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Diagnostic de performance énergétique collectif (DPE collectif) (vérifié le 1er janvier 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F37504"),
+            ("ANIL — Les diagnostics de l'immeuble (DPE collectif, DTG, PPPT) sont-ils obligatoires ? (à jour au 4 novembre 2025)", "https://anil.org/parole-expert-logement/diagnostics-immeuble-dpe-collectif-dtg-pppt-obligatoires"),
+            ("Service-Public — Plan pluriannuel de travaux (PPT) mis en place dans les copropriétés (vérifié le 8 juin 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F36760"),
+            ("Service-Public — Diagnostic immobilier : diagnostic de performance énergétique (DPE) (vérifié le 1er janvier 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F16096"),
+        ],
+    },
+    {
         "slug": "moisissures-sur-un-mur-que-faire-avant-de-repeindre",
         "title": "Moisissures sur un mur : que faire avant de repeindre ?",
         "h1": "Moisissures sur un mur : que faire avant de repeindre ?",

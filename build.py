@@ -229,6 +229,8 @@ LINKS = {
     "ARS IDF conseillers environnement intérieur": {"url": "https://www.iledefrance.ars.sante.fr/logement-et-impact-sur-la-sante-le-dispositif-conseil-en-environnement-interieur-en-ile-de-france", "aff": False},
     "Saint-Gobain humidité chambre": {"url": "https://www.lamaisonsaintgobain.fr/chambres/conseils/amenagement-de-la-chambre-coucher/humidite-dans-une-chambre-causes-et-solutions", "aff": False},
     "Saint-Gobain peinture salle de bain": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/quelle-peinture-utiliser-pour-la-salle-de-bain", "aff": False},
+    "Service-Public DPE collectif": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F37504", "aff": False},
+    "ANIL diagnostics immeuble": {"url": "https://anil.org/parole-expert-logement/diagnostics-immeuble-dpe-collectif-dtg-pppt-obligatoires", "aff": False},
 }
 
 TODAY = date.today().isoformat()
