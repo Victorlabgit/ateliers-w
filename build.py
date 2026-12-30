@@ -231,6 +231,11 @@ LINKS = {
     "Saint-Gobain peinture salle de bain": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/quelle-peinture-utiliser-pour-la-salle-de-bain", "aff": False},
     "Service-Public DPE collectif": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F37504", "aff": False},
     "ANIL diagnostics immeuble": {"url": "https://anil.org/parole-expert-logement/diagnostics-immeuble-dpe-collectif-dtg-pppt-obligatoires", "aff": False},
+    "Santé.fr eau et plomb": {"url": "https://www.sante.fr/eau-et-plomb", "aff": False},
+    "Santé.fr prévention plomb": {"url": "https://www.sante.fr/recommandations-pour-la-prevention-de-lexposition-au-plomb", "aff": False},
+    "Santé.fr sources plomb": {"url": "https://www.sante.fr/sources-dexposition-au-plomb", "aff": False},
+    "Paris plomb": {"url": "https://www.paris.fr/pages/comment-paris-lutte-contre-l-exposition-au-plomb-22152", "aff": False},
+    "Ineris arrêté eau potable 2022": {"url": "https://aida.ineris.fr/reglementation/arrete-301222-modifiant-larrete-11-janvier-2007-relatif-limites-references-qualite", "aff": False},
 }
 
 TODAY = date.today().isoformat()

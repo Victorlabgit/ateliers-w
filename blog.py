@@ -14,6 +14,77 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "canalisations-en-plomb-faut-il-les-remplacer",
+        "title": "Canalisations en plomb : faut-il les remplacer ?",
+        "h1": "Canalisations en plomb : faut-il les remplacer dans un appartement ancien ?",
+        "description": "Canalisations en plomb : ce que dit la loi, comment les repérer, qui paie en copropriété ou en location, et les bons gestes en attendant de les remplacer.",
+        "date": "2026-12-30",
+        "category": "Rénovation",
+        "read": 6,
+        "guide": "douche-italienne-ou-receveur-extra-plat",
+        "image": "/img/og/canalisations-en-plomb-faut-il-les-remplacer.jpg",
+        "answer": """<p>Pas en règle générale : selon le ministère chargé de la santé, la réglementation n'impose pas le remplacement systématique des <strong>canalisations en plomb</strong> à l'intérieur des bâtiments, mais l'eau doit respecter la limite de 10 microgrammes de plomb par litre, et seul le remplacement garantit durablement une eau sans plomb. Faites-les repérer par un professionnel ; en copropriété, les colonnes communes relèvent de l'assemblée générale, et le ministère recommande de tout remplacer en même temps. En attendant, laissez couler l'eau qui a stagné avant de la boire, et n'utilisez pas l'eau chaude du robinet pour boire ou cuisiner.</p>""",
+        "body": """<p>Vous refaites une cuisine ou une salle de bains dans un immeuble ancien, ou vous visitez un appartement à acheter : faut-il remplacer les <strong>canalisations en plomb</strong> ? Le plomb a longtemps servi pour les petites canalisations d'eau potable ; un rapport public de 2013, cité par le ministère chargé de la santé, estimait à environ 7,5 millions le nombre de logements qui en avaient encore à l'intérieur. Nos sources, consultées le 30 décembre 2026 : trois pages du ministère publiées sur Santé.fr, l'ARS Île-de-France, Service-Public et la Ville de Paris.</p>
+
+<h2>Pourquoi le plomb dans l'eau pose question</h2>
+<p>En sortie d'usine, l'eau ne contient généralement pas de plomb : elle s'en charge au contact des canalisations en plomb, d'autant plus qu'elle y stagne longtemps, qu'elle est acide ou peu minéralisée, ou qu'elle est chaude, explique la page {{lien:Santé.fr sources plomb|« Sources d'exposition au plomb »}} du ministère (publiée sur Santé.fr le 25 février 2025).</p>
+<p>Depuis le 25 décembre 2013, la limite de qualité est de 10 microgrammes de plomb par litre, rappelle la page {{lien:Santé.fr eau et plomb|« Eau et plomb »}} (publiée le 8 octobre 2026) ; un arrêté du 30 décembre 2022, dont l'{{lien:Ineris arrêté eau potable 2022|Ineris}} reprend le texte, vise moins de 5 microgrammes au robinet d'ici au 1er janvier 2036. Les plus vulnérables sont les jeunes enfants et les femmes enceintes. L'{{lien:ARS IDF saturnisme|ARS Île-de-France}} (page du 11 décembre 2025) précise toutefois que la région est peu concernée par l'eau contaminée par d'anciennes canalisations, du fait d'une faible érosion des canalisations en plomb. À Paris, la {{lien:Paris plomb|Ville}} indique qu'une campagne menée dans les années 1990 a supprimé toutes les canalisations en plomb du réseau public d'eau (page mise à jour le 14 septembre 2026) : reste le réseau intérieur des immeubles.</p>
+
+<h2>Comment savoir si votre logement en a</h2>
+<p>Selon le ministère, le plomb a cessé d'être employé dans les réseaux intérieurs des habitations dans les années 1950, et sa page {{lien:Santé.fr prévention plomb|« Recommandations pour la prévention de l'exposition au plomb »}} (publiée le 8 août 2024) juge la probabilité faible pour un logement construit après 1955 ; un décret du 5 avril 1995 a interdit d'en poser. Pour un immeuble plus ancien :</p>
+<ul>
+<li><strong>le branchement public</strong>, entre la canalisation de la rue et le compteur : renseignez-vous auprès de la mairie ou du distributeur d'eau ;</li>
+<li><strong>le réseau intérieur</strong> : faites appel à un professionnel (plombier, bureau de contrôle) qui suit la norme NF P41-021 de repérage du plomb dans les réseaux d'eau potable ; en copropriété, la démarche doit être collective, le réseau mêlant canalisations communes et privatives ;</li>
+<li><strong>les analyses d'eau</strong> : la teneur en plomb varie d'un moment à l'autre, selon votre usage de l'eau et celui des voisins ; le ministère préfère donc un repérage à de multiples analyses, et conseille pour celles-ci un laboratoire agréé ou accrédité par le Cofrac.</li>
+</ul>
+<p>Le constat de risque d'exposition au plomb (CREP), qui porte sur les peintures et autres revêtements, n'impose pas de repérer les canalisations (voir <a href="/journal/peinture-au-plomb-que-faire-avant-de-repeindre.html">peinture au plomb : que faire avant de repeindre ?</a>).</p>
+
+<h2>Faut-il les remplacer ? Ce que dit la réglementation</h2>
+<p>La réglementation n'impose pas le remplacement systématique des canalisations en plomb des réseaux intérieurs, mais elle impose le respect des limites de qualité, indique le ministère. Le distributeur répond de l'eau jusqu'au point de livraison ; au-delà, le propriétaire est responsable des dégradations liées à la nature ou à l'état de ses canalisations. Le ministère juge ces travaux souhaitables dans la durée, car c'est la seule solution qui garantit en permanence l'absence de plomb au robinet. Deux techniques :</p>
+<ul>
+<li><strong>le remplacement</strong>, par des matériaux aptes au contact de l'eau potable comme le cuivre, le PVC ou le polyéthylène (une attestation de conformité sanitaire le prouve pour les matériaux organiques) ;</li>
+<li><strong>le chemisage</strong>, un revêtement protecteur, en résine par exemple, appliqué à l'intérieur des tuyaux, quand la configuration et le diamètre du réseau le permettent.</li>
+</ul>
+<p>Le moment le plus simple est souvent la rénovation d'une cuisine ou d'une salle de bains, quand murs et sols sont ouverts (voir notre guide <a href="/guides/douche-italienne-ou-receveur-extra-plat.html">douche à l'italienne ou receveur extra-plat</a>).</p>
+
+<h2>En copropriété : vos tuyaux et les colonnes communes</h2>
+<p>Le copropriétaire fait refaire lui-même ses canalisations privatives. Pour les canalisations communes, comme les colonnes montantes, il ne peut pas intervenir seul : il demande au syndic de soumettre la question à l'assemblée générale (voir <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a>). Quand il y a du plomb des deux côtés, le ministère recommande fortement de tout remplacer en même temps : plomb et cuivre mêlés dans un même réseau accroissent la dissolution du plomb. Avant de refaire votre partie, demandez donc au syndic si l'immeuble a fait repérer son réseau ou prévoit de le rénover.</p>
+
+<h2>Logement loué ou mis en vente</h2>
+<p>Un logement loué doit être décent : selon {{lien:Service-Public logement décent|Service-Public}} (fiche vérifiée le 21 mars 2025), la nature et l'état des matériaux, des canalisations et des revêtements ne doivent pas présenter de risques manifestes pour la santé et la sécurité des locataires. D'après le ministère, le locataire qui prouve un tel risque peut demander au bailleur, et non à la copropriété, la mise en conformité des canalisations ; faute d'accord, le juge fixe les travaux et leur délai, et peut réduire le loyer s'ils ne sont pas faits (voir <a href="/journal/travaux-logement-loue-droits-bailleur.html">travaux dans un logement loué : les droits du bailleur</a>).</p>
+<p>À la vente, aucun diagnostic n'impose pour le moment de repérer ces canalisations, mais l'acheteur peut poser la question : un repérage ou des factures de remplacement y répondent (voir les <a href="/journal/diagnostics-obligatoires-vente-appartement.html">diagnostics obligatoires pour vendre un appartement</a>).</p>
+
+<h2>En attendant les travaux : les bons gestes</h2>
+<ul>
+<li>Quand l'eau a stagné (le matin, au retour du travail ou de vacances), laissez-la couler avant de la boire : une à deux minutes selon le ministère, environ une minute selon l'ARS Île-de-France. Cette première eau peut servir à la vaisselle.</li>
+<li>N'utilisez pas l'eau chaude du robinet pour boire, ni pour préparer ou cuire les aliments (thé, café, pâtes) : la chaleur favorise le passage des métaux dans l'eau.</li>
+<li>Ces gestes comptent surtout pour les femmes enceintes et les jeunes enfants.</li>
+</ul>
+<p>Le ministère n'a délivré aucun agrément aux filtres vendus contre le plomb, dont l'efficacité dépend de l'entretien. Ces gestes limitent l'exposition sans supprimer la cause.</p>
+<p>Vous rénovez une cuisine ou une salle de bains dans un immeuble ancien ? <a href="/contact.html">Demandez un devis</a> : nous venons voir le logement, nous distinguons ce qui relève de vos canalisations et de la copropriété, puis nous vous remettons une proposition détaillée, poste par poste (voir notre <a href="/renovation-appartement-paris.html">rénovation d'appartement à Paris</a>).</p>""",
+        "faq": [
+            ("Comment savoir si mes canalisations sont en plomb ?",
+             "<p>Dans un logement construit après 1955, la probabilité est faible, selon le ministère chargé de la santé. Sinon, interrogez la mairie ou le distributeur d'eau pour le branchement public, et faites repérer le réseau intérieur par un professionnel selon la norme NF P41-021 ; en copropriété, avec le syndic.</p>"),
+            ("Le remplacement des canalisations en plomb est-il obligatoire ?",
+             "<p>Pas de façon systématique pour les réseaux intérieurs : l'eau doit respecter les limites de qualité, dont 10 microgrammes de plomb par litre. Le propriétaire répond des dégradations de l'eau dues à ses canalisations, un bailleur doit louer un logement décent, et seul le remplacement garantit durablement une eau sans plomb.</p>"),
+            ("Qui s'occupe des canalisations en plomb en copropriété ?",
+             "<p>Le copropriétaire fait refaire ses canalisations privatives. Les canalisations communes, comme les colonnes montantes, relèvent du syndicat des copropriétaires : la question se pose au syndic, qui la soumet à l'assemblée générale. Le ministère chargé de la santé recommande de remplacer les deux en même temps.</p>"),
+            ("Le diagnostic plomb repère-t-il les canalisations ?",
+             "<p>Non. Le constat de risque d'exposition au plomb (CREP) porte sur les revêtements, comme les peintures. Selon le ministère chargé de la santé, il n'impose pas, pour le moment, de repérer les canalisations en plomb lors de la vente d'un logement ancien.</p>"),
+            ("Peut-on boire l'eau du robinet avec des canalisations en plomb ?",
+             "<p>Le ministère chargé de la santé recommande de laisser couler l'eau qui a stagné une à deux minutes avant de la boire, et de n'utiliser que l'eau froide pour boire et cuisiner, en particulier pour les femmes enceintes et les jeunes enfants. L'ARS Île-de-France juge la région peu concernée, du fait d'une faible érosion des canalisations en plomb.</p>"),
+        ],
+        "sources": [
+            ("Santé.fr — Eau et plomb (ministère chargé de la santé, publié le 8 octobre 2026)", "https://www.sante.fr/eau-et-plomb"),
+            ("Santé.fr — Recommandations pour la prévention de l'exposition au plomb (ministère chargé de la santé, publié le 8 août 2024)", "https://www.sante.fr/recommandations-pour-la-prevention-de-lexposition-au-plomb"),
+            ("Santé.fr — Sources d'exposition au plomb (ministère chargé de la santé, publié le 25 février 2025)", "https://www.sante.fr/sources-dexposition-au-plomb"),
+            ("ARS Île-de-France — Saturnisme : conseils pour se protéger des expositions au plomb (11 décembre 2025)", "https://www.iledefrance.ars.sante.fr/saturnisme-conseils-pour-se-proteger-des-expositions-au-plomb-logement-ancien-activites"),
+            ("Service-Public — Logement à louer décent (vérifié le 21 mars 2025)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F2042"),
+            ("Ville de Paris — Comment Paris lutte contre l'exposition au plomb (mise à jour le 14 septembre 2026)", "https://www.paris.fr/pages/comment-paris-lutte-contre-l-exposition-au-plomb-22152"),
+            ("Ineris (AIDA) — Arrêté du 30 décembre 2022 relatif aux limites et références de qualité des eaux destinées à la consommation humaine", "https://aida.ineris.fr/reglementation/arrete-301222-modifiant-larrete-11-janvier-2007-relatif-limites-references-qualite"),
+        ],
+    },
+    {
         "slug": "dpe-collectif-copropriete-est-il-obligatoire",
         "title": "DPE collectif en copropriété : est-il obligatoire ?",
         "h1": "DPE collectif en copropriété : est-il obligatoire, et que change-t-il ?",
