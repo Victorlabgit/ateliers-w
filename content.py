@@ -12,6 +12,103 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "revetement-mural-salle-de-bain-que-choisir",
+        "title": "Revêtement mural de salle de bain : que choisir ?",
+        "h1": "Revêtement mural de salle de bain : carrelage, panneaux, peinture ou enduit ?",
+        "description": "Revêtement mural de salle de bain : carrelage, panneaux, peinture pièces humides, béton ciré ou tadelakt ? Où poser chacun, ses limites et comment choisir.",
+        "date": "2026-12-30",
+        "read": 7,
+        "image": "/img/og/revetement-mural-salle-de-bain-que-choisir.jpg",
+        "intro": """<p>Douche à refaire, carrelage d'un autre temps à moderniser, petite salle d'eau à rafraîchir : dans un appartement parisien, le <strong>revêtement mural de salle de bain</strong> doit résister à la vapeur, aux projections et au nettoyage, en plus de plaire. La Maison Saint-Gobain pose la règle de départ : le matériau se choisit selon les zones exposées à l'eau, l'usage de la pièce et la facilité d'entretien ; dans la douche ou autour de la baignoire, le mur doit en outre être protégé par une étanchéité adaptée avant la pose.</p>
+<p>Nous comparons ci-dessous cinq solutions, d'après quatre pages de La Maison Saint-Gobain, {{lien:Saint-Gobain revêtement mural salle de bain|« Quel revêtement mural choisir pour votre salle de bain ? »}} (mise à jour le 9 mars 2026), {{lien:Saint-Gobain panneaux salle de bain|« Les panneaux d'habillage pour rénover la salle de bain »}} (5 septembre 2025), {{lien:Saint-Gobain peinture salle de bain|« Quelle peinture utiliser pour la salle de bain ? »}} (30 avril 2024) et ses {{lien:Saint-Gobain béton ciré salle de bain|questions sur le béton ciré dans la salle de bain}}, ainsi que la page de Santé.fr {{lien:Santé.fr polluants travaux|« Comment réduire l'exposition aux polluants pendant les travaux ? »}} (publiée le 24 juillet 2025), consultées le 30 décembre 2026. Nous ne donnons pas de prix : ils dépendent de la surface, de l'état des murs et de la pose.</p>""",
+        "verdict": """<ul>
+<li><strong>Dans la douche et autour de la baignoire :</strong> le carrelage en grès cérame, posé sur une étanchéité adaptée, reste la valeur sûre ; les panneaux d'habillage étanches sont l'alternative sans joints.</li>
+<li><strong>Pour rénover vite sans tout casser :</strong> des panneaux posés sur l'ancien carrelage, s'il est sain et bien plan.</li>
+<li><strong>Pour les murs éloignés de l'eau et le plafond :</strong> une peinture « spéciale pièces humides », satinée ou brillante, classée A+ si possible.</li>
+<li><strong>Pour un mur continu au rendu minéral :</strong> le béton ciré ou le tadelakt, à condition d'une application experte et d'une protection soignée.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "carrelage",
+                "name": "Carrelage : grès cérame ou faïence",
+                "best_for": "La douche, le tour de baignoire et les murs très exposés",
+                "watch": "Pose délicate et joints à surveiller",
+                "body": """<p>C'est la référence. Saint-Gobain décrit le grès cérame comme l'un des matériaux les plus utilisés en carrelage mural : sa structure compacte lui donne une bonne résistance à l'humidité, aux chocs et aux variations de température, et il convient aussi aux zones fortement exposées à l'eau. Il imite le bois, le marbre ou l'ardoise, ne craint pas les projections et s'entretient assez facilement. La faïence, belle mais fragile, se réserve plutôt aux touches décoratives ; la mosaïque, en pâte de verre, grès cérame ou pierre, habille une douche entière ou un pan de mur.</p>
+<p>Ses points faibles sont connus : les joints, souvent les premiers à se dégrader, sont à surveiller, car un joint abîmé ou encrassé peut favoriser les infiltrations ; la pose est assez délicate, à confier à un carreleur. Dans la douche, le mur est protégé par une étanchéité adaptée avant la pose (voir notre guide <a href="/guides/douche-italienne-ou-receveur-extra-plat.html">douche à l'italienne ou receveur extra-plat</a>). Enfin, déposer un ancien carrelage alourdit le chantier : dans un immeuble construit avant 1997, un repérage amiante est exigé si vous confiez les travaux à une entreprise (voir notre article sur le <a href="/journal/reperage-amiante-avant-travaux-obligatoire.html">repérage amiante avant travaux</a>).</p>""",
+                "pros": ["L'une des solutions les plus fiables dans le temps, selon Saint-Gobain", "Ne craint pas les projections d'eau", "Grand choix d'aspects : bois, marbre, pierre, mosaïque"],
+                "cons": ["Pose délicate, à confier à un carreleur", "Joints à surveiller pour éviter les infiltrations", "Dépose d'un ancien carrelage : chantier plus lourd"],
+            },
+            {
+                "id": "panneaux",
+                "name": "Panneaux muraux d'habillage",
+                "best_for": "Remplacer une baignoire par une douche sans recarreler",
+                "watch": "Jonctions et raccords autour de la robinetterie",
+                "body": """<p>Selon Saint-Gobain, ces panneaux sont parfaitement étanches à l'eau et résistent à l'humidité, aux rayures et aux taches. Ils existent en bois composite haute densité, PVC, polyuréthane, verre, inox, résine ou stratifié, et imitent le marbre, le bois, le ciment ou le carrelage. Sans joints, ils s'entretiennent facilement, et la plupart se découpent au format.</p>
+<p>Leur grand atout en rénovation : ils se posent directement sur l'ancien carrelage, à condition qu'il soit sain et bien plan, ce qui évite de recarreler une douche qui remplace une baignoire. Ils ne sont pas forcément moins chers à l'achat, précise Saint-Gobain, mais demandent moins de main-d'œuvre. La pose est plus délicate qu'il n'y paraît dans une pièce aux formes compliquées : la connexion entre les panneaux et avec la robinetterie ne souffre aucun défaut, et une mauvaise pose peut entraîner de nombreux désagréments.</p>""",
+                "pros": ["Sans joints, simples à entretenir", "Se posent sur un ancien carrelage sain et plan", "Moins de main-d'œuvre que le carrelage"],
+                "cons": ["Pas forcément moins chers à l'achat", "Raccords délicats dans une pièce complexe", "Une pose approximative ouvre la voie aux infiltrations"],
+            },
+            {
+                "id": "peinture",
+                "name": "Peinture « spéciale pièces humides »",
+                "best_for": "Les murs éloignés de l'eau et le plafond",
+                "watch": "Jamais dans la douche ni au-dessus de la baignoire",
+                "body": """<p>La plus simple et la plus libre en couleurs. Saint-Gobain insiste : la peinture doit porter la mention « spéciale pièces humides », sans quoi elle vieillit mal et laisse vite apparaître des moisissures. Elle résiste très bien à l'humidité ambiante, mais pas à un jet d'eau quotidien : on ne l'applique ni dans la douche ni au-dessus de la baignoire. Les finitions satinée et brillante résistent aux projections et se lessivent ; la mate, qui résiste mal à la chaleur et à la condensation, est déconseillée (voir notre guide des <a href="/guides/finition-peinture-mate-velours-satinee-brillante.html">finitions de peinture</a>).</p>
+<p>Le résultat dépend du support : mur lisse, propre, sec et sans traces de gras, sous-couche indispensable, de préférence en deux couches. Sur un ancien carrelage en bon état, une peinture adaptée peut s'appliquer après un nettoyage soigné et une sous-couche spécifique, surtout sur les murs peu exposés à l'eau. Côté air intérieur, Santé.fr conseille une peinture acrylique ou minérale, qui contient peu ou pas de solvants organiques. Si des taches noires sont déjà là, traitez-en d'abord la cause (voir <a href="/journal/moisissures-sur-un-mur-que-faire-avant-de-repeindre.html">moisissures sur un mur : que faire avant de repeindre ?</a>).</p>""",
+                "pros": ["Très large choix de couleurs", "Facile à appliquer et à entretenir", "Possible sur un ancien carrelage en bon état, avec une sous-couche spécifique"],
+                "cons": ["Ne résiste pas à un jet d'eau quotidien", "Exige un support lisse et sain", "Finition mate déconseillée en salle de bains"],
+            },
+            {
+                "id": "beton-cire",
+                "name": "Béton ciré",
+                "best_for": "Un mur sans joints au rendu minéral",
+                "watch": "Fissures si le support bouge, produits acides",
+                "body": """<p>Le béton ciré s'emploie sur les murs comme sur les sols, en finition mate, satinée ou brillante. Saint-Gobain le juge facile d'entretien et bien adapté à la rénovation, avec un point faible : la fissuration, le plus souvent liée à l'application ou à un support qui a bougé, plaque de plâtre ou mur. La pose se confie à un artisan spécialisé dans ce matériau ou à un maçon.</p>
+<p>Le matériau est naturellement poreux et tache facilement s'il n'est pas protégé : il reçoit un bouche-pores, puis une protection de surface comme une résine ou un vernis, sans quoi des taches blanches apparaissent après chaque douche. L'entretien se fait à l'eau savonneuse et au chiffon doux, avec des produits au pH neutre : les produits acides, citron ou anticalcaires puissants, attaquent la protection. Ne laissez donc pas le tartre s'installer : une {{lien:Amazon raclette douche|raclette de douche}} aide à essuyer les parois après usage.</p>""",
+                "pros": ["Aucun joint, surface continue", "Adapté à la rénovation, selon Saint-Gobain", "Finitions mate, satinée ou brillante"],
+                "cons": ["Risque de fissures si le support bouge ou si l'application est mal faite", "Poreux : bouche-pores et protection indispensables", "Craint les produits acides et anticalcaires"],
+            },
+            {
+                "id": "tadelakt",
+                "name": "Tadelakt (enduit à la chaux)",
+                "best_for": "Une douche ou une salle d'eau au rendu artisanal",
+                "watch": "Une application experte et exigeante",
+                "body": """<p>Enduit d'origine marocaine, à base de chaux et de poudre de marbre, le tadelakt est prisé pour habiller les murs de douche et de salle d'eau. Saint-Gobain le dit aussi résistant à l'humidité que le carrelage, mais il demande, comme lui, une application experte, par un peintre en bâtiment qui maîtrise la technique.</p>
+<p>Comme le béton ciré, il fait partie des enduits décoratifs dont la mise en œuvre spécifique peut représenter un budget plus élevé, selon Saint-Gobain, et qui durent longtemps s'ils sont correctement protégés et entretenus. À réserver à un projet où le rendu compte autant que la fonction.</p>""",
+                "pros": ["Enduit naturel, sans joints", "Aussi résistant à l'humidité que le carrelage, selon Saint-Gobain", "Nuances chaudes, rendu artisanal"],
+                "cons": ["Application experte indispensable", "Mise en œuvre spécifique, budget souvent plus élevé", "Protection et entretien réguliers"],
+            },
+        ],
+        "how_to_choose": """<p>Quatre questions avant de choisir.</p>
+<ol>
+<li><strong>Quelle zone ?</strong> Saint-Gobain distingue les murs de la douche et du tour de baignoire, les plus sollicités, les abords de la vasque, exposés à des éclaboussures ponctuelles, et les murs éloignés des points d'eau, qui laissent plus de liberté. Rien n'empêche de combiner : carrelage ou panneaux dans la douche, peinture ailleurs.</li>
+<li><strong>Dans quel état sont les murs ?</strong> Le support doit être propre, sec et régulier ; les anciens revêtements mal collés et les traces de moisissures se traitent avant la pose. Un ancien carrelage sain et plan peut recevoir des panneaux ou, loin de l'eau, une peinture sur sous-couche spécifique.</li>
+<li><strong>Dans quel immeuble ?</strong> Avant de poncer d'anciennes peintures dans un immeuble d'avant 1949, consultez le constat de risque d'exposition au plomb (voir <a href="/journal/peinture-au-plomb-que-faire-avant-de-repeindre.html">peinture au plomb : que faire avant de repeindre ?</a>) ; avant de déposer un ancien carrelage dans un immeuble d'avant 1997, pensez au repérage amiante. Et si la salle de bains est entièrement refaite, c'est le moment de vérifier les canalisations (voir <a href="/journal/canalisations-en-plomb-faut-il-les-remplacer.html">canalisations en plomb : faut-il les remplacer ?</a>).</li>
+<li><strong>Quel entretien acceptez-vous ?</strong> Joints du carrelage à surveiller, béton ciré qui craint les produits acides, peinture à lessiver avec le côté doux de l'éponge : chaque solution a ses contraintes.</li>
+</ol>
+<p>La ventilation compte autant que le revêtement : selon Saint-Gobain, une bonne ventilation limite l'accumulation d'humidité dans la pièce (voir notre guide de la <a href="/guides/vmc-simple-flux-hygroreglable-ou-double-flux.html">VMC</a>). Côté air intérieur, Santé.fr rappelle que, depuis 2013, peintures, vernis et colles portent une étiquette d'émissions de polluants volatils, de A+ (le moins polluant) à C : choisissez autant que possible des produits classés A+, et aérez en grand pendant les travaux et plusieurs jours après. Pour la pose, Saint-Gobain oriente vers un carreleur pour le carrelage, un artisan spécialisé ou un maçon pour le béton ciré, un peintre pour le tadelakt et la peinture, et vers une entreprise générale du bâtiment quand toute la salle de bains est à refaire ; dans tous les cas, demandez l'attestation d'<a href="/journal/assurance-decennale-artisan-que-verifier.html">assurance décennale</a>.</p>""",
+        "faq": [
+            ("Peut-on peindre les murs d'une douche ?",
+             "<p>Non. Selon La Maison Saint-Gobain, les peintures « spéciales pièces humides » résistent très bien à l'humidité ambiante, mais pas à un jet d'eau quotidien : elles ne s'appliquent pas dans un espace directement en contact avec l'eau, comme la douche, ni au-dessus de la baignoire. Préférez-y un carrelage, des panneaux d'habillage étanches ou un enduit adapté.</p>"),
+            ("Peut-on poser des panneaux muraux sur un ancien carrelage ?",
+             "<p>Oui, c'est une solution courante en rénovation, à condition que le carrelage existant soit sain et bien plan, selon Saint-Gobain. Les raccords entre panneaux et autour de la robinetterie doivent être parfaits : une pose par un professionnel évite les infiltrations.</p>"),
+            ("Peut-on peindre un carrelage de salle de bain ?",
+             "<p>Oui, s'il est en bon état : il faut le nettoyer soigneusement, appliquer une sous-couche spécifique pour l'adhérence, puis une peinture adaptée aux pièces humides. Saint-Gobain réserve cette solution aux murs peu exposés à l'eau.</p>"),
+            ("Quel revêtement mural dure le plus longtemps dans une salle de bain ?",
+             "<p>Pour Saint-Gobain, la durabilité dépend surtout de la résistance du matériau à l'humidité et de la qualité de la pose. Le carrelage mural reste l'une des solutions les plus fiables dans le temps ; le béton ciré et le tadelakt peuvent aussi durer longtemps s'ils sont bien protégés et entretenus.</p>"),
+            ("Comment entretenir un mur en béton ciré ?",
+             "<p>À l'eau savonneuse et au chiffon doux, avec des produits au pH neutre, recommande Saint-Gobain. Évitez les éponges abrasives et les produits acides, comme le citron ou les anticalcaires puissants, et ne laissez pas le tartre s'accumuler : la protection de surface n'y résisterait pas longtemps.</p>"),
+        ],
+        "sources": [
+            ("La Maison Saint-Gobain — Quel revêtement mural choisir pour votre salle de bain ? (mis à jour le 9 mars 2026)", "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/revetement-mural-salle-de-bain-quel-choix"),
+            ("La Maison Saint-Gobain — Les panneaux d'habillage pour rénover la salle de bain (mis à jour le 5 septembre 2025)", "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/panneaux-habillage-renover-salle-de-bain"),
+            ("La Maison Saint-Gobain — Quelle peinture utiliser pour la salle de bain ? (mis à jour le 30 avril 2024)", "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/quelle-peinture-utiliser-pour-la-salle-de-bain"),
+            ("La Maison Saint-Gobain — Les 5 questions les plus souvent posées sur le béton ciré dans la salle de bain", "https://www.lamaisonsaintgobain.fr/blog/question-de-gout/les-5-questions-les-plus-souvent-posees-sur-le-beton-cire-dans-la-salle-de-bain"),
+            ("Santé.fr — Comment réduire l'exposition aux polluants pendant les travaux ? (publié le 24 juillet 2025)", "https://www.sante.fr/comment-reduire-lexposition-aux-polluants-pendant-les-travaux"),
+        ],
+        "cta": "Vous refaites la salle de bains de votre appartement à Paris ? Nous venons voir les murs et la douche, puis vous proposons le revêtement adapté à chaque zone, dans un devis détaillé.",
+    },
+    {
         "slug": "isolation-phonique-appartement-quelle-solution",
         "title": "Isolation phonique d'un appartement : quelle solution ?",
         "h1": "Isolation phonique d'un appartement : fenêtres, murs, plafond ou sol, que choisir ?",

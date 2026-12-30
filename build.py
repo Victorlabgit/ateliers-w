@@ -236,6 +236,9 @@ LINKS = {
     "Santé.fr sources plomb": {"url": "https://www.sante.fr/sources-dexposition-au-plomb", "aff": False},
     "Paris plomb": {"url": "https://www.paris.fr/pages/comment-paris-lutte-contre-l-exposition-au-plomb-22152", "aff": False},
     "Ineris arrêté eau potable 2022": {"url": "https://aida.ineris.fr/reglementation/arrete-301222-modifiant-larrete-11-janvier-2007-relatif-limites-references-qualite", "aff": False},
+    "Saint-Gobain revêtement mural salle de bain": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/revetement-mural-salle-de-bain-quel-choix", "aff": False},
+    "Saint-Gobain panneaux salle de bain": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/panneaux-habillage-renover-salle-de-bain", "aff": False},
+    "Saint-Gobain béton ciré salle de bain": {"url": "https://www.lamaisonsaintgobain.fr/blog/question-de-gout/les-5-questions-les-plus-souvent-posees-sur-le-beton-cire-dans-la-salle-de-bain", "aff": False},
 }
 
 TODAY = date.today().isoformat()
