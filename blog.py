@@ -14,6 +14,64 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "attestation-nouvelle-etiquette-dpe-2027",
+        "title": "Attestation de nouvelle étiquette DPE : comment l'obtenir ?",
+        "h1": "Nouvelle étiquette DPE en 2027 : comment obtenir l'attestation gratuite ?",
+        "description": "Nouvelle étiquette DPE : dès le 1er janvier 2027, l'électricité pèse moins dans le calcul. Logements concernés, attestation gratuite, vente et location.",
+        "date": "2026-12-31",
+        "category": "Aides & règles",
+        "read": 6,
+        "guide": "chauffe-eau-electrique-instantane-ou-thermodynamique",
+        "image": "/img/og/attestation-nouvelle-etiquette-dpe-2027.jpg",
+        "answer": """<p>À partir du 1er janvier 2027, le DPE compte l'électricité avec un facteur de conversion de 1,7 au lieu de 1,9 : un logement qui se chauffe ou produit son eau chaude à l'électricité peut gagner une classe, plus rarement deux s'il est petit, et aucun logement ne perd de classe. Inutile de refaire le diagnostic : avec le numéro de votre DPE, vous pouvez télécharger gratuitement une <strong>attestation de nouvelle étiquette</strong> sur l'Observatoire DPE-Audit de l'ADEME, sans nouvelle visite. Elle remplace l'étiquette, garde la durée de validité du DPE et peut servir pour vendre ou louer.</p>""",
+        "body": """<p>Votre appartement est chauffé par des convecteurs ou un ballon électrique, et son DPE affiche F ou G ? Le calcul change le 1er janvier 2027, et une <strong>attestation de nouvelle étiquette DPE</strong> permettra de le constater sans refaire le diagnostic. Nos sources, consultées le 31 décembre 2026 : l'actualité {{lien:Service-Public nouveau calcul DPE 2027|Service-Public}} du 1er septembre 2026, la {{lien:FAQ DPE facteur de conversion|foire aux questions}} du portail officiel des réglementations énergétiques des bâtiments (mise à jour le 26 août 2026) et la note du même portail sur {{lien:DPE et audit 1er janvier 2027|ce qui change au 1er janvier 2027}} (30 décembre 2026).</p>
+
+<h2>Ce qui change dans le calcul au 1er janvier 2027</h2>
+<p>Le DPE comporte deux étiquettes, énergie et gaz à effet de serre, et le classement final retient la moins bonne des deux. L'étiquette énergie se calcule en énergie primaire : pour l'électricité, la consommation est multipliée par un facteur de conversion, alors qu'il vaut 1 pour le gaz, le fioul ou le bois. Ce facteur, d'abord de 2,58, a été abaissé à 2,3 en 2021 puis à 1,9 en 2026 ; un arrêté du 19 août 2026 le fixe à 1,7 à partir du 1er janvier 2027. L'exemple de la FAQ officielle : un logement tout électrique qui consomme 100 kWh/m² d'énergie finale passe de 190 à 170 kWh/m² d'énergie primaire.</p>
+<p>La note du 30 décembre 2026 annonce aussi de nouvelles informations dans les rapports, sans effet sur le calcul ni sur l'étiquette : une mention « bâtiment à émissions nulles », la durée de vie restante des systèmes de chauffage et de climatisation, la capacité du logement à réagir à des signaux extérieurs et l'aptitude des émetteurs de chauffage à fonctionner à basse température. La méthode de calcul est en outre mise à jour pour mieux représenter les équipements récents.</p>
+
+<h2>Quels logements peuvent gagner une classe ?</h2>
+<p>Tous les logements consomment un peu d'électricité, ne serait-ce que pour l'éclairage : leur consommation d'énergie primaire baisse donc. Le gain est plus net quand l'électricité sert au chauffage, à l'eau chaude ou à la climatisation ; la FAQ cite la pompe à chaleur, le chauffe-eau thermodynamique, le chauffe-eau électrique et le chauffage électrique à effet Joule. L'étiquette énergie peut alors gagner une classe, voire deux dans de rares cas de petits logements.</p>
+<ul>
+<li><strong>Ce n'est pas automatique</strong> : la baisse doit suffire à franchir un seuil, et l'étiquette gaz à effet de serre ne bouge pas, alors que le classement retient la moins bonne des deux.</li>
+<li><strong>Aucun logement ne sera moins bien classé</strong> du fait de ce changement, précise Service-Public.</li>
+<li><strong>Environ 300 000 logements</strong>, principalement chauffés à l'électricité, sortiraient des classes F et G, sur 3,2 millions de passoires énergétiques parmi les résidences principales au 1er janvier 2025, selon l'estimation de la FAQ.</li>
+<li><strong>Petites surfaces</strong> : l'attestation tient compte des seuils propres aux logements de moins de 40 m².</li>
+</ul>
+
+<h2>Comment obtenir l'attestation de nouvelle étiquette</h2>
+<p>Un DPE déjà réalisé reste valable dix ans : inutile d'en commander un nouveau. À partir du 1er janvier 2027, vous pouvez télécharger gratuitement une attestation officielle sur l'{{lien:Observatoire DPE ADEME|Observatoire DPE-Audit de l'ADEME}}, outil que Service-Public présente sous le nom {{lien:Service-Public attestation DPE|« Vérifier son DPE ou audit énergétique et télécharger une attestation »}} :</p>
+<ol>
+<li>retrouvez le numéro de votre DPE, en haut à droite de la première page du rapport ;</li>
+<li>saisissez-le dans l'outil de recherche de l'Observatoire ;</li>
+<li>téléchargez l'attestation de nouvelle étiquette.</li>
+</ol>
+<p>La mise à jour se fait sans nouvelle visite et sans démarche du diagnostiqueur. L'attestation remplace l'étiquette du DPE et garde la même durée de validité que lui. Les attestations déjà délivrées lors du passage à 1,9 restent valables jusqu'à leur date de fin.</p>
+
+<h2>Vendre ou louer avec la nouvelle étiquette</h2>
+<p>Une vente ou une location exige un DPE valide. Selon la FAQ officielle, les DPE réalisés depuis le 1er juillet 2021 et avant le 1er janvier 2027 restent valides, comme les attestations téléchargées sur l'Observatoire, qui peuvent servir lors d'une transaction ou d'une mise en location. Pour un bailleur, l'enjeu est concret : un logement classé G ne peut plus être proposé à la location depuis le 1er janvier 2025, et l'interdiction s'étendra aux logements classés F le 1er janvier 2028, puis aux logements classés E le 1er janvier 2034 (voir <a href="/journal/logement-classe-g-peut-on-encore-le-louer.html">logement classé G : peut-on encore le louer en 2027 ?</a>). Pour une vente, le DPE fait partie du dossier de diagnostics (voir <a href="/journal/diagnostics-obligatoires-vente-appartement.html">les diagnostics obligatoires pour vendre un appartement</a>).</p>
+
+<h2>Audit énergétique et MaPrimeRénov'</h2>
+<p>Les audits énergétiques déjà réalisés restent valables cinq ans. Pour ceux faits avant le 1er janvier 2027, une attestation du même type peut être téléchargée sur le site de l'ADEME et jointe, notamment, aux dossiers MaPrimeRénov' déposés à partir de cette date. Les DPE et audits calculés avec l'ancien facteur restent juridiquement valides comme justificatifs d'aides, même sans attestation : c'est au demandeur de choisir le document qu'il dépose (ancien calcul, nouveau calcul ou attestation).</p>
+
+<h2>Avant de lancer des travaux</h2>
+<p>Téléchargez d'abord l'attestation : si votre logement gagne une classe, les travaux à prévoir pour atteindre votre objectif peuvent changer. La FAQ attend surtout deux effets du nouveau facteur : il amplifie le gain de classe apporté par une pompe à chaleur dans un logement chauffé au gaz ou au fioul, et il pourrait inciter à installer un chauffe-eau thermodynamique ou solaire, plus économique à l'usage. Elle juge en revanche peu probable une ruée vers les convecteurs électriques : peu chers à l'achat, ils coûtent nettement plus cher à l'usage, et ce coût doit figurer dans les annonces immobilières. Pour comparer les options, voir nos guides <a href="/guides/chauffe-eau-electrique-instantane-ou-thermodynamique.html">chauffe-eau électrique, instantané ou thermodynamique</a> et <a href="/guides/radiateur-electrique-convecteur-rayonnant-ou-inertie.html">radiateur électrique : convecteur, rayonnant ou inertie</a>.</p>
+<p>Si l'étiquette ne change pas, ou pas assez pour vendre ou louer sereinement, l'atelier peut étudier avec vous les travaux qui feront vraiment progresser le DPE de votre appartement : <a href="/contact.html">demandez un devis</a>.</p>""",
+        "faq": [
+            ("Mon DPE réalisé avant 2027 est-il encore valable ?", "<p>Oui. Un DPE reste valable dix ans, et la FAQ officielle considère comme valides les DPE réalisés depuis le 1er juillet 2021 et avant le 1er janvier 2027. Si le nouveau calcul améliore votre classement, une attestation gratuite permet de faire valoir la nouvelle étiquette.</p>"),
+            ("L'attestation de nouvelle étiquette DPE est-elle payante ?", "<p>Non. Elle se télécharge gratuitement sur l'Observatoire DPE-Audit de l'ADEME, à partir du 1er janvier 2027, avec le numéro du DPE, sans nouvelle visite du diagnostiqueur.</p>"),
+            ("Mon logement peut-il perdre une classe avec le nouveau calcul ?", "<p>Non. Selon Service-Public et la FAQ officielle, aucun logement ne verra son étiquette dégradée du fait du passage du facteur de conversion de l'électricité de 1,9 à 1,7.</p>"),
+            ("Le nouveau calcul suffit-il à faire sortir un logement des classes F ou G ?", "<p>Parfois. La FAQ officielle estime qu'environ 300 000 logements, surtout chauffés à l'électricité, sortiront des classes F et G. Mais l'amélioration n'est pas systématique, et l'étiquette gaz à effet de serre, qui ne change pas, peut maintenir le classement.</p>"),
+            ("Faut-il refaire son audit énergétique pour MaPrimeRénov' ?", "<p>Non. Un audit réalisé avant le 1er janvier 2027 reste valable cinq ans ; une attestation peut être téléchargée sur le site de l'ADEME et jointe au dossier, et c'est au demandeur de choisir le document qu'il dépose.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — Nouveau calcul du DPE : votre logement est-il concerné ? (publié le 1er septembre 2026)", "https://www.service-public.gouv.fr/particuliers/actualites/A18446"),
+            ("Portail des réglementations énergétiques et environnementales des bâtiments — FAQ DPE : modification du facteur de conversion en énergie primaire de l'électricité (mise à jour le 26 août 2026)", "https://rt-re-batiment.developpement-durable.gouv.fr/faq-dpe-modification-du-facteur-de-conversion-en-a1021.html"),
+            ("Portail des réglementations énergétiques et environnementales des bâtiments — DPE et audit énergétique : ce qui change au 1er janvier 2027 (30 décembre 2026)", "https://rt-re-batiment.developpement-durable.gouv.fr/dpe-dpe-et-audit-energetique-ce-qui-change-au-1er-a1265.html"),
+            ("Service-Public — Vérifier son DPE ou audit énergétique et télécharger une attestation (Ademe)", "https://www.service-public.gouv.fr/particuliers/vosdroits/R67366"),
+        ],
+    },
+    {
         "slug": "canalisations-en-plomb-faut-il-les-remplacer",
         "title": "Canalisations en plomb : faut-il les remplacer ?",
         "h1": "Canalisations en plomb : faut-il les remplacer dans un appartement ancien ?",
