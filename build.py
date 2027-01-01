@@ -242,6 +242,10 @@ LINKS = {
     "Saint-Gobain revêtement mural salle de bain": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/revetement-mural-salle-de-bain-quel-choix", "aff": False},
     "Saint-Gobain panneaux salle de bain": {"url": "https://www.lamaisonsaintgobain.fr/salles-de-bain/conseils/decoration-de-la-salle-de-bain/panneaux-habillage-renover-salle-de-bain", "aff": False},
     "Saint-Gobain béton ciré salle de bain": {"url": "https://www.lamaisonsaintgobain.fr/blog/question-de-gout/les-5-questions-les-plus-souvent-posees-sur-le-beton-cire-dans-la-salle-de-bain", "aff": False},
+    "Service-Public encadrement loyers zone tendue": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1314", "aff": False},
+    "Service-Public hausse loyer en cours de bail": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1311", "aff": False},
+    "Service-Public travaux d'amélioration définition": {"url": "https://www.service-public.gouv.fr/particuliers/glossaire/R45485", "aff": False},
+    "ANIL encadrement évolution loyers 2026": {"url": "https://www.anil.org/analyse-juridique-encadrement-evolution-loyers-zones-tendues/", "aff": False},
 }
 
 TODAY = date.today().isoformat()

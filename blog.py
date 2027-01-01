@@ -14,6 +14,70 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "augmenter-le-loyer-apres-travaux",
+        "title": "Augmenter le loyer après travaux : est-ce possible ?",
+        "h1": "Augmenter le loyer après travaux : que permet la loi à Paris ?",
+        "description": "Augmenter le loyer après travaux : accord du locataire en cours de bail, hausse encadrée entre deux locataires, plafond à Paris et gel des logements F ou G.",
+        "date": "2027-01-01",
+        "category": "Vendre / louer",
+        "read": 6,
+        "guide": "revetement-de-sol-parquet-stratifie-vinyle-carrelage",
+        "image": "/img/og/augmenter-le-loyer-apres-travaux.jpg",
+        "answer": """<p>Oui, dans les cas prévus par la loi, mais jamais pour un logement classé F ou G. En cours de bail, le loyer d'un logement loué vide peut être majoré après des <strong>travaux d'amélioration</strong> si le locataire l'accepte, par une clause du bail ou un avenant. Entre deux locataires, en zone tendue comme à Paris et dans une grande partie de l'Île-de-France, le loyer annuel peut augmenter de 15 % du coût TTC des travaux s'ils atteignent la moitié de la dernière année de loyer ; à Paris, à Est Ensemble et à Plaine Commune, il reste plafonné par le loyer de référence majoré.</p>""",
+        "body": """<p>Vous rénovez un appartement loué, ou celui que votre locataire vient de quitter : peut-on <strong>augmenter le loyer après travaux</strong> ? Tout dépend du moment, de la commune et du DPE. Nos sources, consultées le 1er janvier 2027 : les fiches Service-Public sur {{lien:Service-Public encadrement loyers zone tendue|l'encadrement des loyers en zone tendue}} (vérifiée le 24 novembre 2026) et sur {{lien:Service-Public hausse loyer en cours de bail|la hausse du loyer en cours de bail}} (8 août 2025), et l'{{lien:ANIL encadrement évolution loyers 2026|analyse de l'ANIL}} du décret du 20 juillet 2026, applicable aux baux conclus ou renouvelés jusqu'au 31 juillet 2027.</p>
+
+<h2>Travaux d'amélioration : de quoi parle-t-on ?</h2>
+<p>La loi ne les définit pas : l'ANIL rappelle qu'ils s'apprécient au cas par cas. Service-Public en donne la {{lien:Service-Public travaux d'amélioration définition|définition courante}} : des travaux qui apportent au logement un équipement ou un service nouveau ou de qualité supérieure, une baisse des dépenses d'entretien, ou plus de sécurité. Exemples cités : un parquet, un digicode, un ascenseur. Les juges ont aussi retenu, selon l'ANIL, une ventilation ou un ensemble de travaux (maçonnerie, carrelage, menuiseries, portes-fenêtres, électricité remise à neuf), mais pas le remplacement d'une chaudière défaillante : réparer ou remplacer à l'identique relève plutôt de l'entretien (voir les <a href="/journal/travaux-logement-loue-droits-bailleur.html">travaux à la charge du bailleur</a>).</p>
+
+<h2>Pendant le bail : l'accord du locataire</h2>
+<p>En cours de bail, le loyer ne bouge en principe qu'une fois par an, par la révision indexée sur l'IRL prévue au bail. Pour un logement loué vide, Service-Public décrit deux exceptions :</p>
+<ul>
+<li><strong>la majoration pour travaux d'amélioration</strong>, faits aux frais du propriétaire dans le logement ou les parties communes : son montant est convenu avec le locataire, par une clause du bail ou par un avenant. Sans son accord, pas de majoration ;</li>
+<li><strong>la contribution au partage des économies de charges</strong>, après des travaux d'économie d'énergie dans un bâtiment achevé avant 1990, convenus avec le locataire avant le chantier (formulaire cerfa n° 13968). Dans un immeuble d'avant 1948, fréquent à Paris, elle est forfaitaire, de 10 à 20 euros par mois selon le nombre de pièces, due 15 ans au plus, et suppose au moins deux types de travaux (murs, fenêtres, chauffage…).</li>
+</ul>
+<h2>Entre deux locataires en zone tendue : la règle des 15 %</h2>
+<p>Paris et de nombreuses communes d'Île-de-France sont en zone tendue. Si le logement a été loué au cours des 18 derniers mois, le nouveau loyer ne peut pas dépasser celui du précédent locataire, révisé selon l'IRL s'il ne l'a pas été depuis 12 mois. Les travaux ouvrent deux exceptions :</p>
+<ul>
+<li><strong>des travaux d'au moins la moitié de la dernière année de loyer</strong> hors charges : le loyer annuel peut augmenter de 15 % de leur coût réel TTC. Chaque tranche de 1 000 euros de travaux permet donc d'ajouter au plus 150 euros par an, soit 12,50 euros par mois ;</li>
+<li><strong>des travaux d'amélioration d'au moins une année de loyer, réalisés depuis moins de six mois</strong> : le loyer se fixe librement, sous réserve du plafond parisien.</li>
+</ul>
+<p>Comptent les travaux d'amélioration ou de mise aux normes de décence faits depuis la signature du bail du précédent locataire (ou son dernier renouvellement), dans le logement ou dans les parties communes, pour la quote-part du logement. Ceux qui ont déjà justifié une majoration ou une contribution sont exclus. Un logement loué pour la première fois, ou inoccupé depuis plus de 18 mois, échappe à cet encadrement, sauf s'il est classé F ou G.</p>
+
+<h2>Paris, Est Ensemble, Plaine Commune : le plafond du loyer de référence</h2>
+<p>Dans ces territoires, le niveau même du loyer est encadré : le loyer de base ne peut pas dépasser le loyer de référence majoré, qui varie selon la localisation, le type de location (vide ou meublée), le nombre de pièces et l'époque de construction. La hausse de 15 % comme le loyer libre restent limités par ce plafond.</p>
+<p>Au-delà, seul un complément de loyer est possible, pour des caractéristiques de localisation ou de confort particulières, justifiées dans le bail. Depuis le 18 août 2022, il est interdit si le logement présente un de ces défauts : sanitaires sur le palier, signes d'humidité sur certains murs, DPE classé F ou G, fenêtres laissant anormalement passer l'air, vis-à-vis à moins de 10 mètres, infiltrations, problèmes d'évacuation d'eau, installation électrique dégradée, mauvaise exposition de la pièce principale. Plusieurs se traitent par des travaux (voir <a href="/journal/moisissures-sur-un-mur-que-faire-avant-de-repeindre.html">moisissures sur un mur</a>). Dépasser le plafond expose le bailleur à une amende pouvant atteindre 5 000 euros (15 000 euros pour une personne morale).</p>
+
+<h2>Logement classé F ou G : le loyer reste gelé</h2>
+<p>En métropole, pour les baux signés, renouvelés ou reconduits depuis le 24 août 2022, le loyer d'un logement classé F ou G ne peut plus augmenter : ni révision, ni majoration pour travaux, ni contribution, ni hausse au changement de locataire, même après 18 mois d'inoccupation, ni réévaluation au renouvellement. La classe qui compte est celle du DPE : si vos travaux font passer le logement en E ou mieux, faites établir un nouveau DPE avant le nouveau bail : les règles ci-dessus s'appliquent alors. Depuis le 1er janvier 2027, le nouveau calcul peut aussi faire gagner une classe à un logement chauffé à l'électricité (voir l'<a href="/journal/attestation-nouvelle-etiquette-dpe-2027.html">attestation de nouvelle étiquette DPE</a>), et un logement classé G n'est plus décent pour un nouveau bail (voir <a href="/journal/logement-classe-g-peut-on-encore-le-louer.html">logement classé G : peut-on encore le louer ?</a>).</p>
+
+<h2>Avant de lancer les travaux : les bons réflexes</h2>
+<ul>
+<li><strong>Calculez les seuils</strong> sur la dernière année de loyer hors charges : la moitié pour la hausse de 15 %, une année entière pour le loyer libre.</li>
+<li><strong>Demandez un devis détaillé poste par poste</strong>, qui distingue l'amélioration de l'entretien (voir <a href="/journal/devis-travaux-que-verifier-avant-de-signer.html">devis de travaux : que vérifier ?</a>), et gardez les factures : la hausse se calcule sur le coût réel TTC.</li>
+<li><strong>Surveillez le calendrier</strong> : le loyer libre suppose des travaux de moins de six mois à la signature du nouveau bail.</li>
+<li><strong>En cas de doute</strong>, interrogez gratuitement l'{{lien:ANIL|ADIL de votre département}} : une hausse irrégulière peut être contestée devant la commission de conciliation, puis le juge.</li>
+</ul>
+<p>Vous préparez la remise en location d'un appartement à Paris ou en Île-de-France ? Décrivez-le dans une <a href="/contact.html">demande de devis</a> : nous chiffrons poste par poste les travaux, du <a href="/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html">revêtement de sol</a> à la <a href="/guides/vmc-simple-flux-hygroreglable-ou-double-flux.html">ventilation</a>, pour une <a href="/renovation-appartement-paris.html">rénovation</a> menée entre deux locations.</p>""",
+        "faq": [
+            ("Peut-on augmenter le loyer après avoir refait la cuisine ou la salle de bains ?",
+             "<p>Entre deux locataires, oui, si les travaux apportent une amélioration (équipement nouveau ou de qualité supérieure) et atteignent au moins la moitié de la dernière année de loyer : le loyer annuel peut alors augmenter de 15 % de leur coût TTC, dans la limite du loyer de référence majoré à Paris, à Est Ensemble et à Plaine Commune. Un simple remplacement à l'identique relève plutôt de l'entretien. En cours de bail, il faut l'accord du locataire, par une clause du bail ou un avenant.</p>"),
+            ("Peut-on augmenter le loyer au renouvellement du bail après des travaux ?",
+             "<p>En zone tendue, les travaux seuls ne suffisent pas : selon l'ANIL, le loyer doit aussi être manifestement sous-évalué par rapport à ceux du voisinage, et les travaux d'amélioration ou de mise aux normes, réalisés depuis la signature ou le dernier renouvellement du bail, doivent atteindre au moins une année de loyer. La hausse ne peut alors dépasser la plus élevée de deux limites : 15 % du coût TTC des travaux, ou la moitié de l'écart avec les loyers du voisinage. À Paris, elle suppose en outre un loyer de base inférieur au loyer de référence minoré, et doit être proposée au moins six mois avant la fin du bail.</p>"),
+            ("Les travaux dans les parties communes comptent-ils ?",
+             "<p>Oui. La majoration en cours de bail comme la hausse au changement de locataire peuvent tenir compte de travaux réalisés dans les parties communes de l'immeuble. Pour la relocation, l'ANIL précise que seule la part du logement, calculée selon ses millièmes, entre dans le coût des travaux.</p>"),
+            ("Le locataire peut-il contester la hausse de loyer ?",
+             "<p>Oui. Il adresse d'abord une lettre recommandée avec accusé de réception au bailleur, puis peut saisir la commission départementale de conciliation, gratuite, et enfin le juge des contentieux de la protection. À Paris, à Est Ensemble et à Plaine Commune, un loyer supérieur au plafond expose aussi le bailleur à une amende administrative.</p>"),
+            ("Ces règles valent-elles pour un logement meublé ?",
+             "<p>En partie. Selon l'ANIL, l'encadrement de l'évolution des loyers en zone tendue vise aussi les meublés loués comme résidence principale et le bail mobilité. En cours de bail, en revanche, Service-Public ne prévoit pour un meublé que la révision annuelle : la majoration pour travaux et la contribution aux économies de charges concernent la location vide.</p>"),
+        ],
+        "sources": [
+            ("Service-Public — En quoi consiste l'encadrement des loyers à respecter en zone tendue ? (vérifié le 24 novembre 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F1314"),
+            ("Service-Public — Augmentation et révision du loyer en cours de bail d'habitation (vérifié le 8 août 2025)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F1311"),
+            ("Service-Public — Notion de « travaux d'amélioration » dans les parties communes ou privatives (définition mise à jour le 7 août 2025)", "https://www.service-public.gouv.fr/particuliers/glossaire/R45485"),
+            ("ANIL — Encadrement de l'évolution des loyers en zones tendues à compter du 1er août 2026 (analyse juridique n° 2026-11, à jour au 23 juillet 2026)", "https://www.anil.org/analyse-juridique-encadrement-evolution-loyers-zones-tendues/"),
+        ],
+    },
+    {
         "slug": "attestation-nouvelle-etiquette-dpe-2027",
         "title": "Attestation de nouvelle étiquette DPE : comment l'obtenir ?",
         "h1": "Nouvelle étiquette DPE en 2027 : comment obtenir l'attestation gratuite ?",
