@@ -12,6 +12,106 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
     {
+        "slug": "cuisine-ouverte-ou-fermee-que-choisir",
+        "title": "Cuisine ouverte ou fermée : que choisir ?",
+        "h1": "Cuisine ouverte ou fermée : laquelle choisir en appartement ?",
+        "description": "Cuisine ouverte ou fermée ? Avantages, limites et solutions semi-ouvertes (verrière, demi-cloison, porte coulissante), mur porteur et copropriété à Paris.",
+        "date": "2027-01-01",
+        "read": 7,
+        "image": "/img/og/cuisine-ouverte-ou-fermee-que-choisir.jpg",
+        "intro": """<p>Abattre la cloison pour ouvrir la cuisine sur le séjour, ou la garder fermée pour cuisiner au calme ? Dans un appartement parisien, choisir entre <strong>cuisine ouverte ou fermée</strong> dépend de votre façon de cuisiner et de recevoir, de la surface, mais aussi des murs (porteurs ou non), des arrivées d'eau, du gaz et de la ventilation. Entre les deux, les solutions semi-ouvertes se sont multipliées : verrière, demi-cloison, bar, porte coulissante.</p>
+<p>Nous comparons cinq configurations d'après quatre pages de La Maison Saint-Gobain, {{lien:Saint-Gobain cuisine ouverte|« La cuisine ouverte est-elle faite pour vous ? »}} (mise à jour le 6 mai 2025), {{lien:Saint-Gobain cuisine fermée|« Aménager une cuisine fermée »}} (20 mars 2025), {{lien:Saint-Gobain cuisine semi-ouverte|« Pourquoi installer une cuisine semi-ouverte ? »}} (11 juillet 2022) et {{lien:Saint-Gobain verrière cuisine|« Une verrière dans ma cuisine »}} (7 mai 2025), la fiche Service-Public sur les {{lien:Service-Public copropriété|travaux dans un appartement en copropriété}} (vérifiée le 18 février 2026) et les conseils de l'ADEME pour {{lien:ADEME air sain chez soi|respirer un air sain chez soi}} (20 novembre 2025), consultés le 1er janvier 2027. Nous ne donnons pas de prix : ils dépendent des murs, des réseaux à déplacer et des finitions.</p>""",
+        "verdict": """<ul>
+<li><strong>Vous cuisinez beaucoup et voulez contenir odeurs et bruits :</strong> la cuisine fermée, bien ventilée et bien éclairée.</li>
+<li><strong>Vous recevez souvent et voulez de l'espace :</strong> la cuisine ouverte, avec une hotte performante et peu bruyante, si les murs et les réseaux le permettent.</li>
+<li><strong>Vous voulez la lumière sans les odeurs :</strong> la verrière, compromis efficace selon La Maison Saint-Gobain.</li>
+<li><strong>Vous devez structurer une petite pièce à vivre :</strong> une demi-cloison, un bar ou un meuble séparateur.</li>
+<li><strong>Vous hésitez encore :</strong> une porte coulissante, qui ouvre ou ferme la cuisine à la demande.</li>
+</ul>""",
+        "options": [
+            {
+                "id": "fermee",
+                "name": "Cuisine fermée",
+                "best_for": "Cuisiner au calme et contenir odeurs et bruits",
+                "watch": "Lumière et ventilation à soigner",
+                "body": """<p>Longtemps jugée démodée, la cuisine fermée revient, note La Maison Saint-Gobain. Ses murs contiennent les odeurs de cuisson dans un seul volume et atténuent les bruits de préparation et d'électroménager. Elle offre de l'intimité : on cuisine en paix, et le désordre reste à l'abri des regards. Sa décoration, enfin, n'a pas à s'accorder avec celle du séjour.</p>
+<p>Ses limites tiennent à la lumière et à l'air. Même bien percée, elle est moins lumineuse qu'une cuisine ouverte : soignez l'éclairage, ou ajoutez une verrière. Sa ventilation naturelle est moins efficace, et une pièce close mal ventilée accumule humidité et dépôts de graisse. L'ADEME rappelle de ne jamais éteindre la VMC, de ne boucher ni les entrées d'air ni les bouches d'extraction, et de laisser environ 2 cm sous les portes intérieures (voir notre guide de la <a href="/guides/vmc-simple-flux-hygroreglable-ou-double-flux.html">VMC</a>). Elle est aussi moins conviviale, sauf à y aménager un coin repas.</p>""",
+                "pros": ["Odeurs et bruits contenus dans la pièce", "Désordre à l'abri des regards", "Décoration indépendante du séjour"],
+                "cons": ["Moins lumineuse, même bien percée", "Ventilation à surveiller : humidité et graisses", "Moins conviviale, sauf coin repas"],
+            },
+            {
+                "id": "ouverte",
+                "name": "Cuisine ouverte sur le séjour",
+                "best_for": "Agrandir l'espace et cuisiner en recevant",
+                "watch": "Odeurs, bruit et travaux d'ouverture",
+                "body": """<p>Avec une cuisine ouverte, dite aussi américaine, séjour et cuisine ne forment plus qu'une pièce, que l'on peut délimiter par un îlot ou un bar. La Maison Saint-Gobain lui reconnaît des volumes mis en valeur, une impression d'espace et plus de luminosité, de la convivialité et un côté pratique : le bar sert de table, l'îlot ajoute un plan de travail et des rangements, et l'on apporte les plats sans porte à ouvrir.</p>
+<p>En contrepartie, les bruits d'électroménager et les odeurs gagnent la pièce à vivre : il faut une hotte performante, mais pas trop bruyante. L'ADEME conseille aussi de couvrir les casseroles et d'activer la hotte pendant la cuisson. La cuisine reste visible, vaisselle comprise. Il faut de la place pour circuler : autour d'un îlot, Saint-Gobain prévoit au moins 90 cm pour ouvrir un tiroir et 1,20 m pour se croiser à deux, et réserve l'îlot central aux cuisines de plus de 20 m². Le sol doit s'accorder avec le séjour tout en résistant aux contraintes de la cuisine (voir notre <a href="/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html">comparatif des revêtements de sol</a>). Avec de jeunes enfants, le fabricant suggère un four à porte froide et des {{lien:Amazon bloque-tiroirs|bloque-tiroirs}}.</p>
+<p>Surtout, l'ouverture peut imposer de gros travaux : démolir une cloison, déplacer des points d'eau ou des radiateurs. Faites vérifier que le mur n'est pas porteur : la structure porteuse relève en principe des parties communes, et Service-Public rappelle qu'y toucher exige l'autorisation de l'assemblée générale avant les travaux (voir <a href="/journal/travaux-copropriete-faut-il-une-autorisation.html">travaux en copropriété : faut-il une autorisation ?</a>). Si la hotte et une chaudière à gaz se retrouvent dans le même espace, les conduits d'évacuation des gaz brûlés obéissent à des normes strictes : faites-vous conseiller par un professionnel.</p>""",
+                "pros": ["Impression d'espace et lumière partagée", "On cuisine sans quitter ses invités", "Îlot ou bar : plan de travail et rangements en plus"],
+                "cons": ["Odeurs et bruits dans la pièce à vivre", "Cuisine toujours visible", "Travaux parfois lourds : cloison, réseaux, mur porteur"],
+            },
+            {
+                "id": "verriere",
+                "name": "Semi-ouverte avec verrière",
+                "best_for": "Garder la lumière en contenant les odeurs",
+                "watch": "Bruit atténué mais pas arrêté",
+                "body": """<p>La Maison Saint-Gobain y voit un compromis efficace entre cuisine ouverte et cuisine fermée. La verrière garde le contact avec le séjour, atténue les bruits, canalise les odeurs et fait profiter la cuisine des fenêtres du salon, ce qui agrandit visuellement l'espace. Elle se pose de plain-pied ou sur une demi-cloison, peut intégrer une porte coulissante, et son armature existe en aluminium comme en bois, en noir ou en couleur.</p>
+<p>Elle sert aussi à recloisonner une cuisine ouverte qui gêne plus qu'elle n'aide, ou à délimiter la cuisine d'un studio. Pour un locataire, le fabricant signale des modèles amovibles, fixés au sol et au plafond, qui se retirent au départ. Sa limite : une paroi vitrée légère isole peu du bruit. Notre guide des <a href="/guides/cloison-interieure-plaque-de-platre-carreau-brique-ou-verriere.html">cloisons intérieures</a> détaille ce point et les types de verre.</p>""",
+                "pros": ["Lumière naturelle partagée entre les pièces", "Bruits atténués et odeurs canalisées", "De plain-pied ou sur demi-cloison, avec ou sans porte"],
+                "cons": ["Atténue le bruit sans l'arrêter", "Fabrication sur mesure", "Vitrages à entretenir"],
+            },
+            {
+                "id": "demi-cloison",
+                "name": "Semi-ouverte : demi-cloison, bar ou meuble",
+                "best_for": "Structurer une petite pièce à vivre",
+                "watch": "Odeurs et bruits en partie seulement contenus",
+                "body": """<p>Autre façon d'ouvrir à moitié : garder une partie de la cloison, poser un bar à l'ouverture, ou se servir d'un meuble, une large bibliothèque par exemple, comme séparation. Selon La Maison Saint-Gobain, la cuisine semi-ouverte structure l'espace : elle sépare visuellement la cuisine du salon sans la cloisonner, laisse circuler la lumière et permet d'ajouter des rangements ; le fabricant la juge idéale pour les petites pièces. La demi-cloison cache une partie de la cuisine et permet de garder une implantation en U ; le bar garde les invités près de vous.</p>
+<p>Comme la pièce reste en partie ouverte, odeurs et bruits ne sont contenus qu'en partie : la hotte garde toute son importance, et la cuisine doit s'accorder avec la décoration du séjour. Avant de démolir, vérifiez, comme pour une ouverture complète, que la cloison n'est pas porteuse.</p>""",
+                "pros": ["Sépare visuellement sans cloisonner", "Rangements en plus (demi-cloison, meuble)", "Bar : un coin repas sans table"],
+                "cons": ["Odeurs et bruits en partie seulement contenus", "Décoration à accorder avec le séjour", "Cloison à vérifier avant de démolir"],
+            },
+            {
+                "id": "porte-coulissante",
+                "name": "Ouverte ou fermée à la demande : porte coulissante",
+                "best_for": "Ouvrir pour recevoir, fermer pour cuisiner",
+                "watch": "Galandage ou rail, passage d'air",
+                "body": """<p>La cuisine reste une pièce à part, mais une large porte coulissante, pleine ou vitrée, l'ouvre sur le séjour quand vous le voulez : La Maison Saint-Gobain la cite parmi les séparations d'une cuisine semi-ouverte, et elle peut s'intégrer à une verrière. Deux techniques : la porte à galandage, qui disparaît dans la cloison mais impose de la créer ou de la refaire en plaques de plâtre, et la porte en applique, qui glisse sur un rail apparent le long d'une cloison existante mais ferme moins bien aux odeurs et au bruit (voir notre guide des <a href="/guides/porte-interieure-battante-coulissante-ou-galandage.html">portes intérieures</a>).</p>
+<p>Fermée, la cuisine doit rester ventilée : gardez un passage d'air sous la porte, environ 2 cm selon l'ADEME, pour que l'air du logement rejoigne la bouche d'extraction de la cuisine.</p>""",
+                "pros": ["Ouverte pour recevoir, fermée pour cuisiner", "Vitrée, elle laisse passer la lumière", "S'associe à une verrière"],
+                "cons": ["Galandage : cloison à créer ou à refaire", "Applique : rail visible, pan de mur à laisser libre", "Passage d'air à préserver sous la porte"],
+            },
+        ],
+        "how_to_choose": """<p>Quatre questions, dans l'ordre :</p>
+<ol>
+<li><strong>Comment cuisinez-vous ?</strong> Cuisine quotidienne, plats qui sentent fort : fermée, verrière ou porte coulissante. Cuisine d'appoint et réceptions fréquentes : ouverte.</li>
+<li><strong>Le mur est-il porteur ?</strong> Faites-le vérifier par un professionnel avant tout projet. S'il l'est, prévoyez l'accord de l'assemblée générale de copropriété : à la majorité absolue, et à la double majorité si les travaux détruisent des parties communes ou se les approprient, selon Service-Public.</li>
+<li><strong>Où passent l'eau, les évacuations, le gaz et la ventilation ?</strong> Déplacer un évier ou un radiateur alourdit le chantier ; une chaudière à gaz dans l'espace ouvert demande l'avis d'un professionnel ; la bouche d'extraction de la cuisine reste indispensable.</li>
+<li><strong>Quelle place avez-vous ?</strong> Une cuisine ouverte demande de quoi circuler, un îlot une grande surface. Dans un petit séjour, une demi-cloison ou une verrière structurent mieux l'espace.</li>
+</ol>
+<p>Vous vendez bientôt ? Ouvrir une cuisine est un chantier lourd : lisez d'abord <a href="/journal/faut-il-refaire-la-cuisine-avant-de-vendre.html">faut-il refaire la cuisine avant de vendre ?</a> Pour les matériaux, voir aussi nos guides du <a href="/guides/plan-de-travail-cuisine-quel-materiau-choisir.html">plan de travail</a> et de la <a href="/guides/credence-cuisine-carrelage-verre-inox-ou-stratifie.html">crédence</a>.</p>""",
+        "faq": [
+            ("Faut-il une autorisation pour ouvrir sa cuisine en copropriété ?",
+             "<p>Pas pour une cloison non porteuse située dans vos parties privatives : Service-Public rappelle que chaque copropriétaire les aménage librement, sous réserve du règlement de copropriété, de la destination de l'immeuble et des droits des autres copropriétaires. Un mur porteur relève en principe des parties communes : l'ouvrir exige l'autorisation de l'assemblée générale avant les travaux.</p>"),
+            ("Une cuisine ouverte nuit-elle à la qualité de l'air ?",
+             "<p>La cuisson fait partie des sources de pollution intérieure citées par l'ADEME, que la cuisine soit ouverte ou fermée. Elle conseille de couvrir les casseroles, d'activer la hotte, d'aérer pendant et après la cuisson, de ne jamais éteindre la VMC et de ne boucher ni les entrées d'air ni les bouches d'extraction.</p>"),
+            ("Cuisine ouverte et chaudière à gaz : quelles précautions ?",
+             "<p>Selon La Maison Saint-Gobain, quand la hotte et une chaudière à gaz cohabitent dans le même espace, les conduits d'évacuation des gaz brûlés obéissent à des normes strictes : il ne faut pas improviser, et la solution peut être technique. Faites étudier le projet par un professionnel avant de démolir.</p>"),
+            ("Peut-on installer une verrière dans un logement loué ?",
+             "<p>La Maison Saint-Gobain signale des verrières amovibles, fixées au sol et au plafond, qui se retirent lors d'un déménagement ou pour revenir à la configuration d'origine. Pour tout autre aménagement, parlez-en d'abord au propriétaire.</p>"),
+            ("Quel sol choisir pour une cuisine ouverte sur le séjour ?",
+             "<p>La Maison Saint-Gobain conseille un revêtement qui ne crée pas de rupture avec le reste de la pièce tout en s'adaptant aux contraintes de la cuisine, résistance et entretien. Notre <a href=\"/guides/revetement-de-sol-parquet-stratifie-vinyle-carrelage.html\">comparatif parquet, stratifié, vinyle et carrelage</a> détaille les options.</p>"),
+        ],
+        "sources": [
+            ("La Maison Saint-Gobain — La cuisine ouverte est-elle faite pour vous ? (mis à jour le 6 mai 2025)", "https://www.lamaisonsaintgobain.fr/cuisines/conseils/concevoir-sa-cuisine/la-cuisine-ouverte-est-elle-faite-pour-vous"),
+            ("La Maison Saint-Gobain — Aménager une cuisine fermée (mis à jour le 20 mars 2025)", "https://www.lamaisonsaintgobain.fr/cuisines/conseils/concevoir-sa-cuisine/amenager-une-cuisine-fermee"),
+            ("La Maison Saint-Gobain — Pourquoi installer une cuisine semi-ouverte ? (mis à jour le 11 juillet 2022)", "https://www.lamaisonsaintgobain.fr/cuisines/conseils/concevoir-sa-cuisine/pourquoi-installer-une-cuisine-semi-ouverte"),
+            ("La Maison Saint-Gobain — Une verrière dans ma cuisine (mis à jour le 7 mai 2025)", "https://www.lamaisonsaintgobain.fr/cuisines/conseils/concevoir-sa-cuisine/une-verriere-dans-ma-cuisine"),
+            ("Service-Public — Copropriété : travaux dans l'appartement du propriétaire occupant (vérifié le 18 février 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F31513"),
+            ("ADEME — Respirer un air sain chez soi (publié le 20 novembre 2025)", "https://agirpourlatransition.ademe.fr/particuliers/proteger-sante/eviter-polluants/respirer-air-sain-chez-soi"),
+        ],
+        "cta": "Ouvrir, fermer ou vitrer la cuisine de votre appartement à Paris ? Nous dessinons le plan avec vous, vérifions les contraintes sur place et réalisons les travaux, dans un devis détaillé.",
+    },
+    {
         "slug": "revetement-mural-salle-de-bain-que-choisir",
         "title": "Revêtement mural de salle de bain : que choisir ?",
         "h1": "Revêtement mural de salle de bain : carrelage, panneaux, peinture ou enduit ?",

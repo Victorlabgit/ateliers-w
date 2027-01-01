@@ -246,6 +246,11 @@ LINKS = {
     "Service-Public hausse loyer en cours de bail": {"url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1311", "aff": False},
     "Service-Public travaux d'amélioration définition": {"url": "https://www.service-public.gouv.fr/particuliers/glossaire/R45485", "aff": False},
     "ANIL encadrement évolution loyers 2026": {"url": "https://www.anil.org/analyse-juridique-encadrement-evolution-loyers-zones-tendues/", "aff": False},
+    "Saint-Gobain cuisine ouverte": {"url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/concevoir-sa-cuisine/la-cuisine-ouverte-est-elle-faite-pour-vous", "aff": False},
+    "Saint-Gobain cuisine fermée": {"url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/concevoir-sa-cuisine/amenager-une-cuisine-fermee", "aff": False},
+    "Saint-Gobain cuisine semi-ouverte": {"url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/concevoir-sa-cuisine/pourquoi-installer-une-cuisine-semi-ouverte", "aff": False},
+    "Saint-Gobain verrière cuisine": {"url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/concevoir-sa-cuisine/une-verriere-dans-ma-cuisine", "aff": False},
+    "Amazon bloque-tiroirs": {"amazon": "bloque tiroir sécurité enfant"},
 }
 
 TODAY = date.today().isoformat()
@@ -312,7 +317,8 @@ def fr_date(iso):
     mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
             "septembre", "octobre", "novembre", "décembre"]
     y, m, d = iso.split("-")
-    return f"{int(d)} {mois[int(m) - 1]} {y}"
+    jour = "1er" if int(d) == 1 else str(int(d))
+    return f"{jour} {mois[int(m) - 1]} {y}"
 
 
 ICONS = {
