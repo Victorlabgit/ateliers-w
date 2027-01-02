@@ -14,6 +14,71 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
     {
+        "slug": "mauvaises-odeurs-logement-a-vendre-que-faire",
+        "title": "Mauvaises odeurs dans un logement à vendre : que faire ?",
+        "h1": "Mauvaises odeurs dans un logement à vendre : les traiter avant les visites",
+        "description": "Mauvaises odeurs dans un logement à vendre : tabac, humidité ou canalisations, trouver la cause, aérer, nettoyer et repeindre avant les visites, sans parfum.",
+        "date": "2027-01-02",
+        "category": "Home staging",
+        "read": 6,
+        "guide": "vmc-simple-flux-hygroreglable-ou-double-flux",
+        "image": "/img/og/mauvaises-odeurs-logement-a-vendre-que-faire.jpg",
+        "answer": """<p>Traitez la cause plutôt que l'odeur : un parfum d'intérieur ne fait que la couvrir, et Santé.fr rappelle que bougies, encens et désodorisants dégradent l'air intérieur. Aérez en grand chaque jour, faites couler l'eau dans les siphons, traitez l'humidité à sa source et lavez les textiles, puis repeignez les murs jaunis par le tabac sur une <strong>sous-couche isolante</strong> prévue pour la nicotine.</p>""",
+        "body": """<p>Une odeur de tabac, de renfermé ou d'égout se sent dès la porte d'entrée. Avant de mettre en vente, traitez les <strong>mauvaises odeurs dans un logement à vendre</strong> à leur source : c'est plus durable qu'un parfum, et plus sain. Nos sources, consultées le 2 janvier 2027 : les recommandations de Santé.fr sur {{lien:Santé.fr aérer logement|l'aération du logement}} (RecoSanté, 24 juillet 2025) et sur {{lien:Santé.fr qualité air intérieur|la qualité de l'air intérieur}} (25 février 2025), le guide de La Maison Saint-Gobain sur {{lien:Saint-Gobain odeurs canalisations|les odeurs de canalisation}} (mis à jour le 5 juin 2026) et la {{lien:Tollens Tol Isole Spray|fiche technique d'une sous-couche isolante Tollens}} (juillet 2018).</p>
+
+<h2>Pourquoi ne pas masquer l'odeur</h2>
+<p>Bougie parfumée, diffuseur, spray : le réflexe est tentant avant une visite. Santé.fr met pourtant en garde contre ces « faux dépolluants » : l'encens, les parfums d'intérieur, les désodorisants, les bougies et le papier d'Arménie « diffusent des substances chimiques (benzène, formaldéhyde, etc.) dans l'air et dégradent sa qualité ». Sa règle tient en une phrase : « le propre n'a pas d'odeur ». Quant aux purificateurs d'air et aux plantes « dépolluantes », la même page note que leur efficacité « n'a pas été prouvée » (voir notre article sur les <a href="/journal/plantes-depolluantes-purifient-elles-vraiment-l-air.html">plantes dépolluantes</a>).</p>
+<p>Il y a une autre raison : une odeur d'humidité signale souvent un défaut. La couvrir pendant les visites est une mauvaise idée, comme nous l'expliquions à propos du <a href="/journal/home-staging-vices-caches-que-peut-on-rafraichir.html">home staging et des vices cachés</a>.</p>
+
+<h2>Aérer en grand, même en hiver</h2>
+<p>L'aération reste le premier geste. Santé.fr recommande d'ouvrir grand les fenêtres « pendant 5 à 10 minutes tous les jours, hiver comme été », systématiquement après la douche, pendant et après le ménage ou la cuisine, et « pendant et longtemps après » le bricolage ou l'installation de meubles neufs. En hiver, baissez pendant ce temps les radiateurs situés sous les fenêtres.</p>
+<p>Une VMC ou des grilles d'aération ne suffisent pas à elles seules, précise la page, mais elles doivent fonctionner : le ministère de la Santé demande de les entretenir régulièrement. Bouches encrassées, entrées d'air bouchées : c'est le moment de les nettoyer, ou de revoir le système (voir notre guide <a href="/guides/vmc-simple-flux-hygroreglable-ou-double-flux.html">VMC simple flux, hygroréglable ou double flux</a>). Le logement est vide et vous n'y passez que pour les visites ? Ouvrez les fenêtres à chaque passage.</p>
+
+<h2>Odeur d'égout : siphons, joints et évacuations</h2>
+<p>Selon La Maison Saint-Gobain, les odeurs de canalisation viennent le plus souvent d'un siphon encrassé, d'un bouchon, d'un siphon asséché ou d'un problème de ventilation du réseau d'évacuation ; une fuite ou un joint usé peut aussi favoriser moisissures et bactéries. Le guide conseille de commencer par identifier la source, point d'eau par point d'eau.</p>
+<ul>
+<li><strong>Un siphon sec</strong> laisse remonter les odeurs : dans un logement inoccupé, faites couler l'eau de chaque évier, lavabo, douche et WC à chaque passage.</li>
+<li><strong>Un siphon encrassé</strong> : le guide cite le bicarbonate de soude et le vinaigre blanc comme une solution naturelle efficace.</li>
+<li><strong>Une odeur qui persiste</strong> malgré le nettoyage : il recommande un diagnostic par un plombier.</li>
+</ul>
+
+<h2>Odeur d'humidité ou de moisi : traiter la cause</h2>
+<p>Le ministère de la Santé relie les moisissures à une humidité excessive : dégât des eaux, infiltrations, remontées d'humidité par le sol, ponts thermiques, ou mauvaise aération combinée à des activités qui produisent beaucoup d'humidité, comme la cuisine, le linge séché à l'intérieur ou la douche. Il recommande d'identifier et de supprimer la source d'humidité, de nettoyer les taches et d'aérer régulièrement.</p>
+<p>Repeindre sans avoir réglé la cause ne règle rien : notre article <a href="/journal/moisissures-sur-un-mur-que-faire-avant-de-repeindre.html">moisissures sur un mur : que faire avant de repeindre ?</a> détaille les étapes. Dans une salle de bains, refaites les joints noircis avant les photos de l'annonce.</p>
+
+<h2>Odeur de tabac : textiles, murs et plafonds</h2>
+<p>Après des années de tabac, l'odeur ne tient pas qu'à l'air : elle imprègne les rideaux, les tapis et le canapé, et les murs comme les plafonds jaunissent. L'ordre des opérations compte.</p>
+<ul>
+<li><strong>Les textiles</strong> : lavez ce qui se lave et sortez le reste pendant la vente. C'est aussi l'occasion de <a href="/journal/desencombrer-avant-de-vendre-que-faire-des-meubles.html">désencombrer</a>.</li>
+<li><strong>Les murs et plafonds</strong> : lessivez-les, puis laissez sécher.</li>
+<li><strong>La sous-couche</strong> : les fabricants proposent des sous-couches dites isolantes. La fiche technique de l'aérosol Tol Isole Spray de Tollens annonce par exemple un « excellent pouvoir isolant des taches : auréoles d'eau séchées, suie, nicotine, tanin » et vise les « supports souillés de nicotine ». Ce produit en solvant couvre 1 à 2 m² par aérosol : il sert aux zones tachées, et pour une pièce entière le produit se choisit avec le peintre selon l'état des murs.</li>
+<li><strong>La peinture de finition</strong> : préférez un produit étiqueté A+, la classe qui indique, selon le ministère de la Santé, « un niveau d'émission très peu élevé ». Aérez pendant et longtemps après les travaux.</li>
+</ul>
+
+<h2>La veille et le jour des visites</h2>
+<ul>
+<li>Pas de bougie, d'encens ni de diffuseur, et pas de plat très odorant la veille.</li>
+<li>Videz les poubelles et sortez litières et paniers d'animaux.</li>
+<li>Faites couler l'eau dans les points d'eau peu utilisés.</li>
+<li>Ouvrez grand les fenêtres quelques minutes avant l'arrivée des visiteurs, puis refermez et laissez le chauffage reprendre.</li>
+<li>Préparez le logement de la même façon pour les photos (voir <a href="/journal/annonce-immobiliere-mentions-obligatoires-photos.html">annonce immobilière : mentions obligatoires et photos</a>).</li>
+</ul>
+<p>Murs jaunis par le tabac, joints noircis, VMC à reprendre, taches d'humidité : décrivez le logement dans une <a href="/contact.html">demande de devis</a>. Nous remettons en état avant la mise en vente et préparons la présentation du bien avec notre <a href="/home-staging-paris.html">home staging à Paris</a>.</p>""",
+        "faq": [
+            ("Une bougie parfumée avant une visite, est-ce une bonne idée ?", "<p>Non. Santé.fr range les bougies, l'encens, les parfums d'intérieur et les désodorisants parmi les « faux dépolluants » : ils diffusent des substances comme le benzène ou le formaldéhyde et dégradent la qualité de l'air. Mieux vaut un logement aéré et propre : « le propre n'a pas d'odeur », rappelle la page.</p>"),
+            ("Combien de temps faut-il aérer en hiver ?", "<p>Santé.fr recommande 5 à 10 minutes par jour, fenêtres grandes ouvertes, hiver comme été, en baissant pendant ce temps les radiateurs situés sous les fenêtres. Aérez aussi après la douche, et pendant et après la cuisine et le ménage.</p>"),
+            ("Le bicarbonate et le vinaigre suffisent-ils pour une odeur de canalisation ?", "<p>Pour un siphon encrassé, La Maison Saint-Gobain les cite comme une solution naturelle efficace. Si l'odeur persiste après le nettoyage, elle peut venir d'un bouchon, d'une fuite, d'un joint usé ou de la ventilation du réseau : le guide recommande alors un diagnostic par un plombier.</p>"),
+            ("Faut-il tout repeindre dans un appartement où l'on a fumé ?", "<p>Pas forcément. Si les murs et les plafonds n'ont pas jauni, le lavage des textiles, le lessivage et l'aération peuvent suffire. S'ils ont jauni, lessivez, appliquez une sous-couche isolante prévue pour la nicotine, puis une peinture de finition, de préférence étiquetée A+.</p>"),
+            ("Un purificateur d'air peut-il remplacer l'aération ?", "<p>Non, selon Santé.fr : l'efficacité des purificateurs d'air et des plantes « dépolluantes » « n'a pas été prouvée » en conditions réelles, et l'aération reste « la seule façon de renouveler l'air de son logement ».</p>"),
+        ],
+        "sources": [
+            ("Santé.fr — Comment aérer son logement pour améliorer l'air intérieur ? (RecoSanté, publié le 24 juillet 2025)", "https://www.sante.fr/comment-aerer-son-logement-pour-ameliorer-lair-interieur"),
+            ("Santé.fr — Qualité de l'air intérieur : comment agir ? Recommandations (ministère de la Santé, publié le 25 février 2025)", "https://www.sante.fr/qualite-de-lair-interieur-comment-agir-recommandations"),
+            ("La Maison Saint-Gobain — Mauvaise odeur de canalisation : comment s'en débarrasser ? (mis à jour le 5 juin 2026)", "https://www.lamaisonsaintgobain.fr/guides-travaux/questions-travaux/canalisations-et-mauvaises-odeurs-que-faire"),
+            ("Tollens — Fiche technique Tol Isole Spray (juillet 2018)", "https://www.tollens.com/download/fiche_technique/TBA_TOISSP/1/Tol+Isole+Spray-fiche_technique.pdf"),
+        ],
+    },
+    {
         "slug": "augmenter-le-loyer-apres-travaux",
         "title": "Augmenter le loyer après travaux : est-ce possible ?",
         "h1": "Augmenter le loyer après travaux : que permet la loi à Paris ?",

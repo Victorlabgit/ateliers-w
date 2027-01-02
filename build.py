@@ -251,6 +251,10 @@ LINKS = {
     "Saint-Gobain cuisine semi-ouverte": {"url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/concevoir-sa-cuisine/pourquoi-installer-une-cuisine-semi-ouverte", "aff": False},
     "Saint-Gobain verrière cuisine": {"url": "https://www.lamaisonsaintgobain.fr/cuisines/conseils/concevoir-sa-cuisine/une-verriere-dans-ma-cuisine", "aff": False},
     "Amazon bloque-tiroirs": {"amazon": "bloque tiroir sécurité enfant"},
+    "Santé.fr aérer logement": {"url": "https://www.sante.fr/comment-aerer-son-logement-pour-ameliorer-lair-interieur", "aff": False},
+    "Santé.fr qualité air intérieur": {"url": "https://www.sante.fr/qualite-de-lair-interieur-comment-agir-recommandations", "aff": False},
+    "Saint-Gobain odeurs canalisations": {"url": "https://www.lamaisonsaintgobain.fr/guides-travaux/questions-travaux/canalisations-et-mauvaises-odeurs-que-faire", "aff": False},
+    "Tollens Tol Isole Spray": {"url": "https://www.tollens.com/download/fiche_technique/TBA_TOISSP/1/Tol+Isole+Spray-fiche_technique.pdf", "aff": False},
 }
 
 TODAY = date.today().isoformat()
